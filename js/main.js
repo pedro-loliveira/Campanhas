@@ -18,12 +18,13 @@
         // Só itens com descrição viram card no "Explorar campanha".
         const MENU_PADRAO = [
             ["Início", "index.html"],
-            ["Campanha", "resumo-da-campanha.html"],
+            ["Conhecimento", "conhecimento/", "Informações gerais da campanha, como resumo, status e personagens."],
             ["Sessões", "sessoes/", "Registro cronológico das sessões e acontecimentos da campanha."],
             ["Npcs", "npcs/", "Npcs e figuras importantes."],
             ["Locais", "locais/", "Regiões, cidades, masmorras e outros locais."],
             ["Facções", "faccoes/", "Organizações, grupos, alianças e inimigos."],
             ["Criaturas", "criaturas/", "Criaturas encontradas, catalogadas ou relevantes para a campanha."],
+            ["Capítulos", "ch/", "Capítulos da campanha."],
             ["Regras", "regras/", "Regras especiais, sistemas e informações utilizadas na campanha."]
         ];
 
