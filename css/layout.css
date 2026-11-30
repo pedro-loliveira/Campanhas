@@ -93,3 +93,29 @@
 .header-search kbd { font: inherit; font-size: .75rem; padding: 1px 6px; border: 1px solid var(--cor-borda); border-radius: 4px; }
 .site-footer > .footer-bottom { border-top: 0; }
 @media (max-width: 800px) { .header-search kbd { display: none; } }
+
+
+/*Para mapas*/
+.mapas-par {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* sempre duas colunas iguais, nunca quebra */
+  gap: 1rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+
+.mapas-par figure { margin: 0; }
+
+.mapas-par img {
+  display: block;
+  width: 100%;      /* ocupa a coluna inteira e acompanha o zoom */
+  height: auto;     /* mantém a proporção */
+  border-radius: 6px;
+}
+
+.mapas-par figcaption {
+  margin-top: .4rem;
+  text-align: center;
+  font-size: .85rem;
+  opacity: .75;
+}

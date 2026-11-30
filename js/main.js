@@ -18,14 +18,13 @@
         // Só itens com descrição viram card no "Explorar campanha".
         const MENU_PADRAO = [
             ["Início", "index.html"],
-            ["Conhecimento", "conhecimento/", "Resumo da campanha, história, personagens e informações gerais."],
+            ["Campanha", "resumo-da-campanha.html"],
             ["Sessões", "sessoes/", "Registro cronológico das sessões e acontecimentos da campanha."],
             ["Npcs", "npcs/", "Npcs e figuras importantes."],
             ["Locais", "locais/", "Regiões, cidades, masmorras e outros locais."],
             ["Facções", "faccoes/", "Organizações, grupos, alianças e inimigos."],
             ["Criaturas", "criaturas/", "Criaturas encontradas, catalogadas ou relevantes para a campanha."],
-            ["Regras", "regras/", "Regras especiais, sistemas e informações utilizadas na campanha."],
-            ["Capitulos", "ch/", "Capítulos, fluxogramas e histórias da campanha."],
+            ["Regras", "regras/", "Regras especiais, sistemas e informações utilizadas na campanha."]
         ];
 
         const todas = new URL("../index.html", C.raiz).href;   // página inicial com todas as campanhas
@@ -110,39 +109,65 @@
         });
     });
 
-    /* grids automáticos: <div class="grid" data-grid="itens.json"> monta os cards a partir do JSON da pasta */
+    /* grids automáticos: <div class="grid" data-grid="itens.json"> monta os cards a partir de um JSON.
+       Caminhos "href" e "imagem" do JSON são relativos à pasta do próprio JSON (funciona de qualquer página).
+       Filtros opcionais, no próprio div:
+         data-ids="jorlan,ilvara"  → só esses itens, nessa ordem (ignora "oculto")
+         data-grupo="drow"         → só os itens com "grupo": "drow"
+         data-ocultos="true"       → inclui também os itens com "oculto": true (junto com data-grupo)
+         data-imagem-padrao="..."  → imagem usada quando o item não tem "imagem" (relativa à página) */
     const esc = (t = "") => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+    const selecionar = (itens, d) => {
+        const ids = (d.ids || "").split(",").map((x) => x.trim()).filter(Boolean);
+        if (ids.length) return ids.map((id) => itens.find((i) => i.id === id)).filter(Boolean);
+        const verOcultos = d.ocultos === "true";
+        return itens.filter((i) => (verOcultos || !i.oculto) && (!d.grupo || i.grupo === d.grupo));
+    };
 
     document.querySelectorAll("[data-grid]").forEach(async (grid) => {
         try {
-            const resp = await fetch(new URL(grid.dataset.grid, location.href));
+            const base = new URL(grid.dataset.grid, location.href);
+            const resp = await fetch(base);
             if (!resp.ok) throw new Error(`${resp.status} ao ler ${grid.dataset.grid}`);
             const todos = await resp.json();
-            const itens = todos.filter((i) => !i.oculto);   // itens com "oculto": true ficam de fora
+            const itens = selecionar(todos, grid.dataset);
+            if (!itens.length) console.warn("Grid sem itens para os filtros:", grid.dataset.grid, grid.dataset);
 
-            // imagem do card: campo "imagem" do item, ou data-imagem-padrao do grid (some sozinha se o arquivo não existir)
-            const padrao = grid.dataset.imagemPadrao;
+            const rel = (caminho) => (caminho ? new URL(caminho, base).href : "");
+            const padrao = grid.dataset.imagemPadrao ? new URL(grid.dataset.imagemPadrao, location.href).href : "";
             const classeImg = grid.dataset.imagemClasse || "card-imagem-quadrada";
 
             grid.innerHTML = itens.map((i) => {
-                const src = i.imagem || padrao;
+                const src = rel(i.imagem) || padrao;
                 const img = src
-                    ? `<img class="card-imagem ${esc(classeImg)}" src="${esc(src)}" alt="" loading="lazy" onerror="this.remove()">`
+                    ? `<img class="card-imagem ${esc(classeImg)}" src="${esc(src)}" data-fb="${esc(padrao)}" alt="" loading="lazy">`
                     : "";
                 const corpo = `
                     ${img}
                     <div class="card-corpo">
                         ${i.meta ? `<span class="card-meta">${esc(i.meta)}</span>` : ""}
                         <h3 class="card-titulo">${esc(i.titulo)}</h3>
-                        <p class="card-texto">${esc(i.texto)}</p>
+                        ${i.texto ? `<p class="card-texto">${esc(i.texto)}</p>` : ""}
                     </div>`;
                 return i.embreve || !i.href
                     ? `<div class="card card-em-breve">${corpo}</div>`
-                    : `<a href="${esc(i.href)}" class="card">${corpo}</a>`;
+                    : `<a href="${esc(rel(i.href))}" class="card">${corpo}</a>`;
             }).join("");
 
-            const registrados = itens.filter((i) => !i.embreve).length;
-            document.querySelectorAll("[data-total]").forEach((el) => { el.textContent = registrados; });
+            // imagem quebrada: tenta a padrão uma vez; se também falhar, remove
+            grid.querySelectorAll("img[data-fb]").forEach((img) => {
+                img.addEventListener("error", () => {
+                    if (img.dataset.fb && !img.dataset.tentou) { img.dataset.tentou = "1"; img.src = img.dataset.fb; }
+                    else img.remove();
+                });
+            });
+
+            // contador "N registrados": só em grids sem filtro
+            if (!grid.dataset.ids && !grid.dataset.grupo) {
+                const registrados = itens.filter((i) => !i.embreve).length;
+                document.querySelectorAll("[data-total]").forEach((el) => { el.textContent = registrados; });
+            }
         } catch (erro) {
             console.error("Grid automático falhou:", erro);
             grid.innerHTML = '<p class="card-texto">Não foi possível carregar a lista.</p>';
