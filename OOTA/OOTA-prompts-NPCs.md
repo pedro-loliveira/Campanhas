@@ -558,248 +558,182 @@ Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbru
 Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
 ```
 
-## Capítulo 4 — Túneis de Whorlstone
-
-### 37. Droki
-
+Capítulo 4 — Túneis de Whorlstone
+37. Droki
 Derro; mensageiro.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: a short, wiry adult male derro courier, with a hunched narrow torso, disproportionately large head, prominent hooked nose, sunken cheeks, pale chalky blue-gray skin, uneven wild white hair, coarse jutting ears and wide, nearly pupil-less milky eyes. His face is asymmetrical and weathered, not handsome or elven. He wears a battered floppy hat with dangling appendages, rough patched garments, oversized worn boots and a bulging leather messenger satchel; he clutches the satchel and looks nervously over one shoulder. A cramped winding stone passage beneath Gracklstugh.
 
-Create a new square (1:1) image: a small wiry male derro courier with pale blue-gray skin, tangled white hair, wide restless eyes, a strange floppy hat with dangling appendages, worn boots and a bulging messenger satchel, glancing anxiously over his shoulder, a narrow winding tunnel beneath Gracklstugh.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, dirty slate blue and rust-red; chalky skin remains pale and desaturated, not purple. Lighting: a low amber lamp off to one side, catching the nose, knuckles and battered hat. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 38. Pelek
-
+Framing: waist-up portrait, centered single subject, eye-level viewpoint relative to his short stature, head and shoulders clearly visible, ample darkness around the silhouette.
+38. Pelek
 Espírito de gnomo das profundezas.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: the sorrowful ghost of an adult male svirfneblin (deep gnome), unmistakably short and compact with a large rounded head, broad bulbous nose, thick brows, blunt rounded ears and deeply creased stone-gray features. His worn explorer clothing hangs loosely; one hand reaches forward pleadingly, the other wrist fades into ragged translucent mist. His shape is barely emerging from darkness, not a luminous human or elf. An abandoned rocky hideout beneath Gracklstugh.
 
-Create a new square (1:1) image: a sorrowful translucent male deep gnome ghost with slate-gray spectral skin, gaunt features and a worn explorer garment, one hand extended in a pleading gesture, the other wrist fading into vapor, an abandoned rocky hideout deep beneath Gracklstugh.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, ashen blue-gray and faded bone ivory; avoid violet and bright cyan. Lighting: one weak cold shaft of light, dissolving into the ghost’s thin spectral edges. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 39. Rumpadump
-
+Framing: waist-up centered portrait, face and extended hand readable, lower silhouette lost in darkness; generous negative space.
+39. Rumpadump
 Miconídeo adulto.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult myconid, a living fungus rather than a person in a mushroom costume. Broad irregular shelf-like cap with cracked leathery surface, a thick fibrous stalk torso, swollen knotted limbs and pale fungal gills under the cap. Only subtle dark depressions suggest eyes; no human nose, lips, hair, clothing or human skin. The creature stands quietly with a gentle, reserved posture, shedding sparse matte spores. A cavern path of tangled mycelium and decaying mushrooms.
 
-Create a new square (1:1) image: an adult myconid with a broad earthy mushroom cap, thick fungal humanoid limbs, a solemn unobtrusive posture and fine drifting nonluminous spores, standing as a quiet guide rather than a monster, a cavern path covered in strange fungal growth.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, earthy ochre and muted olive green; no purple or neon bioluminescence. Lighting: one low warm light grazing the cap’s rough ridges and the fibrous stalk. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 40. Narrak
-
+Framing: centered waist-up creature portrait, complete cap and shoulders visible, generous shadow around its organic silhouette.
+40. Narrak
 Derro; sábio e líder cultista.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult male derro savant and cult leader, short and crooked with a narrow bony chest, oversized skull, uneven hooked nose, jutting ears, bleached blue-gray skin mottled with grime, wild wiry white hair and pale feverish eyes. His thin crooked fingers grip a twisted ritual staff; his ragged layered ceremonial garments are patched, frayed and stained. He studies a small crude two-headed effigy, with an obsessive, unnerving expression rather than a noble elven face. A secret fungal ritual chamber in the Whorlstone Tunnels.
 
-Create a new square (1:1) image: a male derro savant with pale blue-gray skin, wild white hair, feverish eyes and ragged ceremonial garments, grasping a twisted ritual staff while studying a paired-head effigy, an occult fungal chamber in the Whorlstone Tunnels.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, dried blood red and dirty bone ivory; skin remains cold pale gray-blue, not violet. Lighting: a single low red-amber ritual flame casting harsh upward shadows. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 41. Grula-Munga
-
+Framing: waist-up centered character portrait, face, staff and small effigy readable, deep empty shadows around him.
+41. Grula-Munga
 Ettin; criatura associada ao ritual.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: a massive brutish ettin with exactly two distinct humanoid heads sharing one broad muscular torso, two arms, and thick uneven shoulders. Both heads have squat heavy brows, flattened broad noses, broken tusk-like teeth and coarse mottled mud-colored skin; one snarls while the other glares sideways. Rough matted hair, ragged animal hides and one crude heavy club. Neither head is attractive or refined. A rough subterranean cultist hideout, the rock walls dwarfed by his bulk.
 
-Create a new square (1:1) image: a massive brutish ettin with exactly two distinct humanoid heads, coarse mottled skin, broad shoulders, ragged hides and a heavy crude club, the two faces showing different hostile expressions, a rough underground cultist hideout.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, muddy ochre and burnt umber, with no purple cast. Lighting: one harsh side-lit fire illuminating one head and partially exposing the second. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: three-quarter environmental portrait, both heads and upper body fully visible.
-```
-
-### 42. Lorthio Bukbukken
-
+Framing: three-quarter environmental portrait, both heads fully inside the frame, shoulders and club visible, oppressive darkness around the giant.
+42. Lorthio Bukbukken
 Duergar; alquimista.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult male duergar (gray dwarf) alchemist, unmistakably dwarven: very short, dense barrel-chested build, enormous square shoulders, thick neck, broad blunt nose, heavy brow ridge, deep-set small eyes, broad jaw, weathered ash-gray skin like soot-stained stone, shaved scalp and short coarse dark beard. His calloused thick fingers hold a sealed glass vial. He wears a dirty leather apron over coarse work clothes and looks suspiciously concentrated. No slender elven proportions, pointed ears, white flowing hair or handsome smooth face. A cramped subterranean workshop with crude glassware, mineral powders and iron tools.
 
-Create a new square (1:1) image: a male duergar alchemist with ash-gray skin, a bald head, a short beard and a focused suspicious expression, wearing a stained apron and holding a sealed glass vial, a cramped subterranean laboratory filled with crude glassware and mineral powders.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, oxidized copper green and muted amber; ash-gray flesh remains neutral and matte. Lighting: a single low furnace or oil-lamp light grazing the glass and pitted face. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 43. Pliinki
-
+Framing: waist-up centered portrait at dwarf eye level, broad torso and hands visible, generous negative space.
+43. Pliinki
 Derro; sábia dos Fantasmas Cinzentos.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult female derro savant of the Gray Ghosts, very short and angular, with a hunched wiry frame, disproportionately large skull, pronounced hooked nose, hollow cheeks, rough chalk-blue-gray skin, jutting ears, unruly sparse white hair and intense pale nearly pupil-less eyes. Her mature face has irregular teeth and asymmetrical features, no makeup or elven elegance. She clutches a battered notebook filled with abstract illegible diagrams, wearing ragged layered scholar robes. A cavern laboratory beside the dark base of a vast black obelisk.
 
-Create a new square (1:1) image: a female derro savant with pale blue-gray skin, disheveled white hair, piercing obsessive eyes and worn layered scholar robes, clutching a notebook covered in abstract sketches, a cavern laboratory beside the base of a massive black obelisk.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, faded slate blue and tarnished ochre; pale gray-blue skin, no purple wash. Lighting: one narrow amber laboratory lamp illuminating her obsessive gaze and the notebook. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 44. Rei Aranha (Spider King)
-
+Framing: waist-up centered portrait, notebook held near chest, face clearly visible, ample dark space.
+44. Rei Aranha (Spider King)
 Criatura singular; encontro opcional.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: a monstrous giant spider with exactly two distinct spider heads attached to one enormous arachnid body and exactly eight long jointed legs, each head having its own cluster of tiny black eyes, hairy mouthparts and paired fangs. Thick bristled legs, matte cracked chitin, irregular wiry hairs, dirty hanging silk and a predatory low stance. A web-choked cavern in the Whorlstone Tunnels; no human features, no decorative crown, no fantastical armor.
 
-Create a new square (1:1) image: a grotesque giant spider with exactly two distinct spider heads, a single massive arachnid body and eight long jointed legs, poised on a dense web, unnatural but anatomically coherent, a web-choked cavern in the Whorlstone Tunnels.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, burnt sienna and dirty bone ivory; no purple or glowing eyes. Lighting: one oblique weak beam catching rough hairs, web strands and chitin edges. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: wide environmental portrait, both heads and most legs fully visible.
-```
-
-### 45. Spectator
-
+Framing: wide square environmental creature portrait, both heads and all eight legs within frame where possible, enough darkness to show the shape.
+45. Spectator
 Aberração guardiã da área 14; sem nome próprio.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: a floating spherical beholderkin spectator, a repulsive compact organic sphere of rough wrinkled leathery flesh, one enormous central eye, a crooked fanged mouth, and exactly four flexible fleshy eyestalks, each ending in a small eye. The four stalks visibly emerge from the same body, with no extra stalks, arms or tentacles. Its uneven fleshy ridges and veins feel like a painted creature from an old monster manual. It hovers suspiciously in a subterranean chamber near a massive black obelisk.
 
-Create a new square (1:1) image: a floating spherical beholderkin spectator with one large central eye, a fanged mouth and exactly four eyestalks, watching intruders with alien suspicion, a subterranean chamber containing the black obelisk.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, desaturated swamp olive and aged yellow ochre; no purple, neon or glowing magic. Lighting: a single directional pale amber light highlighting the central eye and rough skin. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: centered creature portrait, entire body and all four eyestalks visible.
-```
-
-## Capítulo 4 — Desfecho opcional e personagens apenas mencionados
-
-### 46. Horgar Steelshadow V
-
+Framing: centered square creature portrait, complete spherical body and all four eyestalks visible with dark space around them.
+Capítulo 4 — Desfecho opcional e personagens apenas mencionados
+46. Horgar Steelshadow V
 Duergar; Rei das Profundezas. Audiência opcional.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult male duergar (gray dwarf) king, a squat barrel-chested monarch with massive square shoulders, a thick neck, heavy brow ridge, blunt broad nose, small deep-set eyes and a broad severe jaw. His weathered ash-gray skin resembles soot-covered stone; a heavy wiry iron-gray beard rests over battered blackened plate armor. A plain thick iron crown sits on his head. He sits rigidly in a brutal angular stone throne, exuding exhausted, harsh authority rather than glamour. No elongated elf face, pointed ears, slender figure, flowing white hair or polished beauty. The severe throne chamber of Gracklstugh.
 
-Create a new square (1:1) image: a male duergar monarch with ash-gray skin, a heavy beard, a harsh regal expression and an austere iron crown, wearing dark royal armor and seated in rigid authority, the severe throne chamber of Gracklstugh.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, dark iron gray and tarnished antique gold; no purple cast. Lighting: one hard off-axis brazier light striking the crown, brow and metalwork. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 47. Shal
-
+Framing: centered seated waist-up portrait, crown and broad shoulders fully visible, throne receding into deep darkness.
+47. Shal
 Súcubo; consorte de Horgar, opcional. Versão pública sem revelar sua natureza.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult female royal consort, publicly appearing as a non-demonic courtly woman. Mature striking features, composed unreadable eyes, restrained expression, natural skin texture and dark heavy court garments with sparse aged-metal jewelry. Her elegance comes from deliberate posture and controlled political confidence, not from a glamorous fashion pose. No visible horns, wings, tail, demonic glow or other supernatural clues. A shadowed alcove in the royal palace of Gracklstugh.
 
-Create a new square (1:1) image: an elegant adult female royal consort with a composed enigmatic expression, dark courtly garments and restrained aged-metal jewelry, standing with poised political confidence, no visible horns or wings, a shadowed alcove in the royal palace of Gracklstugh.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, muted wine red and aged bronze; no purple wash. Lighting: one warm candle-like side light leaving half of her face in dense shadow. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 48. Kazook Pickshine
-
+Framing: centered waist-up portrait, face and shoulders clear, eye-level viewpoint, generous negative space.
+48. Kazook Pickshine
 Gnomo das profundezas; destinatário das gemas, apenas mencionado neste arco.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult male svirfneblin (deep gnome) gem expert, compact and short with a large rounded head, bald scalp, prominent bulbous nose, blunt rounded ears, wrinkled slate-gray skin, thick eyebrows and observant small eyes. Smaller and less broad than a gray dwarf, with delicate but calloused fingers and a clean-shaven, practical face; no elegant elf features. He examines a rough-faceted gemstone through a small magnifying lens and wears a stained jeweler’s apron. A modest stone workshop in Blingdenstone.
 
-Create a new square (1:1) image: a male deep gnome gem expert with slate-gray skin, a bald head, attentive eyes and a practical jeweler’s apron, examining a faceted uncut gemstone with a small magnifying lens, a modest stone workshop in Blingdenstone.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, slate gray and muted amber-gold; no purple tint or brilliant jewel glow. Lighting: one close warm oil lamp illuminating his hands, lens and weathered face. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-## Extras — NPCs sem nome dos encontros planejados (opcionais)
-
-### 49. Fugitivo ferido
-
+Framing: centered waist-up character portrait, eye level relative to his short stature, hands and gemstone visible, generous dark space.
+Extras — NPCs sem nome dos encontros planejados (opcionais)
+49. Fugitivo ferido
 Travessia Velkynvelve–Sloobludop, N14. Povo não definido; opção visual humana.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: an adult human escaped slave, gaunt from hunger and exhaustion, with uneven weathered human features, chapped skin, unkempt short dark hair, dirt-stained torn linen and a broken iron wrist shackle. The fugitive leans against wet stone and protects an injured arm; the wound is covered in a makeshift dirty cloth bandage. Fear and exhaustion rather than a heroic action pose. A concealed alcove in a narrow Underdark tunnel.
 
-Create a new square (1:1) image: a wounded adult human escaped slave with a gaunt face, dirt-stained ragged clothing and a broken wrist shackle, leaning against a stone wall while protecting an injured arm, a concealed alcove in a narrow Underdark tunnel.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, dirty sepia and subdued dried blood red; natural desaturated human skin, no purple. Lighting: a single faint torch beam exposing the face and broken iron restraint. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: consistent waist-up character portrait, centered single subject, face and shoulders clearly visible, eye-level viewpoint, generous dark negative space around the silhouette.
-```
-
-### 50. Mercadores svirfneblin
-
+Framing: centered waist-up portrait, face and broken shackle visible, dark negative space.
+50. Mercadores svirfneblin
 Capítulo 3.5; trio, apenas se esta rota for escolhida.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: exactly three adult svirfneblin (deep gnome) traveling merchants, all short with large rounded heads, bulbous noses, blunt rounded ears, stone-gray skin and small practical builds, distinct worn faces and no elf-like features. One broad-nosed bald merchant holds a lowered crossbow, one narrow-faced older merchant examines a pouch, and one stockier merchant guides a fungal-wood cargo sled. Coarse patched fabrics, scuffed leather, ropes and dusty mineral cargo. A narrow underground trade route.
 
-Create a new square (1:1) image: three wary deep gnome traveling merchants with slate-gray skin, practical patched clothes and distinct individual faces, one holding a crossbow lowered, another inspecting a pouch and the third guiding a fungal-wood cargo sled, a narrow underground trade route.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, muted ochre and weathered slate gray; no purple or colorful fantasy costumes. Lighting: one shared dim lantern, with faces emerging from the same shadowed scene. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: medium-wide group portrait, all three faces visible.
-```
-
-### 51. Dois ex-escravos de Gracklstugh
-
+Framing: medium-wide square group portrait, all three individuals and faces readable, cargo partly visible; no extra people.
+51. Dois ex-escravos de Gracklstugh
 Capítulo 3.5; alternativa aos mercadores. Povos não definidos.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: exactly two exhausted adult escaped slaves with clearly distinct faces and body builds: one gaunt human with a broken wrist shackle and one compact, broad-nosed deep gnome with stone-gray skin guarding an empty cloth bag. Both wear dirty ragged work clothing, patched fabric and worn shoes. They watch approaching travelers with cautious hope, their hunched posture and tired eyes conveying exhaustion rather than heroic beauty. Behind a rough mineral column in a dim cavern.
 
-Create a new square (1:1) image: two exhausted adult escaped slaves with distinct faces and worn ragged clothing, one wearing a broken shackle and the other guarding an empty cloth bag, watching approaching travelers with cautious hope, behind a mineral column in a dim cavern.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, dusty brown and faded bone ivory; natural subdued skin tones, no purple. Lighting: one weak side light catching their faces, ragged fabric and broken iron. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: medium group portrait, both faces and broken shackle visible.
-```
-
-### 52. Condutores duergar
-
+Framing: medium square group portrait, both faces and the broken shackle visible; emphasize the difference in stature, no extra figures.
+52. Condutores duergar
 Capítulo 3.6; comboio opcional.
+Use the attached images ONLY as a style, palette, lighting and texture reference. Do not copy their compositions, characters or buildings. Preserve the old painted surface, harsh chiaroscuro and conspicuously heavy grain above all else. Follow the explicit palette below for this subject rather than copying any dominant purple cast from the references.
 
-```text
-Use the attached images ONLY as a style, palette, lighting and texture reference.
-Do not copy their compositions, characters or buildings.
+Create a new square (1:1) image: exactly two adult duergar (gray dwarf) freight workers, short squat barrel-chested dwarves with extremely broad shoulders, thick necks, blunt noses, heavy brow ridges, ash-gray soot-covered skin, shaved or closely cropped heads and coarse bristly facial hair. One older worker with a heavy beard tightens a cargo strap; the other with a shorter beard checks an iron harness. Their rough work coats are stained with coal dust, with cracked leather gloves and thick calloused fingers. A low cart loaded with coal and ore on a rough underground road approaching Gracklstugh. No elf-like faces, pointed ears, slender limbs or polished beauty.
 
-Create a new square (1:1) image: two stocky duergar freight workers with ash-gray skin, worn work coats and leather harnesses, checking cargo straps beside a low cart loaded with coal and ore, a rough underground road approaching Gracklstugh.
+Style: authentic vintage 1970s–1980s old dark fantasy paperback cover illustration and hand-painted early tabletop RPG monster art. Traditional oil paint and restrained airbrush on coarse canvas, physically aged printed reproduction, slightly faded pigments, uneven ink density, visible dry-brush strokes, rough impasto, soft bleeding edges and deep imperfect blacks. EXTREMELY HEAVY, coarse, visibly irregular analog film grain and printed-paper grit across the ENTIRE image, including the face, skin, highlights, clothes and black background; the grain must remain unmistakable at normal viewing size, not a subtle finishing filter. Slight VHS-era analog softness, worn pigment and mottled texture, while retaining readable facial anatomy. Strong chiaroscuro with one dramatic practical light source, abrupt shadow boundaries and extensive near-black negative space. Crude, ancient, gloomy, decadent atmosphere. Prioritize the weathered painterly surface over clean detail. No modern digital concept art, photorealistic render, 3D/CGI, anime, glossy skin, beauty retouching, smooth gradients, clean vector edges, neon, bloom, or polished cinematic color grading. No text, logo, border or watermark.
 
-Style: vintage 1970s–80s dark fantasy paperback cover painting, oil and airbrush look, hand-painted, slightly faded like an old VHS still. Heavy film grain across the whole image, soft bleeding edges, visible paint texture. Strong chiaroscuro with a single dramatic light source and sharply defined, deep black shadows. Limited palette: near-black plus blood red and dusty purple. Gloomy, decadent, ancient atmosphere. No text, no logo, no border, no watermark.
+Palette: near-black, coal gray and rusty orange; ash-gray flesh remains neutral and matte. Lighting: a single low industrial lantern casting hard shadows over the cart, faces and work clothes. Keep the background and shadows predominantly near-black; local colors must distinguish the subject rather than tinting the entire image.
 
-Framing: medium-wide group portrait, both faces and cargo visible.
-```
+Framing: medium-wide square group portrait, both dwarven faces and stocky bodies recognizable, cargo visible, no extra people.

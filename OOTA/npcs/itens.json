@@ -1,8 +1,40 @@
 [
-    { "id": "", "grupo": "", "meta": "",
-    "titulo": "", "texto": "",
+    { "id": "xalith", "grupo": "", "meta": "",
+    "titulo": "Xalith", "texto": "",
     "href": ".html", "imagem": "../assets/npcs/.png", "oculto": true },
 
+        { "id": "gartokkar", "grupo": "", "meta": "",
+    "titulo": "Gartokkar Xundorn", "texto": "",
+    "href": "Gartokkar-Xundorn.html", "imagem": "../assets/npcs/Gartokkar-Xundorn.png", "oculto": true },
+
+        { "id": "themberchaud", "grupo": "", "meta": "",
+    "titulo": "Themberchaud", "texto": "",
+    "href": "Themberchaud.html", "imagem": "../assets/npcs/Themberchaud.png", "oculto": true },
+
+        { "id": "hgraam", "grupo": "", "meta": "",
+    "titulo": "Hgraam", "texto": "",
+    "href": "Hgraam.html", "imagem": "../assets/npcs/Hgraam.png", "oculto": true },
+
+        { "id": "dorhun", "grupo": "", "meta": "",
+    "titulo": "Dorhun", "texto": "",
+    "href": "Dorhun.html", "imagem": "../assets/npcs/Dorhun.png", "oculto": true },
+
+        { "id": "rihuud", "grupo": "", "meta": "",
+    "titulo": "Rihuud", "texto": "",
+    "href": "Rihuud.html", "imagem": "../assets/npcs/Rihuud.png", "oculto": true },
+
+        { "id": "ylsa", "grupo": "", "meta": "",
+    "titulo": "Ylsa Henstak", "texto": "",
+    "href": "Ylsa-Henstak.html", "imagem": "../assets/npcs/Ylsa-Henstak.png", "oculto": true },
+
+        { "id": "errde", "grupo": "", "meta": "",
+    "titulo": "Errde Blackskull", "texto": "",
+    "href": "Errde-Blackskull.html", "imagem": "../assets/npcs/Errde-Blackskull.png", "oculto": true },
+
+            { "id": "werz", "grupo": "", "meta": "",
+    "titulo": "Werz Saltbaron", "texto": "",
+    "href": "Werz-Saltbaron.html", "imagem": "../assets/npcs/Werz-Saltbaron.png", "oculto": true },
+    
   { "id": "buppido", "grupo": "prisioneiro", "meta": "Prisioneiro",
     "titulo": "Buppido", "texto": "O sabio Derro.",
     "href": "Buppido.html", "imagem": "../assets/npcs/Buppido.png", "oculto": false },
@@ -41,19 +73,19 @@
 
   { "id": "asha", "grupo": "drow-velkynvelve", "meta": "Drow de Velkynvelve",
     "titulo": "Asha Vandree", "texto": "A mentirosa branca.",
-    "href": "asha-vandree.html", "imagem": "../assets/npcs/Asha.png", "oculto": true },
+    "href": "asha-vandree.html", "imagem": "../assets/npcs/Asha.png", "oculto": false },
 
   { "id": "ilvara", "grupo": "drow-velkynvelve", "meta": "Drow de Velkynvelve",
     "titulo": "Ilvara Mizzrym", "texto": "A sacerdotisa poderosa.",
-    "href": "ilvara-mizzrym.html", "imagem": "../assets/npcs/Ilvara.png", "oculto": true },
+    "href": "ilvara-mizzrym.html", "imagem": "../assets/npcs/Ilvara.png", "oculto": false },
 
   { "id": "shoor", "grupo": "drow-velkynvelve", "meta": "Drow de Velkynvelve",
     "titulo": "Shoor Vandree", "texto": "O tenente arrogante.",
-    "href": "shoor-vandree.html", "imagem": "../assets/npcs/Shoor.png", "oculto": true },
+    "href": "shoor-vandree.html", "imagem": "../assets/npcs/Shoor.png", "oculto": false },
 
   { "id": "jorlan", "grupo": "drow-velkynvelve", "meta": "Drow de Velkynvelve",
     "titulo": "Jorlan Duskryn", "texto": "O antigo tenente.",
-    "href": "jorlan-duskryn.html", "imagem": "../assets/npcs/Jorlan.png", "oculto": true },
+    "href": "jorlan-duskryn.html", "imagem": "../assets/npcs/Jorlan.png", "oculto": false },
 
   { "id": "demogorgon", "grupo": "lorde-demo", "meta": "Lorde Demonio",
     "titulo": "Demogorgon", "texto": "O senhor dos abismos.",
@@ -71,23 +103,23 @@
     "titulo": "Glooglugogg", "texto": "Filho de Ploop, leal ao pai.",
     "href": "glooglugogg.html", "imagem": "../assets/npcs/Glooglugogg.png", "oculto": true },
 
-        { "id": "Blopp", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
+        { "id": "blopp", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
     "titulo": "Bloppblippodd", "texto": "Filha de Ploop e arquissacerdotisa do culto rival.",
     "href": "bloppblippodd.html", "imagem": "../assets/npcs/Bloppblippodd.png", "oculto": true },
 
-           { "id": "Ploop", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
+           { "id": "ploop", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
     "titulo": "Ploopploopeen", "texto": "Arquissacerdote da Mãe do Mar.",
     "href": "ploopploopeen.html", "imagem": "../assets/npcs/Ploopploopeen.png", "oculto": true },
 
-             { "id": "Spiderbait", "grupo": "kuotoa-sloobu", "meta": "D'os Caminhos de Seda",
+             { "id": "spiderbait", "grupo": "kuotoa-sloobu", "meta": "D'os Caminhos de Seda",
     "titulo": "Spiderbait", "texto": "Acrobata da Seda",
     "href": "Spiderbait.html", "imagem": "../assets/npcs/Spiderbait.png", "oculto": true },
 
-             { "id": "Yuk Yuk", "grupo": "kuotoa-sloobu", "meta": "D'os Caminhos de Seda",
+             { "id": "yuk", "grupo": "kuotoa-sloobu", "meta": "D'os Caminhos de Seda",
     "titulo": "Yuk Yuk", "texto": "Acrobata e Negociador da Seda",
     "href": "Yuk-Yuk.html", "imagem": "../assets/npcs/Yuk Yuk.png", "oculto": true },
 
-             { "id": "Fargas", "grupo": "kuotoa-sloobu", "meta": "Da Tumba de Khaen",
+             { "id": "fargas", "grupo": "kuotoa-sloobu", "meta": "Da Tumba de Khaen",
     "titulo": "Fargas Rumblefoot", "texto": "Sobrevivente de Expedição",
     "href": "Fargas-Rumblefoot.html", "imagem": "../assets/npcs/Fargas Rumblefoot.png", "oculto": true },
 
@@ -101,5 +133,49 @@
 
         { "id": "dawnbringer", "grupo": "tumba-khaen", "meta": "",
     "titulo": "Dawnbringer", "texto": "",
-    "href": "dawnbringer.html", "imagem": "../assets/npcs/Dawnbringer.png", "oculto": true }
+    "href": "dawnbringer.html", "imagem": "../assets/npcs/Dawnbringer.png", "oculto": true },
+
+        { "id": "droki", "grupo": "", "meta": "",
+    "titulo": "Droki", "texto": "",
+    "href": "Droki.html", "imagem": "../assets/npcs/Droki.png", "oculto": true },
+
+        { "id": "rumpadump", "grupo": "", "meta": "",
+    "titulo": "Rumpadump", "texto": "",
+    "href": "Rumpadump.html", "imagem": "../assets/npcs/Rumpadump.png", "oculto": true },
+
+        { "id": "pelek", "grupo": "", "meta": "",
+    "titulo": "Pelek", "texto": "",
+    "href": "Pelek.html", "imagem": "../assets/npcs/Pelek.png", "oculto": true },
+
+        { "id": "narrak", "grupo": "", "meta": "",
+    "titulo": "Narrak", "texto": "",
+    "href": "Narrak.html", "imagem": "../assets/npcs/Narrak.png", "oculto": true },
+
+        { "id": "grula", "grupo": "", "meta": "",
+    "titulo": "Grula Munga", "texto": "",
+    "href": "Grula-Munga.html", "imagem": "../assets/npcs/Grula Munga.png", "oculto": true },
+
+        { "id": "lorthio", "grupo": "", "meta": "",
+    "titulo": "Lorthio Bukbukken", "texto": "",
+    "href": "Lorthio-Bukbukken.html", "imagem": "../assets/npcs/Lorthio Bukbukken.png", "oculto": true },
+
+        { "id": "pliinki", "grupo": "", "meta": "",
+    "titulo": "Pliinki", "texto": "",
+    "href": "Pliinki.html", "imagem": "../assets/npcs/Pliinki.png", "oculto": true },
+
+        { "id": "rei-aranha", "grupo": "", "meta": "",
+    "titulo": "Rei Aranha", "texto": "",
+    "href": "Rei-Aranha.html", "imagem": "../assets/npcs/Rei Aranha.png", "oculto": true },
+
+        { "id": "horgar-stee-shadow-v", "grupo": "", "meta": "",
+    "titulo": "Horgar Steelshadow V", "texto": "",
+    "href": "Horgar-Steelshadow-V.html", "imagem": "../assets/npcs/Horgar Steelshadow V.png", "oculto": true },
+
+        { "id": "shal", "grupo": "", "meta": "",
+    "titulo": "Shal", "texto": "",
+    "href": "Shal.html", "imagem": "../assets/npcs/Shal.png", "oculto": true },
+
+        { "id": "kazook", "grupo": "", "meta": "",
+    "titulo": "Kazook Pickshine", "texto": "",
+    "href": "kazook-pickshine.html", "imagem": "../assets/npcs/Kazook Pickshine.png", "oculto": true }
 ]
