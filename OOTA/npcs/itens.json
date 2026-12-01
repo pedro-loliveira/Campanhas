@@ -1,4 +1,8 @@
 [
+    { "id": "", "grupo": "", "meta": "",
+    "titulo": "", "texto": "",
+    "href": ".html", "imagem": "../assets/npcs/.png", "oculto": true },
+
   { "id": "buppido", "grupo": "prisioneiro", "meta": "Prisioneiro",
     "titulo": "Buppido", "texto": "O sabio Derro.",
     "href": "Buppido.html", "imagem": "../assets/npcs/Buppido.png", "oculto": false },
@@ -49,5 +53,53 @@
 
   { "id": "jorlan", "grupo": "drow-velkynvelve", "meta": "Drow de Velkynvelve",
     "titulo": "Jorlan Duskryn", "texto": "O antigo tenente.",
-    "href": "jorlan-duskryn.html", "imagem": "../assets/npcs/Jorlan.png", "oculto": true }
+    "href": "jorlan-duskryn.html", "imagem": "../assets/npcs/Jorlan.png", "oculto": true },
+
+  { "id": "demogorgon", "grupo": "lorde-demo", "meta": "Lorde Demonio",
+    "titulo": "Demogorgon", "texto": "O senhor dos abismos.",
+    "href": "demogorgon.html", "imagem": "../assets/npcs/Demogorgon.png", "oculto": true },
+
+  { "id": "hemeth", "grupo": "Gracklstugh", "meta": "Duergar de Gracklstugh",
+    "titulo": "Hemeth", "texto": "O contato duergar.",
+    "href": "Hemeth.html", "imagem": "../assets/npcs/Hemeth.png", "oculto": true },
+
+    { "id": "klib", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
+    "titulo": "Klibdoloogut", "texto": "Guarda do altar do Pai das Profundezas.",
+    "href": "klibdoloogut.html", "imagem": "../assets/npcs/Klibdoloogut.png", "oculto": true },
+
+    { "id": "gloob", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
+    "titulo": "Glooglugogg", "texto": "Filho de Ploop, leal ao pai.",
+    "href": "glooglugogg.html", "imagem": "../assets/npcs/Glooglugogg.png", "oculto": true },
+
+        { "id": "Blopp", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
+    "titulo": "Bloppblippodd", "texto": "Filha de Ploop e arquissacerdotisa do culto rival.",
+    "href": "bloppblippodd.html", "imagem": "../assets/npcs/Bloppblippodd.png", "oculto": true },
+
+           { "id": "Ploop", "grupo": "kuotoa-sloobu", "meta": "Kuo-toa de Sloobludop",
+    "titulo": "Ploopploopeen", "texto": "Arquissacerdote da Mãe do Mar.",
+    "href": "ploopploopeen.html", "imagem": "../assets/npcs/Ploopploopeen.png", "oculto": true },
+
+             { "id": "Spiderbait", "grupo": "kuotoa-sloobu", "meta": "D'os Caminhos de Seda",
+    "titulo": "Spiderbait", "texto": "Acrobata da Seda",
+    "href": "Spiderbait.html", "imagem": "../assets/npcs/Spiderbait.png", "oculto": true },
+
+             { "id": "Yuk Yuk", "grupo": "kuotoa-sloobu", "meta": "D'os Caminhos de Seda",
+    "titulo": "Yuk Yuk", "texto": "Acrobata e Negociador da Seda",
+    "href": "Yuk-Yuk.html", "imagem": "../assets/npcs/Yuk Yuk.png", "oculto": true },
+
+             { "id": "Fargas", "grupo": "kuotoa-sloobu", "meta": "Da Tumba de Khaen",
+    "titulo": "Fargas Rumblefoot", "texto": "Sobrevivente de Expedição",
+    "href": "Fargas-Rumblefoot.html", "imagem": "../assets/npcs/Fargas Rumblefoot.png", "oculto": true },
+
+        { "id": "blurg", "grupo": "sociedade-brilhantez", "meta": "Sociedade Brilhantez",
+    "titulo": "Blurg", "texto": "",
+    "href": "blurg.html", "imagem": "../assets/npcs/Blurg.png", "oculto": true },
+
+        { "id": "brysis", "grupo": "tumba-khaen", "meta": "",
+    "titulo": "Brysis de Khaem", "texto": "",
+    "href": "brysis.html", "imagem": "../assets/npcs/Brysis de Khaem.png", "oculto": true },
+
+        { "id": "dawnbringer", "grupo": "tumba-khaen", "meta": "",
+    "titulo": "Dawnbringer", "texto": "",
+    "href": "dawnbringer.html", "imagem": "../assets/npcs/Dawnbringer.png", "oculto": true }
 ]

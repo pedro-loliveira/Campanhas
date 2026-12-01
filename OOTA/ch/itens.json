@@ -1,6 +1,31 @@
 [
-  { "meta":"Fluxograma", "titulo": "Fluxograma",       "texto": "Mapeamento de como os eventos se desenham",             "href": "fluxograma.html" },
-  { "meta":"Capitulo 1" ,"titulo": "Fuga de Velkynvelve",       "texto": "",             "href": "ch1.html" }
+  { "id": "Fluxo", "meta":"Fluxograma", "titulo": "Fluxograma",       "texto": "Mapeamento de como os eventos se desenham",             "href": "fluxograma.html" },
+  { "id": "ch1", "meta":"Capitulo 1" ,"titulo": "Fuga de Velkynvelve",       "texto": "",             "href": "ch1.html" },
+    {
+    "id": "ch3",
+    "titulo": "O Lago Sombrio",
+    "meta": "Capítulo 3",
+    "texto": "Sloobludop, fanatismo religioso e o horror que emerge das profundezas.",
+    "href": "ch3.html"
+},
+
+{
+    "id": "ch3-5",
+    "titulo": "Os Caminhos de Seda",
+    "meta": "Capítulo 3.5",
+    "texto": "A travessia do grande abismo das teias.",
+    "href": "ch3-5.html"
+},
+{
+    "id": "ch3-6",
+    "titulo": "A Tumba Perdida de Khaem",
+    "meta": "Capítulo 3.6",
+    "texto": "Uma voz nas profundezas e os segredos de uma antiga civilização.",
+    "href": "ch3-6.html"
+},
+
+  { "id": "ch4", "meta":"Capitulo 4" ,"titulo": "Cidade das Laminas",       "texto": "",             "href": "ch4.html" }
+
 ]
 
 
