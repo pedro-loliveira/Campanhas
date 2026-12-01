@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travessia — Velkynvelve a Sloobludop</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+    <style>
+        .rota-dia {
+            scroll-margin-top: 90px;
+            margin: 2rem 0
+        }
+
+        .rota-nos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+            gap: 1rem
+        }
+
+        .rota-no {
+            border: 1px solid var(--cor-borda);
+            background: var(--cor-card);
+            padding: 1.2rem;
+            border-radius: var(--raio);
+            min-width: 0
+        }
+
+        .rota-no h3 {
+            margin: 0 0 .7rem;
+            padding: 0
+        }
+
+        .rota-no h3::before {
+            content: none
+        }
+
+        .rota-no p {
+            margin: .6rem 0
+        }
+
+        .rota-tipo {
+            color: var(--cor-destaque);
+            font-weight: bold
+        }
+
+        .rota-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .5rem;
+            margin: 1rem 0
+        }
+
+        .rota-trilha {
+            overflow-wrap: anywhere;
+            color: var(--cor-destaque);
+            font-weight: bold
+        }
+
+        .rota-secreto {
+            border-style: dashed
+        }
+
+        .rota-descanso {
+            margin: 1rem 0
+        }
+
+        .rota-no:target {
+            outline: 2px solid var(--cor-destaque);
+            scroll-margin-top: 90px
+        }
+
+        .rota-no a,
+        .rota-trilha a {
+            text-decoration: underline
+        }
+
+        .rota-narracao {
+            font-style: italic
+        }
+
+        .content-layout-sembarra {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 0
+        }
+    </style>
+    <style>
+        .rota-mapa {
+            margin: 2rem 0;
+            scroll-margin-top: 95px
+        }
+
+        .rota-mapa-scroll {
+            overflow-x: auto;
+            max-width: 100%;
+            border: 1px solid var(--cor-borda);
+            border-radius: var(--raio);
+            background: var(--cor-fundo-secundario);
+            scrollbar-color: var(--cor-destaque) var(--cor-fundo);
+            padding: 8px
+        }
+
+        .rota-svg {
+            display: block;
+            max-width: none;
+            width: 3900px;
+            height: 510px;
+            color: var(--cor-texto-secundario);
+            font-family: var(--fonte-corpo)
+        }
+
+        .rota-faixa {
+            fill: var(--cor-card);
+            opacity: .55
+        }
+
+        .rota-fronteira {
+            stroke: var(--cor-borda);
+            stroke-dasharray: 5 5
+        }
+
+        .rota-ligacao {
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.6;
+            opacity: .8
+        }
+
+        .rota-dia-svg {
+            fill: var(--cor-destaque);
+            text-anchor: middle;
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 2px
+        }
+
+        .rota-desc-svg {
+            fill: currentColor;
+            font-size: 12px
+        }
+
+        .rota-forma {
+            stroke: currentColor;
+            stroke-width: 2;
+            fill: var(--cor-card)
+        }
+
+        .rota-link-svg {
+            color: var(--cor-destaque)
+        }
+
+        .rota-link-svg.combate,
+        .rota-link-svg.elite {
+            color: #c16b70
+        }
+
+        .rota-link-svg.perigo {
+            color: #c39b59
+        }
+
+        .rota-link-svg.decisao {
+            color: #a48abe
+        }
+
+        .rota-link-svg.encontro {
+            color: #91a6bb
+        }
+
+        .rota-link-svg.pausa,
+        .rota-link-svg.secreto {
+            color: #87ad90
+        }
+
+        .rota-id-svg,
+        .rota-nome-svg {
+            fill: var(--cor-texto);
+            font-size: 12px;
+            font-weight: bold
+        }
+
+        .rota-nome-svg {
+            font-weight: normal
+        }
+
+        .rota-hit {
+            fill: transparent;
+            stroke: transparent
+        }
+
+        .rota-link-svg:hover .rota-hit,
+        .rota-link-svg:focus-visible .rota-hit {
+            stroke: var(--cor-destaque);
+            fill: var(--cor-card-hover)
+        }
+
+        .rota-link-svg:hover .rota-forma {
+            stroke-width: 3
+        }
+
+        .rota-voltar {
+            display: inline-block;
+            margin-top: .75rem;
+            color: var(--cor-destaque);
+            font-size: .85rem
+        }
+
+        .rota-no {
+            scroll-margin-top: 100px
+        }
+
+        .rota-mapa-scroll:focus-visible {
+            outline: 2px solid var(--cor-destaque)
+        }
+    </style>
+</head>
+
+<body>
+    <div class="site-wrapper">
+        <header class="site-header" data-site-header></header>
+        <main class="site-main secao">
+            <div class="container content-layout-sembarra">
+                <article class="prosa">
+                    <div class="page-header">
+                        <!-- Símbolo opcional: <div class="simbolo-secao"><img src="../assets/images/simbolos/viagem.svg" alt=""></div> --><span
+                            class="badge badge-perigo">Guia do Mestre · Nível 2</span>
+                        <h1>De Velkynvelve a Sloobludop</h1>
+                        <p>Oito dias de travessia pelo Subterrâneo · 4–5 personagens de nível 2.</p>
+                    </div>
+                    <!-- Arte opcional: <figure class="media-destaque moldura-ornamental"><img src="../assets/images/rota.jpg" alt=""><figcaption>Travessia pelo Subterrâneo</figcaption></figure> -->
+                    <div class="bloco-texto">
+                        <p>Material exclusivo do Mestre. Descrições em itálico são sugestões de narração; não revele as
+                            mecânicas ou os nós secretos aos jogadores.</p>
+                        <p>Decisões não consomem nós. Elite vale dois e encerra o dia. Descanso longo é marcador entre
+                            dias; pausa segura exige abastecimento. As três pausas seguras possíveis são N06, N12B e
+                            N17; N02S e N20A são recompensas, não pausas seguras.</p>
+                        <p>● Combate · ◎ Elite · ▲ Perigo · ▭ Encontro · ◇ Decisão · ⬭ Pausa/recompensa · elipse
+                            tracejada: segredo.</p>
+                        <p>XP ajustado: 4 PJs — Fácil 200, Médio 400, Difícil 600, Letal 800; 5 PJs — 250, 500, 750,
+                            1000. Valores abaixo são para PJs, sem ajuste por aliados. NPCs podem reduzir a dificuldade
+                            efetiva, mas avalie sua contribuição real. O ritmo de 6–8 encontros médios/difíceis é uma
+                            referência, não obrigação; mantenha o desgaste de água e comida.</p>
+                    </div>
+                    <section class="rota-mapa" id="fluxograma">
+                        <h2>Fluxograma da travessia</h2>
+                        <p>Role horizontalmente para percorrer os oito dias. Clique em qualquer forma para abrir a
+                            descrição do nó; clique no título do dia para ir à seção correspondente. DL indica descanso
+                            longo, não um nó.</p>
+                        <!-- SVG inline: altere as coordenadas e ligações aqui para modificar a rota. -->
+                        <div class="rota-mapa-scroll" tabindex="0" aria-label="Fluxograma com rolagem horizontal"><svg
+                                class="rota-svg" viewBox="0 0 3900 510" width="3900" height="510" role="group"
+                                aria-label="Fluxograma navegável dos oito dias" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <marker id="rota-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6"
+                                        markerHeight="6" orient="auto-start-reverse">
+                                        <path d="M0 0L10 5L0 10Z" fill="currentColor" />
+                                    </marker>
+                                </defs>
+                                <rect class="rota-faixa" x="3" y="4" width="644" height="490" rx="6" /><a
+                                    href="#dia-1"><text class="rota-dia-svg" x="325.0" y="30">DIA 1</text></a>
+                                <path class="rota-fronteira" d="M650 40 V490" /><text class="rota-desc-svg" x="642"
+                                    y="485" text-anchor="end">DL 1</text>
+                                <rect class="rota-faixa" x="653" y="4" width="394" height="490" rx="6" /><a
+                                    href="#dia-2"><text class="rota-dia-svg" x="850.0" y="30">DIA 2</text></a>
+                                <path class="rota-fronteira" d="M1050 40 V490" /><text class="rota-desc-svg" x="1042"
+                                    y="485" text-anchor="end">DL 2</text>
+                                <rect class="rota-faixa" x="1053" y="4" width="394" height="490" rx="6" /><a
+                                    href="#dia-3"><text class="rota-dia-svg" x="1250.0" y="30">DIA 3</text></a>
+                                <path class="rota-fronteira" d="M1450 40 V490" /><text class="rota-desc-svg" x="1442"
+                                    y="485" text-anchor="end">DL 3</text>
+                                <rect class="rota-faixa" x="1453" y="4" width="594" height="490" rx="6" /><a
+                                    href="#dia-4"><text class="rota-dia-svg" x="1750.0" y="30">DIA 4</text></a>
+                                <path class="rota-fronteira" d="M2050 40 V490" /><text class="rota-desc-svg" x="2042"
+                                    y="485" text-anchor="end">DL 4</text>
+                                <rect class="rota-faixa" x="2053" y="4" width="294" height="490" rx="6" /><a
+                                    href="#dia-5"><text class="rota-dia-svg" x="2200.0" y="30">DIA 5</text></a>
+                                <path class="rota-fronteira" d="M2350 40 V490" /><text class="rota-desc-svg" x="2342"
+                                    y="485" text-anchor="end">DL 5</text>
+                                <rect class="rota-faixa" x="2353" y="4" width="394" height="490" rx="6" /><a
+                                    href="#dia-6"><text class="rota-dia-svg" x="2550.0" y="30">DIA 6</text></a>
+                                <path class="rota-fronteira" d="M2750 40 V490" /><text class="rota-desc-svg" x="2742"
+                                    y="485" text-anchor="end">DL 6</text>
+                                <rect class="rota-faixa" x="2753" y="4" width="594" height="490" rx="6" /><a
+                                    href="#dia-7"><text class="rota-dia-svg" x="3050.0" y="30">DIA 7</text></a>
+                                <path class="rota-fronteira" d="M3350 40 V490" /><text class="rota-desc-svg" x="3342"
+                                    y="485" text-anchor="end">DL 7</text>
+                                <rect class="rota-faixa" x="3353" y="4" width="464" height="490" rx="6" /><a
+                                    href="#dia-8"><text class="rota-dia-svg" x="3585.0" y="30">DIA 8</text></a>
+                                <path class="rota-fronteira" d="M3820 40 V490" /><text class="rota-desc-svg" x="3812"
+                                    y="485" text-anchor="end">DL 8</text>
+                                <path class="rota-ligacao" d="M185 220 H235.0 V100 H281" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M185 220 H235.0 V270 H281" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M345 100 H402.5 V100 H456" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M345 270 H402.5 V270 H456" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M345 270 H402.5 V410 H456" marker-end="url(#rota-seta)"
+                                    stroke-dasharray="5 5" />
+                                <path class="rota-ligacao" d="M520 100 H602.5 V220 H681" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M520 270 H602.5 V220 H681" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M520 410 H602.5 V220 H681" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M745 220 H782.5 V220 H816" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M880 220 H917.5 V220 H951" marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1015 220 H1050.0 V220 H1081"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1145 220 H1182.5 V220 H1216"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1280 220 H1317.5 V220 H1351"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1415 220 H1452.5 V220 H1486"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1550 220 H1620.0 V100 H1686"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1550 220 H1620.0 V340 H1686"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1750 100 H1820.0 V100 H1886"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1750 340 H1820.0 V340 H1886"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1950 100 H2020.0 V220 H2086"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M1950 340 H2020.0 V220 H2086"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2150 220 H2195.0 V220 H2236"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2300 220 H2342.5 V220 H2381"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2445 220 H2482.5 V220 H2516"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2580 220 H2617.5 V220 H2651"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2715 220 H2752.5 V220 H2786"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2850 220 H2945.0 V100 H3036"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M2850 220 H2910.0 V340 H2966"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M3100 100 H3245.0 V100 H3386"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M3030 340 H3115.0 V340 H3196"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M3450 100 H3505.0 V220 H3556"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M3260 340 H3410.0 V220 H3556"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M3620 220 H3670.0 V220 H3716"
+                                    marker-end="url(#rota-seta)" />
+                                <path class="rota-ligacao" d="M65 220H120" marker-end="url(#rota-seta)" /><text x="36"
+                                    y="224" text-anchor="middle" class="rota-id-svg">INÍCIO</text><a
+                                    class="rota-link-svg decisao" href="#N01" aria-label="N01: Duas bocas de túnel">
+                                    <title>N01 — Duas bocas de túnel</title>
+                                    <g transform="translate(155 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -29 L32 0 L0 29 L-32 0 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N01</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Duas bocas de túnel</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N02A" aria-label="N02A: Caçadores drow">
+                                    <title>N02A — Caçadores drow</title>
+                                    <g transform="translate(315 100)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N02A</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Caçadores drow</text>
+                                    </g>
+                                </a><a class="rota-link-svg perigo" href="#N03A" aria-label="N03A: Ponte rachada">
+                                    <title>N03A — Ponte rachada</title>
+                                    <g transform="translate(490 100)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -30 L30 24 H-30 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N03A</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Ponte rachada</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N02B"
+                                    aria-label="N02B: Acampamento abandonado">
+                                    <title>N02B — Acampamento abandonado</title>
+                                    <g transform="translate(315 270)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N02B</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Acampamento</text><text
+                                            class="rota-nome-svg" y="59" text-anchor="middle">abandonado</text>
+                                    </g>
+                                </a><a class="rota-link-svg perigo" href="#N03B" aria-label="N03B: Ar viciado">
+                                    <title>N03B — Ar viciado</title>
+                                    <g transform="translate(490 270)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -30 L30 24 H-30 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N03B</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Ar viciado</text>
+                                    </g>
+                                </a><a class="rota-link-svg secreto" href="#N02S"
+                                    aria-label="N02S: Esconderijo de contrabandistas">
+                                    <title>N02S — Esconderijo de contrabandistas</title>
+                                    <g transform="translate(490 410)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <ellipse rx="33" ry="23" stroke-dasharray="5 4" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">?</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Esconderijo de</text><text
+                                            class="rota-nome-svg" y="59" text-anchor="middle">contrabandistas</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N04" aria-label="N04: Enxame de insetos">
+                                    <title>N04 — Enxame de insetos</title>
+                                    <g transform="translate(715 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N04</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Enxame de insetos</text>
+                                    </g>
+                                </a><a class="rota-link-svg perigo" href="#N05" aria-label="N05: Desabamento">
+                                    <title>N05 — Desabamento</title>
+                                    <g transform="translate(850 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -30 L30 24 H-30 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N05</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Desabamento</text>
+                                    </g>
+                                </a><a class="rota-link-svg pausa" href="#N06" aria-label="N06: Poço e cogumelos">
+                                    <title>N06 — Poço e cogumelos</title>
+                                    <g transform="translate(985 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <ellipse rx="33" ry="23" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N06</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Poço e cogumelos</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N07" aria-label="N07: Patrulha duergar">
+                                    <title>N07 — Patrulha duergar</title>
+                                    <g transform="translate(1115 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N07</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Patrulha duergar</text>
+                                    </g>
+                                </a><a class="rota-link-svg perigo" href="#N08" aria-label="N08: Esporo-gás flutuante">
+                                    <title>N08 — Esporo-gás flutuante</title>
+                                    <g transform="translate(1250 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -30 L30 24 H-30 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N08</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Esporo-gás</text><text
+                                            class="rota-nome-svg" y="59" text-anchor="middle">flutuante</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N09"
+                                    aria-label="N09: Estirges no acampamento">
+                                    <title>N09 — Estirges no acampamento</title>
+                                    <g transform="translate(1385 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N09</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Estirges no</text><text
+                                            class="rota-nome-svg" y="59" text-anchor="middle">acampamento</text>
+                                    </g>
+                                </a><a class="rota-link-svg decisao" href="#N10"
+                                    aria-label="N10: Galeria seca ou rio subterrâneo">
+                                    <title>N10 — Galeria seca ou rio subterrâneo</title>
+                                    <g transform="translate(1520 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -29 L32 0 L0 29 L-32 0 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N10</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Galeria seca ou
+                                            rio</text><text class="rota-nome-svg" y="59"
+                                            text-anchor="middle">subterrâneo</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N11A" aria-label="N11A: Aranhas gigantes">
+                                    <title>N11A — Aranhas gigantes</title>
+                                    <g transform="translate(1720 100)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N11A</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Aranhas gigantes</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N12A" aria-label="N12A: Ruína esquecida">
+                                    <title>N12A — Ruína esquecida</title>
+                                    <g transform="translate(1920 100)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N12A</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Ruína esquecida</text>
+                                    </g>
+                                </a><a class="rota-link-svg perigo" href="#N11B" aria-label="N11B: Travessia do rio">
+                                    <title>N11B — Travessia do rio</title>
+                                    <g transform="translate(1720 340)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -30 L30 24 H-30 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N11B</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Travessia do rio</text>
+                                    </g>
+                                </a><a class="rota-link-svg pausa" href="#N12B"
+                                    aria-label="N12B: Banco de areia com peixes cegos">
+                                    <title>N12B — Banco de areia com peixes cegos</title>
+                                    <g transform="translate(1920 340)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <ellipse rx="33" ry="23" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N12B</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Banco de areia
+                                            com</text><text class="rota-nome-svg" y="59" text-anchor="middle">peixes
+                                            cegos</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N13" aria-label="N13: Caçadores drow">
+                                    <title>N13 — Caçadores drow</title>
+                                    <g transform="translate(2120 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N13</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Caçadores drow</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N14" aria-label="N14: Fugitivo ferido">
+                                    <title>N14 — Fugitivo ferido</title>
+                                    <g transform="translate(2270 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N14</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Fugitivo ferido</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N15" aria-label="N15: Sinais kuo-toa">
+                                    <title>N15 — Sinais kuo-toa</title>
+                                    <g transform="translate(2415 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N15</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Sinais kuo-toa</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N16" aria-label="N16: Darkmantles">
+                                    <title>N16 — Darkmantles</title>
+                                    <g transform="translate(2550 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N16</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Darkmantles</text>
+                                    </g>
+                                </a><a class="rota-link-svg pausa" href="#N17" aria-label="N17: Poço de água limpa">
+                                    <title>N17 — Poço de água limpa</title>
+                                    <g transform="translate(2685 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <ellipse rx="33" ry="23" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N17</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Poço de água limpa</text>
+                                    </g>
+                                </a><a class="rota-link-svg decisao" href="#N18"
+                                    aria-label="N18: Margem do Lago Sombrio">
+                                    <title>N18 — Margem do Lago Sombrio</title>
+                                    <g transform="translate(2820 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -29 L32 0 L0 29 L-32 0 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N18</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Margem do Lago</text><text
+                                            class="rota-nome-svg" y="59" text-anchor="middle">Sombrio</text>
+                                    </g>
+                                </a><a class="rota-link-svg elite" href="#N19A" aria-label="N19A: Algo sob a jangada">
+                                    <title>N19A — Algo sob a jangada</title>
+                                    <g transform="translate(3070 100)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="28" />
+                                            <circle r="22" fill="none" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N19A</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Algo sob a jangada</text>
+                                    </g>
+                                </a><a class="rota-link-svg perigo" href="#N19B" aria-label="N19B: Rocha escorregadia">
+                                    <title>N19B — Rocha escorregadia</title>
+                                    <g transform="translate(3000 340)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <path d="M0 -30 L30 24 H-30 Z" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N19B</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Rocha escorregadia</text>
+                                    </g>
+                                </a><a class="rota-link-svg combate" href="#N20B" aria-label="N20B: Geleia ocre">
+                                    <title>N20B — Geleia ocre</title>
+                                    <g transform="translate(3230 340)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <circle r="25" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N20B</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Geleia ocre</text>
+                                    </g>
+                                </a><a class="rota-link-svg pausa" href="#N20A"
+                                    aria-label="N20A: Naufrágio de barco kuo-toa">
+                                    <title>N20A — Naufrágio de barco kuo-toa</title>
+                                    <g transform="translate(3420 100)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <ellipse rx="33" ry="23" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N20A</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Naufrágio de
+                                            barco</text><text class="rota-nome-svg" y="59"
+                                            text-anchor="middle">kuo-toa</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N21" aria-label="N21: Sentinelas kuo-toa">
+                                    <title>N21 — Sentinelas kuo-toa</title>
+                                    <g transform="translate(3590 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N21</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Sentinelas kuo-toa</text>
+                                    </g>
+                                </a><a class="rota-link-svg encontro" href="#N22"
+                                    aria-label="N22: Chegada a Sloobludop">
+                                    <title>N22 — Chegada a Sloobludop</title>
+                                    <g transform="translate(3750 220)">
+                                        <rect class="rota-hit" x="-63" y="-34" width="126" height="115" rx="5" />
+                                        <g class="rota-forma">
+                                            <rect x="-30" y="-23" width="60" height="46" rx="2" />
+                                        </g><text class="rota-id-svg" y="5" text-anchor="middle">N22</text><text
+                                            class="rota-nome-svg" y="44" text-anchor="middle">Chegada a</text><text
+                                            class="rota-nome-svg" y="59" text-anchor="middle">Sloobludop</text>
+                                    </g>
+                                </a>
+                            </svg></div>
+                    </section>
+                    <nav class="rota-nav" aria-label="Dias da viagem"><a class="btn btn-pequeno" href="#dia-1">Dia
+                            1</a><a class="btn btn-pequeno" href="#dia-2">Dia 2</a><a class="btn btn-pequeno"
+                            href="#dia-3">Dia 3</a><a class="btn btn-pequeno" href="#dia-4">Dia 4</a><a
+                            class="btn btn-pequeno" href="#dia-5">Dia 5</a><a class="btn btn-pequeno" href="#dia-6">Dia
+                            6</a><a class="btn btn-pequeno" href="#dia-7">Dia 7</a><a class="btn btn-pequeno"
+                            href="#dia-8">Dia 8</a></nav>
+                    <section class="rota-dia" id="dia-1">
+                        <h2>Dia 1 — A saída</h2>
+                        <p class="rota-trilha"><a href="#N01">N01</a> → <a href="#N02A">N02A</a> → <a
+                                href="#N03A">N03A</a> / <a href="#N02B">N02B</a> → <a href="#N03B">N03B</a> ou <a
+                                href="#N02S">N02S</a> → <a href="#N04">N04</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N01"><span class="rota-tipo">N01 · ◇ Decisão</span>
+                                <h3>Duas bocas de túnel</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">O corredor se divide sob uma arcada natural. À esquerda, pedra
+                                    seca e marcas de botas; à direita, um sopro úmido carrega cheiro de fungos.</p>
+                                <p><strong>Condução:</strong> Escolha: túnel alto (<a href="#N02A">N02A</a>) ou galeria
+                                    baixa (<a href="#N02B">N02B</a>). Shuushar reconhece o cheiro do lago. Não conta
+                                    como nó.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N02A"><span class="rota-tipo">N02A · ● Combate</span>
+                                <h3>Caçadores drow</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma passagem estreita entre colunas de basalto termina em uma
+                                    curva. Vozes abafadas e o ruído de equipamento anunciam uma patrulha.</p>
+                                <p><strong>Condução:</strong> 3 drow comuns; XP ajustado 300 (Fácil para 4 ou 5). Dois
+                                    usam bestas de mão com veneno. Permita esconderijo, rastro falso ou fuga. Espólio
+                                    possível: corda de seda, virotes e veneno recuperável a critério do Mestre. → <a
+                                        href="#N03A">N03A</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N03A"><span class="rota-tipo">N03A · ▲ Perigo</span>
+                                <h3>Ponte rachada</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma laje de pedra atravessa um fosso de seis metros. Rachaduras
+                                    cortam sua superfície e fragmentos caem no escuro.</p>
+                                <p><strong>Condução:</strong> Atletismo ou Acrobacia CD 12; falha: queda de 2d6. A corda
+                                    de seda permite estabelecer segurança antes da travessia. → <a href="#N04">N04</a>.
+                                </p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N02B"><span class="rota-tipo">N02B · ▭ Encontro</span>
+                                <h3>Acampamento abandonado</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma reentrância úmida guarda cinzas frias, trapos e um mapa
+                                    rabiscado sobre pedra. Não há sinal dos antigos ocupantes.</p>
+                                <p><strong>Condução:</strong> O mapa alerta sobre algo na água. Percepção ou
+                                    Investigação CD 13 revela a passagem secreta. → <a href="#N03B">N03B</a> ou <a
+                                        href="#N02S">N02S</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no rota-secreto" id="N02S"><span class="rota-tipo">N02S · ⬭
+                                    Segredo</span>
+                                <h3>Esconderijo de contrabandistas</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Atrás de pedras empilhadas, uma fenda estreita abre para um
+                                    depósito seco, protegido da umidade.</p>
+                                <p><strong>Condução:</strong> Secreto: suprimentos para um dia e um item pequeno.
+                                    Substitui <a href="#N03B">N03B</a>; não é descanso seguro garantido. → <a
+                                        href="#N04">N04</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N03B"><span class="rota-tipo">N03B · ▲ Perigo</span>
+                                <h3>Ar viciado</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">O teto desce e o túnel perde a corrente de ar. Um cheiro acre
+                                    cresce a cada passo.</p>
+                                <p><strong>Condução:</strong> Sobrevivência CD 12 para identificar/evitar o bolsão ou
+                                    salvaguarda de Constituição CD 12 ao atravessar. Falha: 1d6 de veneno e desvantagem
+                                    por uma hora (sugestão: apenas testes físicos). Buppido ajuda. → <a
+                                        href="#N04">N04</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 1</strong>
+                            <p>Comum, após a convergência.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-2">
+                        <h2>Dia 2 — O túnel vivo</h2>
+                        <p class="rota-trilha"><a href="#N04">N04</a> → <a href="#N05">N05</a> → <a href="#N06">N06</a>
+                            → <a href="#N07">N07</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N04"><span class="rota-tipo">N04 · ● Combate</span>
+                                <h3>Enxame de insetos</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">A parede parece se mover. Insetos brotam de fissuras e se
+                                    espalham pelo chão, atraídos pela passagem do grupo.</p>
+                                <p><strong>Condução:</strong> 2 enxames de insetos: 300 XP ajustado (Fácil/Fácil); 3:
+                                    600 (Difícil/Médio). Resistência a dano físico conforme ficha; fogo e área são
+                                    úteis. → <a href="#N05">N05</a>.</p><a class="rota-voltar" href="#fluxograma">↑
+                                    Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N05"><span class="rota-tipo">N05 · ▲ Perigo</span>
+                                <h3>Desabamento</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Pedras pequenas caem de uma abóbada fraturada; um estalo ecoa
+                                    pelo corredor antes de parte do teto ceder.</p>
+                                <p><strong>Condução:</strong> Salvaguarda de Destreza CD 12; falha: 2d6 e soterramento.
+                                    Sugestão: ação e Atletismo CD 12 para libertar a vítima, com ajuda possível. → <a
+                                        href="#N06">N06</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N06"><span class="rota-tipo">N06 · ⬭ Pausa / recompensa</span>
+                                <h3>Poço e cogumelos</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma câmara de teto alto abriga um poço de água límpida e fungos
+                                    junto às pedras. Há uma plataforma seca para acampar.</p>
+                                <p><strong>Condução:</strong> Sobrevivência CD 10 para identificar comida e obter água;
+                                    Buppido ajuda. Pausa segura, abastecimento de cerca de dois dias. → <a
+                                        href="#N07">N07</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 2</strong>
+                            <p>Seguro em N06; provisões para cerca de dois dias.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-3">
+                        <h2>Dia 3 — Território duergar</h2>
+                        <p class="rota-trilha"><a href="#N07">N07</a> → <a href="#N08">N08</a> → <a href="#N09">N09</a>
+                            → <a href="#N10">N10</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N07"><span class="rota-tipo">N07 · ▭ Encontro</span>
+                                <h3>Patrulha duergar</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Marcas de ferramentas e sulcos de carga aparecem nas paredes.
+                                    Dois guardas bloqueiam a galeria de mineração.</p>
+                                <p><strong>Condução:</strong> Negociar, mentir ou desviar. Eldeth reage mal. Se houver
+                                    combate: 2 duergar, 600 XP ajustado (Difícil/Médio). → <a href="#N08">N08</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N08"><span class="rota-tipo">N08 · ▲ Perigo</span>
+                                <h3>Esporo-gás flutuante</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma esfera suspensa, semelhante a um observador, deriva
+                                    lentamente sobre uma depressão da caverna.</p>
+                                <p><strong>Condução:</strong> Natureza ou Arcanismo CD 15 identifica o gas spore. Ao
+                                    morrer: 6d6 de veneno, salvaguarda de Constituição CD 15, raio de 6 m; consulte a
+                                    ficha para a doença e demais efeitos. Evite combater de perto. → <a
+                                        href="#N09">N09</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N09"><span class="rota-tipo">N09 · ● Combate</span>
+                                <h3>Estirges no acampamento</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">O grupo encontra um nicho para repousar. Durante a noite,
+                                    pequenas silhuetas descem de fendas no teto, atraídas pelo calor.</p>
+                                <p><strong>Condução:</strong> 5 estirges: 250 XP ajustado (Fácil/Fácil). Use a regra de
+                                    interrupção do descanso de 2014 adotada na mesa; combate breve não precisa anulá-lo.
+                                    Gatilho opcional para Topsy e Turvy. → <a href="#N10">N10</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 3</strong>
+                            <p>Comum, após N09.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-4">
+                        <h2>Dia 4 — Seca ou rio</h2>
+                        <p class="rota-trilha"><a href="#N10">N10</a> → <a href="#N11A">N11A</a> → <a
+                                href="#N12A">N12A</a> / <a href="#N11B">N11B</a> → <a href="#N12B">N12B</a> → <a
+                                href="#N13">N13</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N10"><span class="rota-tipo">N10 · ◇ Decisão</span>
+                                <h3>Galeria seca ou rio subterrâneo</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma galeria elevada segue por pedra seca; abaixo, o som de
+                                    correnteza anuncia um caminho junto ao rio.</p>
+                                <p><strong>Condução:</strong> Escolha: galeria seca (<a href="#N11A">N11A</a>), com
+                                    informação; rio (<a href="#N11B">N11B</a>), com possibilidade de alimento. Não conta
+                                    como nó.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N11A"><span class="rota-tipo">N11A · ● Combate</span>
+                                <h3>Aranhas gigantes</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Fios grossos atravessam uma câmara de pilares. Restos
+                                    embrulhados balançam acima de um caminho quase livre.</p>
+                                <p><strong>Condução:</strong> 2 aranhas gigantes: 600 XP ajustado (Difícil/Médio). Fogo,
+                                    desvio pelo teto ou retirada são alternativas. → <a href="#N12A">N12A</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N12A"><span class="rota-tipo">N12A · ▭ Encontro</span>
+                                <h3>Ruína esquecida</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Blocos talhados emergem da rocha. Inscrições desgastadas
+                                    mostram figuras anfíbias e uma forma indistinta sob ondas.</p>
+                                <p><strong>Condução:</strong> Pistas sobre kuo-toa e a criatura do lago; Shuushar pode
+                                    interpretar parte delas. → <a href="#N13">N13</a>.</p><a class="rota-voltar"
+                                    href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N11B"><span class="rota-tipo">N11B · ▲ Perigo</span>
+                                <h3>Travessia do rio</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">A passagem desaparece sob uma corrente escura. Pedras lisas
+                                    oferecem apoio irregular e a água arrasta detritos.</p>
+                                <p><strong>Condução:</strong> Atletismo CD 12 com corda; falha: 1d6 e risco de perder
+                                    item pequeno, com teste de Destreza para segurá-lo (sugestão CD 12). → <a
+                                        href="#N12B">N12B</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N12B"><span class="rota-tipo">N12B · ⬭ Pausa /
+                                    recompensa</span>
+                                <h3>Banco de areia com peixes cegos</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">O rio se alarga em um remanso raso. Um banco de areia fica
+                                    acima da linha da água e peixes pálidos nadam junto à margem.</p>
+                                <p><strong>Condução:</strong> Sobrevivência CD 10 para pescar. Pausa segura; água
+                                    disponível, tratar se necessário. → <a href="#N13">N13</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 4</strong>
+                            <p>Seguro se N12B; comum se N12A.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-5">
+                        <h2>Dia 5 — Caçadores e um fugitivo</h2>
+                        <p class="rota-trilha"><a href="#N13">N13</a> → <a href="#N14">N14</a> → <a href="#N15">N15</a>
+                        </p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N13"><span class="rota-tipo">N13 · ● Combate</span>
+                                <h3>Caçadores drow</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Pegadas recentes cruzam uma galeria sinuosa. Uma patrulha
+                                    procura sinais da fuga, examinando a lama junto às paredes.</p>
+                                <p><strong>Condução:</strong> 4 drow comuns: 400 XP ajustado (Médio/Fácil). Emboscada,
+                                    despiste ou desvio pela água. → <a href="#N14">N14</a>.</p><a class="rota-voltar"
+                                    href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N14"><span class="rota-tipo">N14 · ▭ Encontro</span>
+                                <h3>Fugitivo ferido</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Atrás de uma saliência, um escravo foragido tenta conter um
+                                    ferimento e se proteger do frio.</p>
+                                <p><strong>Condução:</strong> Pode ser curado ou receber ajuda; traz rumor de tumulto em
+                                    Sloobludop. Pode tornar-se NPC, sem obrigação. → <a href="#N15">N15</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 5</strong>
+                            <p>Comum; dia leve.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-6">
+                        <h2>Dia 6 — Perto do lago</h2>
+                        <p class="rota-trilha"><a href="#N15">N15</a> → <a href="#N16">N16</a> → <a href="#N17">N17</a>
+                            → <a href="#N18">N18</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N15"><span class="rota-tipo">N15 · ▭ Encontro</span>
+                                <h3>Sinais kuo-toa</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Totens improvisados, conchas e marcas de pigmento aparecem em
+                                    pedras úmidas. O ar carrega cheiro de água parada.</p>
+                                <p><strong>Condução:</strong> Shuushar interpreta sinais, confirma a proximidade do lago
+                                    e oferece uma pista sobre a criatura aquática. → <a href="#N16">N16</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N16"><span class="rota-tipo">N16 · ● Combate</span>
+                                <h3>Darkmantles</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Estalactites baixas dominam uma câmara apertada. Duas formas se
+                                    desprendem do teto e a luz desaparece.</p>
+                                <p><strong>Condução:</strong> 2 darkmantles: 300 XP ajustado (Fácil/Fácil). Escuridão
+                                    mágica e agarramento conforme ficha; dê sinais prévios. → <a href="#N17">N17</a>.
+                                </p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N17"><span class="rota-tipo">N17 · ⬭ Pausa / recompensa</span>
+                                <h3>Poço de água limpa</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma pequena nascente escorre por rochas claras para uma bacia
+                                    natural. Uma prateleira seca permite descansar.</p>
+                                <p><strong>Condução:</strong> Última Pausa antes do lago. Água limpa; para manter a
+                                    proposta de pausa com comida, sugestão: poucos fungos comestíveis ou pequenos
+                                    crustáceos. → <a href="#N18">N18</a>.</p><a class="rota-voltar" href="#fluxograma">↑
+                                    Voltar ao fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 6</strong>
+                            <p>Seguro em N17.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-7">
+                        <h2>Dia 7 — O lago</h2>
+                        <p class="rota-trilha"><a href="#N18">N18</a> → <a href="#N19A">N19A</a> / <a
+                                href="#N19B">N19B</a> → <a href="#N20B">N20B</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N18"><span class="rota-tipo">N18 · ◇ Decisão</span>
+                                <h3>Margem do Lago Sombrio</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">O túnel se abre para uma extensão de água negra. Uma faixa de
+                                    pedra contorna a margem e restos de madeira permitem improvisar uma jangada.</p>
+                                <p><strong>Condução:</strong> Escolha: água (<a href="#N19A">N19A</a>), mais direta e
+                                    com recompensa; borda (<a href="#N19B">N19B</a>), sem a recompensa do naufrágio. Não
+                                    conta como nó. A jangada é uma sugestão de cenário.</p><a class="rota-voltar"
+                                    href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N19A"><span class="rota-tipo">N19A · ◎ Elite</span>
+                                <h3>Algo sob a jangada</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">A água fica imóvel por um instante. Uma ondulação acompanha a
+                                    jangada contra a corrente e algo tenta puxar um passageiro para baixo.</p>
+                                <p><strong>Condução:</strong> 1 water weird: 700 XP ajustado (Difícil/Médio). Agarra e
+                                    pode afogar; lesão permanente apenas conforme regra da mesa. Remar para fora da área
+                                    vinculada, distração ou isca. Shuushar ajuda. Gatilho opcional dos gêmeos. Conta por
+                                    dois e fecha o dia. → <a href="#N20A">N20A</a> após descanso.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N19B"><span class="rota-tipo">N19B · ▲ Perigo</span>
+                                <h3>Rocha escorregadia</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">A margem estreita inclina-se sobre a água. Algas cobrem a pedra
+                                    e cada passo ameaça levar o viajante ao lago.</p>
+                                <p><strong>Condução:</strong> Salvaguarda de Destreza CD 12; falha: 1d6 e desvantagem em
+                                    Furtividade por uma hora conforme sua regra. → <a href="#N20B">N20B</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N20B"><span class="rota-tipo">N20B · ● Combate</span>
+                                <h3>Geleia ocre</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Uma massa amarelada ocupa parte de uma passagem costeira. A
+                                    superfície pulsa lentamente sobre restos de matéria orgânica.</p>
+                                <p><strong>Condução:</strong> 1 ochre jelly: 450 XP ajustado (Médio/Fácil). Divide-se
+                                    sob condições da ficha ao sofrer dano cortante ou elétrico; pode ser contornada. →
+                                    <a href="#N21">N21</a> no dia seguinte.</p><a class="rota-voltar"
+                                    href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 7</strong>
+                            <p>Comum após N19A ou N20B; N20A só no dia seguinte.</p>
+                        </div>
+                    </section>
+                    <section class="rota-dia" id="dia-8">
+                        <h2>Dia 8 — Chegada</h2>
+                        <p class="rota-trilha"><a href="#N20A">N20A</a> → <a href="#N21">N21</a> → <a
+                                href="#N22">N22</a> / <a href="#N21">N21</a> → <a href="#N22">N22</a></p>
+                        <div class="rota-nos">
+                            <section class="rota-no " id="N20A"><span class="rota-tipo">N20A · ⬭ Pausa /
+                                    recompensa</span>
+                                <h3>Naufrágio de barco kuo-toa</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Tábuas partidas e redes rasgadas repousam numa enseada rasa.
+                                    Entre os destroços há um recipiente protegido da água.</p>
+                                <p><strong>Condução:</strong> Somente rota aquática: moedas e um item mágico comum ou
+                                    incomum, escolhido pelo Mestre. Recompensa, não necessariamente descanso seguro. →
+                                    <a href="#N21">N21</a>.</p><a class="rota-voltar" href="#fluxograma">↑ Voltar ao
+                                    fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N21"><span class="rota-tipo">N21 · ▭ Encontro</span>
+                                <h3>Sentinelas kuo-toa</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Figuras anfíbias observam a margem junto a postes tortos e
+                                    redes. Chamam umas às outras em vozes ásperas.</p>
+                                <p><strong>Condução:</strong> Shuushar intermedeia; priorize diálogo. Se houver combate:
+                                    3 kuo-toa, 300 XP ajustado (Fácil/Fácil). → <a href="#N22">N22</a>.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                            <section class="rota-no " id="N22"><span class="rota-tipo">N22 · ▭ Encontro</span>
+                                <h3>Chegada a Sloobludop</h3><!-- OPCIONAL: inserir arte deste nó aqui. -->
+                                <p class="rota-narracao">Construções precárias surgem sobre estacas junto ao lago. O
+                                    rumor de vozes, água e atividade religiosa anuncia a cidade.</p>
+                                <p><strong>Condução:</strong> FIM. Transição ao capítulo de Sloobludop. Não imponha
+                                    combate adicional aqui; resolva o descanso conforme a situação da cidade.</p><a
+                                    class="rota-voltar" href="#fluxograma">↑ Voltar ao fluxograma</a>
+                            </section>
+                        </div>
+                        <div class="painel rota-descanso"><strong>Descanso longo 8</strong>
+                            <p>Descanso longo 8 em Sloobludop, se as circunstâncias permitirem.</p>
+                        </div>
+                    </section>
+                    <hr>
+                    <h2>Referências e limites</h2>
+                    <p>Rota autoral baseada no planejamento fornecido. As descrições ambientais e CDs explicitamente
+                        sugeridas são complementos de preparação, não transcrições da aventura. Os encontros fixos do
+                        capítulo 2 não foram conferidos. Troll permanece fora da rota. Consulte <a
+                            href="https://www.dndbeyond.com/sources/dnd/basic-rules-2014/building-combat-encounters">as
+                            regras de encontros de 2014</a> para os multiplicadores de XP. A classificação não garante
+                        segurança: veneno drow, esporo-gás e afogamento merecem atenção especial.</p>
+                </article>
+            </div>
+        </main>
+        <footer class="site-footer" data-site-footer></footer>
+    </div>
+    <script src="../campanha.js"></script>
+    <script src="../../js/main.js"></script>
+</body>
+
+</html>

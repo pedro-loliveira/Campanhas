@@ -1,6 +1,7 @@
 [
-  { "meta": "Underdark", "titulo": "O Subterrâneo", "texto": "Conteudo sobre o underdark e localidades.", "href": "underdark.html" },
-  { "meta": "Raça de Underdark", "titulo": "Drows", "texto": "Breve resumo da historia dos elfos negros.", "href": "drows.html" },
-  { "meta": "Deusa aranha dos Drows", "titulo": "Lolth", "texto": "Ponto importantes para lembrar da maior influência Drow.", "href": "Lolth.html" },
-  { "meta": "Deus justo dos Drows", "titulo": "Vhaeraun", "texto": "O maior opositor as leis Drows e de Lolth.", "href": "Vhaeraun.html" }
+    {"id": "ecos-do-subterraneo","titulo": "Ecos do Subterrâneo","meta": "Povos e rumores","texto": "Rumores e acontecimentos estranhos entre os povos que habitam as profundezas.","href": "ecos-do-subterraneo.html"},
+  { "id": "underdark", "meta": "Underdark", "titulo": "O Subterrâneo", "texto": "Conteudo sobre o underdark e localidades.", "href": "underdark.html" },
+  { "id": "drows", "meta": "Raça de Underdark", "titulo": "Drows", "texto": "Breve resumo da historia dos elfos negros.", "href": "drows.html" },
+  { "id": "lolth", "meta": "Deusa aranha dos Drows", "titulo": "Lolth", "texto": "Ponto importantes para lembrar da maior influência Drow.", "href": "Lolth.html" },
+  { "id": "vhaeraun", "meta": "Deus justo dos Drows", "titulo": "Vhaeraun", "texto": "O maior opositor as leis Drows e de Lolth.", "href": "Vhaeraun.html" }
 ]
