@@ -1,105 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Principe Derendil</title>
-  <link rel="stylesheet" href="../css/campanha.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derendil</title>
+    <link rel="stylesheet" href="../css/campanha.css">
 </head>
-
 <body>
-
-  <div class="site-wrapper">
+<div class="site-wrapper">
     <header class="site-header" data-site-header></header>
-
     <main class="site-main secao">
-      <div class="container content-layout-sembarra">
-
-        <article class="prosa">
-          <div class="page-header">
-            <span class="badge">NPC · Prisioneiro</span>
-          </div>
-          <h3>Derendil</h3>
-
-          <p>Derendil: + 1 em Força/Carisma(Atributo) & combate corpo a corpo.</p>
-
-          <p>
-            Este <strong>quaggoth</strong> de porte imponente é o prisioneiro de aparência
-            mais ameaçadora nos currais de escravos, e os outros prisioneiros mantêm
-            distância dele.
-          </p>
-
-          <p>
-            Se algum dos personagens falar com ele, no entanto, o quaggoth responde em um
-            élfico refinado. Ele explica que não é, de fato, um quaggoth, mas um
-            <strong>elfo amaldiçoado</strong>, preso naquela forma contra sua vontade.
-          </p>
-
-          <p>
-            Derendil pertence a uma casa élfica de grande importância em
-            <strong>Waterdeep</strong>. Certo dia, enquanto explorava uma antiga masmorra
-            conhecida por ter pertencido a um mago louco, ele caiu em uma armadilha
-            mágica. A maldição o transformou em um quaggoth antes que pudesse compreender
-            o que havia acontecido.
-          </p>
-
-          <p>
-            Desorientado e incapaz de controlar completamente seu novo corpo, Derendil
-            acabou sendo encontrado por um grupo de drow pouco tempo depois. Os drow
-            acreditaram que ele era simplesmente um quaggoth que havia escapado de algum
-            outro lugar e o capturaram. Desde então, ele permanece entre os demais
-            prisioneiros.
-          </p>
-
-          <p>
-            Embora mantenha a postura, a fala e os modos de um elfo educado, Derendil
-            reage ao estresse — e particularmente a ameaças — como um quaggoth:
-            despedaçando violentamente os inimigos membro a membro e rasgando suas
-            carnes com garras e dentes afiados.
-          </p>
-
-          <p>
-            Após uma explosão de violência, ele recupera gradualmente a consciência de si
-            mesmo e demonstra horror diante do que fez. Derendil teme que, quanto mais
-            tempo permanecer naquela forma, mais difícil será controlar os instintos
-            selvagens que agora fazem parte de seu corpo.
-          </p>
-
-          <p>
-            Derendil está convencido de que existe uma forma de quebrar a maldição e
-            recuperar seu corpo original. Ele não sabe quem lançou a maldição ou por que
-            foi escolhido, mas acredita que a resposta esteja na masmorra onde tudo
-            começou.
-          </p>
-
-          <p>
-            A transformação, porém, não alterou apenas sua aparência. A maldição parece
-            ter deixado marcas profundas em seus instintos, fazendo com que a fronteira
-            entre o elfo que ele era e a criatura que se tornou fique cada vez mais
-            difícil de distinguir.
-          </p>
-        </article>
-
-        <!-- <aside class="painel sidebar">
-  <div class="painel-titulo">Ficha</div>
-  <div class="info-item"><span class="info-label">Raça</span><span class="info-value">Derro</span></div>
-  <div class="info-item"><span class="info-label">Papel</span><span class="info-value">Companheiro de prisão</span></div>
-  <div class="info-item"><span class="info-label">Status</span><span class="badge badge-destaque">Vivo</span></div>
-
-  <div class="painel-titulo">Comportamento (mestre)</div>
-  <div class="info-item"><span class="info-label">Destemor</span><span class="info-value">Vantagem vs. medo/amedrontado</span></div>
-  <div class="info-item"><span class="info-label">Alvo escolhido</span><span class="info-value"><a href="ront.html">Ront</a></span></div>
-</aside> -->
-
-      </div>
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC · Prisioneiro</span>
+                    <h1>Derendil</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Derendil.png" alt="Derendil" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Ele conta que pertence a uma casa élfica importante de Waterdeep e que uma armadilha mágica em uma antiga masmorra o deixou nessa forma. Fala com maneiras refinadas e deseja recuperar sua aparência anterior.</p>
+                <p> Este <strong>quaggoth</strong> de porte imponente é o prisioneiro de aparência mais ameaçadora nos currais de escravos, e os outros prisioneiros mantêm distância dele. </p>
+                <p> Se algum dos personagens falar com ele, no entanto, o quaggoth responde em um élfico refinado. Ele explica que não é, de fato, um quaggoth, mas um <strong>elfo amaldiçoado</strong>, preso naquela forma contra sua vontade. </p>
+                <h2>Bônus de companheiro — regra OOTA</h2>
+                <div class="bloco-texto">
+                    <p>Derendil: + 1 em Força/Carisma(Atributo) &amp; combate corpo a corpo.</p>
+                    <p><small>Benefícios válidos enquanto o NPC estiver presente e cooperando. Consulte <a href="../regras/bonus_npcs.html">Bônus de NPCs</a>.</small></p>
+                </div>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Quaggoth (aparência)</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Prisioneiro que se apresenta como nobre élfico</span></div>
+                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p><strong>Relato e comportamento na versão OOTA:</strong> os parágrafos seguintes registram a história de Derendil e seus impulsos conforme a adaptação existente; não são revelações a confirmar aos jogadores.</p>
+                    <p> Derendil pertence a uma casa élfica de grande importância em <strong>Waterdeep</strong>. Certo dia, enquanto explorava uma antiga masmorra conhecida por ter pertencido a um mago louco, ele caiu em uma armadilha mágica. A maldição o transformou em um quaggoth antes que pudesse compreender o que havia acontecido. </p>
+                    <p> Desorientado e incapaz de controlar completamente seu novo corpo, Derendil acabou sendo encontrado por um grupo de drow pouco tempo depois. Os drow acreditaram que ele era simplesmente um quaggoth que havia escapado de algum outro lugar e o capturaram. Desde então, ele permanece entre os demais prisioneiros. </p>
+                    <p> Embora mantenha a postura, a fala e os modos de um elfo educado, Derendil reage ao estresse — e particularmente a ameaças — como um quaggoth: despedaçando violentamente os inimigos membro a membro e rasgando suas carnes com garras e dentes afiados. </p>
+                    <p> Após uma explosão de violência, ele recupera gradualmente a consciência de si mesmo e demonstra horror diante do que fez. Derendil teme que, quanto mais tempo permanecer naquela forma, mais difícil será controlar os instintos selvagens que agora fazem parte de seu corpo. </p>
+                    <p> Derendil está convencido de que existe uma forma de quebrar a maldição e recuperar seu corpo original. Ele não sabe quem lançou a maldição ou por que foi escolhido, mas acredita que a resposta esteja na masmorra onde tudo começou. </p>
+                    <p> A transformação, porém, não alterou apenas sua aparência. A maldição parece ter deixado marcas profundas em seus instintos, fazendo com que a fronteira entre o elfo que ele era e a criatura que se tornou fique cada vez mais difícil de distinguir. </p>
+                    <p>A história de Waterdeep e da masmorra é a versão que consta no OOTA. O livro apresenta outra origem alegada e atribui as memórias a Fraz-Urb’luu. Não imponha essa revelação à sua releitura: a natureza da maldição permanece a critério do Mestre.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Reforce a identidade que ele reivindica para tentar acalmá-lo; revele os acessos de violência na mesa, não antecipadamente.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Quaggoth — ficha-base do Manual dos Monstros (2014). A identidade élfica alegada não concede automaticamente habilidades raciais de elfo.</p></div>
+                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+                </section>
+            </article>
+        </div>
     </main>
-
     <footer class="site-footer" data-site-footer></footer>
-  </div>
-
-  <script src="../campanha.js"></script>
-  <script src="../../js/main.js"></script>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
 </body>
-
 </html>

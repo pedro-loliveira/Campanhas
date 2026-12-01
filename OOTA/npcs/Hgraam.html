@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hgraam</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC</span>
+                    <h1>Hgraam</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Hgraam.png" alt="Hgraam" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>O ancião e sacerdote de Skoraeus Stonebones lidera os gigantes de pedra que vivem em Gracklstugh. Fala pouco, escuta demoradamente e interpreta sinais na própria rocha.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Gigante de pedra</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Orador das Pedras</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Clã Cairngorm</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 5 — Gracklstugh</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Percebe que um mal profundo perturba as pedras, mas ainda não compreende a dimensão da incursão demoníaca. Sua profecia alude a diferentes manifestações dessa influência. O ritual de Narrak ameaça seus aprendizes.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Recebe o grupo após a crise de Rihuud; poupar o gigante fortalece o vínculo. Oferece orientação e um cristal do Orador das Pedras. Recuperar a segunda cabeça da estátua de Rihuud permite romper a maldição, se ele estiver vivo, e rende uma esmeralda de 500 PO e apoio político.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Sem ficha individual no capítulo. Referência se indispensável: gigante de pedra (ND 7, 2.900 XP), com magia sacerdotal definida pelo Mestre; não atribuir uma lista de magias inventada ao livro.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Caverna Cairngorm — Audiência com o Orador. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

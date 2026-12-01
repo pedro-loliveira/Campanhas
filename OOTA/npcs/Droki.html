@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Droki</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC</span>
+                    <h1>Droki</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Droki.png" alt="Droki" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Um derro apressado, vestido com farrapos que imitam um casaco elegante. Usa um chapéu com dois tentáculos costurados e carrega uma bolsa volumosa. Murmura e evita os guardas.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Derro</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Mensageiro</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Fantasmas Cinzentos / Conselho dos Sábios</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 5 — Gracklstugh</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Transporta metal negro para a guilda e componentes rituais de gigantes para os cultistas. Entre as provas está o nome de Dorhun. Suas botas de velocidade e conhecimento dos túneis explicam parte da dificuldade em capturá-lo.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Prefere fugir; a bolsa é seu ponto de ruptura. Ameaçar atrasar indefinidamente as entregas pode fazê-lo colaborar. Segui-lo permite descobrir os dois destinos sem exigir combate. Entregar Droki a Errde vale 150 XP por PJ no livro.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Ficha própria, apêndice C: ND 2 (450 XP), CA 15, PV 31; deslocamento 9 m (18 m com botas), dois ataques de espada curta +5, veneno no primeiro golpe CON CD 11 (3d6); ataque furtivo 2d6, magias inatas CD 13 e reação de aparar +3 CA.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Bazar / Finding Droki / apêndice C. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

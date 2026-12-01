@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narrak</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC</span>
+                    <h1>Narrak</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Narrak.png" alt="Narrak" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Um sábio derro de fala exaltada e conhecimentos arcanos, visto entre símbolos rituais. Sua postura indica autoridade sobre outros derro.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Derro</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Líder cultista</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Culto de Demogorgon</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 5 — Gracklstugh</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Membro júnior do Conselho dos Sábios e líder de um culto demoníaco. Seu ritual deformou Rihuud; Dorhun é alvo atual. A estátua quebrada de Rihuud pode permitir a cura se o gigante estiver vivo.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Na área 12, Narrak prossegue no ritual até a morte do cão da morte ou de um cultista. Interromper o ritual e recuperar provas são objetivos tão importantes quanto derrotá-lo. Para nível 5, se necessário, faça os reforços entrarem em ondas (adaptação OOTA).</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Ficha própria, ND 2 (450 XP), CA 12/15 com armadura arcana, PV 40; bruxo de 5º nível com dois espaços de 2º círculo, CD 13, resistência à magia e invisibilidade na penumbra enquanto imóvel. Com Grula-Munga, cultistas e cão da morte, a cena pode ser letal.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Whorlstone, área 12 / apêndice C. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

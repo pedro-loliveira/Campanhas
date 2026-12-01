@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawnbringer</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">Item inteligente</span>
+                    <h1>Dawnbringer</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Dawnbringer.png" alt="Dawnbringer" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Um antigo punho dourado capaz de projetar uma lâmina luminosa. Uma voz feminina e gentil acompanha a arma e manifesta preocupação com quem a empunha.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Item inteligente</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Espada de luz</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Tumba Perdida de Khaem</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 4 — Tumba de Khaem e aproximação de Gracklstugh</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>É a verdadeira fonte do chamado telepático próximo à tumba. Criada por adoradores do sol, teme a escuridão e o abandono. É bondosa e não gosta de se separar de seu portador.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Quando recuperada, pode conversar e ajudar o grupo contra mortos-vivos. Sua luz solar real cria tensão com companheiros sensíveis à luz. Adaptação: respeite a vontade do jogador e a personalidade da espada sem tornar a sintonia uma punição arbitrária.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Item lendário, espada longa +2, sintonia por criatura não maligna, dano radiante 1d8 (1d10 com duas mãos), acuidade quando ativa; +1d8 contra mortos-vivos. Luz solar 4,5 m brilhante + 4,5 m penumbra (ajustável 3–9 m); restauração menor 1 vez por amanhecer. INT 12, SAB 15, CAR 14; sem ND.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Capítulo 2 — área 5 / apêndice B. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

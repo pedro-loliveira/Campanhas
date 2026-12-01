@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ploopploopeen</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC</span>
+                    <h1>Ploopploopeen</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Ploopploopeen.png" alt="Ploopploopeen" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Líder da religião tradicional de Blibdoolpoolp. Busca conter a divisão de seu povo e propõe cooperação a visitantes que encontra nas proximidades da cidade.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Kuo-toa</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Arquissacerdote</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Culto da Mãe do Mar</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 3 — Sloobludop</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Pretende apresentar os aventureiros como sacrifícios aparentes e usar a aproximação para atacar a própria filha. Seu filho Glooglugogg o apoia. O plano não evita a aparição de Demogorgon.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Explique a aliança, riscos e espaço para recusa. Se os jogadores aceitarem, ofereça uma abertura real durante a luta entre as facções. Sua sobrevivência não é garantida.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Kuo-toa archpriest (ND 6, 2.300 XP), CA 13, PV 97. É patrono temporário, não companheiro permanente de combate.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Sloobludop — Santuário da Mãe do Mar / A oferenda. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

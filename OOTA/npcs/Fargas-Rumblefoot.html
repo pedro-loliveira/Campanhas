@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fargas Rumblefoot</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC</span>
+                    <h1>Fargas Rumblefoot</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Fargas Rumblefoot.png" alt="Fargas Rumblefoot" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Um explorador halfling exausto, encontrado nas teias. Sobreviveu à destruição de sua expedição e conhece rumores sobre uma tumba antiga.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Halfling</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Sobrevivente de expedição</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Caminhos de Seda / Khaem</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 3–4 — Caminhos de Seda e Khaem</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Seu grupo buscava Khaem quando foi atacado por gnolls enlouquecidos. Ele se perdeu e acabou capturado por aranhas. Se resgatado, oferece a localização da tumba em troca de uma parte do tesouro.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>É o elo planejado entre os capítulos 3.5 e 3.6. Não obrigue sua adesão permanente. Se morrer ou for abandonado, a voz de Dawnbringer pode conduzir o grupo à tumba por outra via.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Espião halfling, caótico e bom (ND 1, 200 XP; CA 12, PV 27). Possui uma poção de invisibilidade além de armas e armadura.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Capítulo 2 — Silken Paths / Lost Tomb of Khaem. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

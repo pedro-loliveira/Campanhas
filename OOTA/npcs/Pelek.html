@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelek</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+                    <div class="simbolo-secao">
+                        <img src="../assets/images/simbolos/exemplo.svg" alt="">
+                    </div>
+                    -->
+                    <span class="badge">NPC</span>
+                    <h1>Pelek</h1>
+                </div>
+                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+                     a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
+                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
+                    <img src="../assets/npcs/Pelek.png" alt="Pelek" loading="lazy"
+                         onerror="this.closest('figure').hidden = true">
+                </figure>
+                <h2>Apresentação</h2>
+                <p>Uma aparição de gnomo das profundezas, de modos assustados, mas aparentemente amistosos. Procura alguém disposto a ouvir seu pedido.</p>
+                <!-- OPCIONAL: mapa ou símbolo adicional.
+                <figure class="media-destaque moldura-ornamental">
+                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
+                    <figcaption>Legenda opcional.</figcaption>
+                </figure>
+                -->
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Gnomo das profundezas (aparição)</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Alma inquieta</span></div>
+                        <div class="info-item"><span class="info-label">Facção / origem</span><span class="info-value">Blingdenstone</span></div>
+                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Nível 5 — Gracklstugh</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>No livro, Buppido o assassinou. Sua mão, reconhecível pelo anel de obsidiana, foi animada pela faerzress e está na área 13. Pelek pede que seus restos sejam enterrados em Blingdenstone. Na OOTA, só confirme a autoria se a trajetória de Buppido permitir.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Ofereça o pedido após a resolução da área 1b. Se Buppido permaneceu com o grupo, adapte o responsável sem contradizer o que aconteceu em mesa. Recuperar e sepultar a mão permite concluir a missão no capítulo 6.</p>
+                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+                    <div class="bloco-texto"><p>Fantasma (ND 4, 1.100 XP; CA 11, PV 45), mas amistoso; não use possessão como punição automática. A mão animada é crawling claw (ND 0). O anel concede pele de pedra por uma hora, uma única vez, conforme a área 13.</p></div>
+                    <p><small>Os valores de ND-base não incluem modificações ou outros participantes. As referências sugeridas e adaptações OOTA não constituem fichas oficiais exclusivas. Consulte a ficha-base completa antes do combate.</small></p>
+                    <h3>Referência na aventura</h3>
+                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — Whorlstone, áreas 1b e 13 / Blingdenstone, catacumbas. Resumo em português para consulta durante a sessão.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>
