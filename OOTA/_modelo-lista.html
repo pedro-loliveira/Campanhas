@@ -8,7 +8,12 @@
 </head>
 <body>
 <!-- MODELO DE LISTA (personagens, locais, facções, criaturas, regras, sessões).
-     Copie para <seção>/index.html. Os caminhos já estão para UMA pasta de profundidade. -->
+     Copie para <seção>/index.html. Os caminhos já estão para UMA pasta de profundidade.
+
+     GANCHOS VISUAIS OPCIONAIS:
+     - .simbolo-secao para um pequeno ícone acima do título da seção.
+     - .ornamento-slot para um espaço reservado onde depois pode entrar um símbolo, arte ou divisor.
+     - .card pode receber imagem com .card-imagem e .card-imagem-quadrada. -->
 <div class="site-wrapper">
 
     <header class="site-header" data-site-header></header>
@@ -17,14 +22,25 @@
         <div class="container">
 
             <div class="page-header">
+                <!-- OPCIONAL: símbolo/selo da seção.
+                <div class="simbolo-secao">
+                    <img src="../assets/images/simbolos/exemplo.svg" alt="Símbolo da seção">
+                </div>
+                -->
                 <h1>Personagens</h1>
                 <p>Descrição curta da seção.</p>
             </div>
 
+            <!-- OPCIONAL: espaço reservado para ornamento futuro.
+            <div class="ornamento-slot">Adicionar aqui um símbolo, selo, divisor ilustrado ou arte horizontal da seção.</div>
+            -->
+
             <div class="grid">
 
                 <a href="fulano.html" class="card">
-                    <!-- Imagem opcional: <img class="card-imagem card-imagem-quadrada" src="../assets/fulano.jpg" alt="Fulano"> -->
+                    <!-- Imagem opcional:
+                    <img class="card-imagem card-imagem-quadrada" src="../assets/fulano.jpg" alt="Fulano">
+                    -->
                     <div class="card-corpo">
                         <span class="card-meta">NPC</span>
                         <h3 class="card-titulo">Fulano</h3>

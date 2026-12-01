@@ -1,56 +1,635 @@
-/* EMPROD — tema da campanha.
-   Os CSS compartilhados são carregados aqui, então cada página só precisa de UM <link> para este arquivo.
-   Para uma campanha nova: copie a pasta, troque só os valores abaixo. */
+/* OOTA — identidade visual exclusiva da campanha.
+   Este arquivo importa a base compartilhada e aplica uma camada temática só em OOTA.
+   A ideia é manter o projeto modular, sem afetar EmProd nem o restante do site.
+
+   NOTA:
+   - As classes .hero-sigilo, .simbolo-secao, .media-destaque, .ornamento-slot e
+     .moldura-ornamental foram pensadas para receber imagens, selos ou símbolos futuramente.
+   - Os comentários correspondentes foram deixados nos templates/páginas-base do OOTA. */
+
 @import url("../../css/style.css");
 @import url("../../css/layout.css");
 @import url("../../css/componentes.css");
 
-/* Fonte própria (opcional): coloque o @import do Google Fonts logo acima e use o nome em --fonte-titulo. */
-
-  /* cor de fundo do bloco de conversa */
-
-/* tema escuro */
+/* =========================
+   TEMA OOTA — ESCURO
+   ========================= */
 :root {
-    --cor-destaque: #5ab9ca;
-    --cor-destaque-texto: #ffffff;
+    --cor-fundo: #08070a;
+    --cor-fundo-secundario: #110d12;
+    --cor-card: #181218;
+    --cor-card-hover: #211821;
+    --cor-borda: #3a2831;
+    --cor-texto: #ddd2c6;
+    --cor-texto-secundario: #ae9e91;
+    --cor-titulo: #f1e7d8;
+    --cor-destaque: #b28b4f;
+    --cor-destaque-texto: #110f0c;
+    --cor-perigo: #7d242c;
+    --cor-conversation: #d1ab63;
+    --cor-acento-vinho: #6a1f2c;
+    --cor-acento-roxo: #4a314f;
+    --cor-overlay: 5 4 7;
+
     --fonte-titulo: Georgia, "Times New Roman", serif;
-    --cor-conversation: #fffb1f; 
-    /* opcionais: --cor-fundo, --cor-fundo-secundario, --cor-card, --cor-borda ... */
+    --raio: 10px;
+    --transicao: 220ms ease;
+
+    --sombra-suave: 0 10px 30px rgba(0, 0, 0, 0.28);
+    --sombra-profunda: 0 18px 50px rgba(0, 0, 0, 0.42);
 }
 
-/* tema claro */
+/* =========================
+   TEMA OOTA — CLARO
+   ========================= */
 body.light-theme {
-    --cor-destaque: #1b646e;
-    --cor-destaque-texto: #ffffff;
+    --cor-fundo: #eee2cf;
+    --cor-fundo-secundario: #e4d4c0;
+    --cor-card: #f7eddc;
+    --cor-card-hover: #fbf3e6;
+    --cor-borda: #bca690;
+    --cor-texto: #3d3027;
+    --cor-texto-secundario: #69584c;
+    --cor-titulo: #241a15;
+    --cor-destaque: #7f5b2a;
+    --cor-destaque-texto: #fffaf2;
+    --cor-perigo: #8d3538;
+    --cor-conversation: #7f5b2a;
+    --cor-acento-vinho: #7e343f;
+    --cor-acento-roxo: #695370;
+    --cor-overlay: 246 237 223;
 
+    --sombra-suave: 0 8px 24px rgba(69, 44, 18, 0.10);
+    --sombra-profunda: 0 18px 40px rgba(69, 44, 18, 0.14);
 }
+
+/* =========================
+   BASE GLOBAL OOTA
+   ========================= */
+html {
+    scrollbar-color: color-mix(in srgb, var(--cor-destaque) 65%, var(--cor-borda)) var(--cor-fundo);
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, rgba(106, 31, 44, 0.14), transparent 28%),
+        radial-gradient(circle at top right, rgba(74, 49, 79, 0.12), transparent 30%),
+        linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.06)),
+        var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .12;
+    background-image:
+        linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+    background-size: 5px 5px, 5px 5px;
+    mix-blend-mode: soft-light;
+}
+
+::selection {
+    background: color-mix(in srgb, var(--cor-destaque) 78%, black);
+    color: var(--cor-destaque-texto);
+}
+
+h1, h2, h3, h4 {
+    letter-spacing: .01em;
+    text-wrap: balance;
+}
+
+h1 {
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.28);
+}
+
+p, li {
+    max-width: 72ch;
+}
+
+.prosa > :where(p, ul, ol, blockquote, table, .bloco-texto, .conversation, .mapas-par) {
+    margin-bottom: 1.1rem;
+}
+
+/* =========================
+   CABEÇALHO / RODAPÉ
+   ========================= */
+.site-header {
+    background: color-mix(in srgb, var(--cor-fundo-secundario) 86%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom-color: color-mix(in srgb, var(--cor-borda) 78%, transparent);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+}
+
+.site-logo {
+    position: relative;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.site-logo::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    margin-top: 2px;
+    background: linear-gradient(90deg, transparent, var(--cor-destaque), transparent);
+    opacity: .65;
+}
+
+.main-nav a {
+    position: relative;
+    border-radius: 999px;
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 5px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cor-destaque), transparent);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform var(--transicao);
+    opacity: .7;
+}
+
+.main-nav a:hover::after,
+.main-nav a.ativo::after {
+    transform: scaleX(1);
+}
+
+.site-footer {
+    background:
+        linear-gradient(180deg, transparent, rgba(0,0,0,.08)),
+        var(--cor-fundo-secundario);
+}
+
+.footer-content h3 {
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    font-size: .95rem;
+    color: var(--cor-texto-secundario);
+}
+
+/* =========================
+   HERO
+   ========================= */
+.hero {
+    min-height: 640px;
+    background:
+        radial-gradient(circle at 18% 22%, rgba(178, 139, 79, 0.20), transparent 24%),
+        radial-gradient(circle at 78% 18%, rgba(106, 31, 44, 0.22), transparent 26%),
+        linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.20)),
+        var(--cor-fundo-secundario);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.45)),
+        radial-gradient(circle at center, transparent 54%, rgba(0,0,0,.34) 100%);
+}
+
+.hero:has(.hero-background)::after {
+    background:
+        linear-gradient(90deg, rgb(var(--cor-overlay) / .93), rgb(var(--cor-overlay) / .28) 55%, rgb(var(--cor-overlay) / .66)),
+        linear-gradient(180deg, transparent, rgba(0,0,0,.14));
+}
+
+.hero-content {
+    max-width: 760px;
+    padding: 72px 0;
+}
+
+.hero .badge {
+    background: rgba(0,0,0,.25);
+    backdrop-filter: blur(6px);
+}
+
+.hero-titulo {
+    position: relative;
+    margin-bottom: 1.1rem;
+}
+
+.hero-titulo::after {
+    content: "";
+    display: block;
+    width: min(180px, 28vw);
+    height: 2px;
+    margin-top: 1rem;
+    background: linear-gradient(90deg, var(--cor-destaque), transparent);
+}
+
+.hero-subtitulo {
+    font-size: 1.06rem;
+    line-height: 1.75;
+    max-width: 62ch;
+}
+
+.hero-background {
+    object-position: center 72%;
+    filter: saturate(.82) brightness(.68) contrast(1.04);
+}
+
+.hero-sigilo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 1rem;
+    padding: 14px;
+    border-radius: 50%;
+    border: 1px solid color-mix(in srgb, var(--cor-destaque) 52%, var(--cor-borda));
+    background: rgba(0, 0, 0, 0.18);
+    box-shadow: var(--sombra-profunda);
+}
+
+.hero-sigilo img,
+.hero-sigilo svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: .92;
+}
+
+/* =========================
+   BLOCOS / CABEÇALHOS DE SEÇÃO
+   ========================= */
+.secao {
+    position: relative;
+}
+
+.secao + .secao {
+    border-top: 1px solid color-mix(in srgb, var(--cor-borda) 56%, transparent);
+}
+
+.secao-titulo,
+.page-header {
+    position: relative;
+    margin-bottom: 1.75rem;
+    padding-bottom: 1rem;
+}
+
+.secao-titulo::after,
+.page-header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: min(220px, 36vw);
+    height: 1px;
+    background: linear-gradient(90deg, var(--cor-destaque), transparent);
+    opacity: .85;
+}
+
+.page-header > .badge:first-child,
+.secao-titulo > .badge:first-child {
+    margin-bottom: .75rem;
+}
+
+.page-header p:last-child,
+.secao-titulo p:last-child {
+    margin-bottom: 0;
+}
+
+.simbolo-secao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: .9rem;
+    padding: 10px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--cor-card) 86%, transparent);
+    box-shadow: var(--sombra-suave);
+}
+
+.simbolo-secao img,
+.simbolo-secao svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: .9;
+}
+
+.ornamento-slot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 86px;
+    margin: 1rem 0 1.5rem;
+    border: 1px dashed color-mix(in srgb, var(--cor-borda) 72%, transparent);
+    border-radius: var(--raio);
+    color: var(--cor-texto-secundario);
+    background: color-mix(in srgb, var(--cor-card) 70%, transparent);
+    text-align: center;
+    font-size: .92rem;
+    font-style: italic;
+}
+
+/* =========================
+   CARDS / PAINÉIS / LISTAS
+   ========================= */
+.card,
+.painel,
+.lista-item,
+.info-item,
+.bloco-texto,
+blockquote,
+.tabela-wrapper {
+    box-shadow: var(--sombra-suave);
+}
+
+.card {
+    position: relative;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.01), rgba(0,0,0,.08)),
+        var(--cor-card);
+    border-color: color-mix(in srgb, var(--cor-borda) 90%, transparent);
+}
+
+.card::before,
+.painel::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--cor-destaque) 78%, var(--cor-acento-vinho)), transparent);
+    opacity: .65;
+}
+
+.card:hover,
+a.card:hover {
+    transform: translateY(-6px);
+    border-color: color-mix(in srgb, var(--cor-destaque) 60%, var(--cor-borda));
+    box-shadow: var(--sombra-profunda);
+}
+
+.card-titulo,
+.painel-titulo {
+    color: var(--cor-titulo);
+}
+
+.card-meta {
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    font-size: .72rem;
+}
+
+.card-imagem {
+    filter: saturate(.82) contrast(1.03);
+}
+
+.painel {
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(180deg, rgba(255,255,255,.015), rgba(0,0,0,.04)),
+        var(--cor-fundo-secundario);
+}
+
+.info-item {
+    background: color-mix(in srgb, var(--cor-card) 88%, transparent);
+}
+
+.lista-item {
+    transition: transform var(--transicao), border-color var(--transicao), background var(--transicao);
+}
+
+.lista-item:hover {
+    transform: translateX(4px);
+    border-color: var(--cor-destaque);
+}
+
+/* =========================
+   TEXTOS / PROSA / CITAÇÕES
+   ========================= */
+.prosa h2,
+.prosa h3,
+.prosa h4 {
+    position: relative;
+    margin-top: 2rem;
+    padding-top: .3rem;
+}
+
+.prosa h2::before {
+    content: "✦";
+    margin-right: .55rem;
+    color: var(--cor-destaque);
+    font-size: .9em;
+}
+
+.prosa h3::before {
+    content: "◆";
+    margin-right: .5rem;
+    color: color-mix(in srgb, var(--cor-destaque) 78%, var(--cor-acento-vinho));
+    font-size: .72em;
+}
+
+blockquote,
+blockquote.conversation,
+.citacao,
+.spoiler-mestre {
+    border-radius: 0 var(--raio) var(--raio) 0;
+}
+
 blockquote.conversation {
-    margin: 1.5rem 0; padding: 1rem 1.5rem;
-    background: var(--cor-card); color: var(--cor-texto-secundario);
+    background: color-mix(in srgb, var(--cor-card) 78%, transparent);
+    color: var(--cor-texto);
     border-left: 3px solid var(--cor-conversation);
 }
 
-.hero { min-height: 600px; }                   /* o padrão é 450px */
-.hero-background { object-position: center 75%; }   /* qual parte da imagem aparece */
-
-
-/**/
-.btn-spoiler {
-  margin-top: 1.5rem;
-  padding: .5rem 1rem;
-  border: 1px solid currentColor;
-  border-radius: 6px;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
+.bloco-texto {
+    background: linear-gradient(180deg, rgba(255,255,255,.015), rgba(0,0,0,.04)), var(--cor-card);
 }
-.btn-spoiler:hover { opacity: .8; }
+
+.citacao-lore {
+    margin: 1.6rem 0;
+    padding: 1.2rem 1.35rem;
+    background: color-mix(in srgb, var(--cor-card) 82%, transparent);
+    border-left: 3px solid var(--cor-acento-vinho);
+    color: var(--cor-texto-secundario);
+    font-style: italic;
+}
+
+/* =========================
+   IMAGENS / MAPAS / MOLDURAS
+   ========================= */
+.imagem-capa,
+.mapas-par img,
+.media-destaque img,
+.media-destaque svg {
+    border: 1px solid color-mix(in srgb, var(--cor-borda) 88%, transparent);
+    box-shadow: var(--sombra-profunda);
+}
+
+.mapas-par {
+    gap: 1.2rem;
+}
+
+.mapas-par figure,
+.media-destaque {
+    padding: .8rem;
+    background: color-mix(in srgb, var(--cor-card) 84%, transparent);
+    border: 1px solid color-mix(in srgb, var(--cor-borda) 76%, transparent);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra-suave);
+}
+
+.mapas-par figcaption,
+.media-destaque figcaption {
+    margin-top: .7rem;
+    color: var(--cor-texto-secundario);
+    text-align: center;
+    font-size: .84rem;
+    letter-spacing: .03em;
+}
+
+.media-destaque {
+    margin: 1.5rem 0 1.75rem;
+}
+
+.moldura-ornamental {
+    position: relative;
+    overflow: hidden;
+}
+
+.moldura-ornamental::before,
+.moldura-ornamental::after {
+    content: "";
+    position: absolute;
+    width: 42px;
+    height: 42px;
+    border: 1px solid color-mix(in srgb, var(--cor-destaque) 55%, var(--cor-borda));
+    opacity: .45;
+}
+
+.moldura-ornamental::before {
+    left: 10px;
+    top: 10px;
+    border-right: 0;
+    border-bottom: 0;
+}
+
+.moldura-ornamental::after {
+    right: 10px;
+    bottom: 10px;
+    border-left: 0;
+    border-top: 0;
+}
+
+/* =========================
+   BOTÕES / BADGES / ELEMENTOS INTERATIVOS
+   ========================= */
+.btn,
+.badge {
+    letter-spacing: .02em;
+}
+
+.btn {
+    box-shadow: 0 8px 18px rgba(0,0,0,.12);
+}
+
+.btn-destaque {
+    background:
+        linear-gradient(180deg, color-mix(in srgb, var(--cor-destaque) 92%, white 8%), var(--cor-destaque));
+}
+
+.btn-outline {
+    background: rgba(255,255,255,.02);
+}
+
+.btn-spoiler {
+    margin-top: 1.5rem;
+    padding: .65rem 1rem;
+    border: 1px solid color-mix(in srgb, var(--cor-borda) 72%, var(--cor-acento-vinho));
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--cor-card) 90%, transparent);
+    color: var(--cor-texto);
+    box-shadow: var(--sombra-suave);
+    transition: transform var(--transicao), border-color var(--transicao), background var(--transicao);
+}
+
+.btn-spoiler:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+    border-color: var(--cor-destaque);
+}
 
 .spoiler-mestre {
-  margin-top: 1rem;
-  padding: 1rem 1.25rem;
-  border-left: 4px solid #8b1e1e;
-  background: rgba(139, 30, 30, .08);
+    margin-top: 1rem;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid var(--cor-perigo);
+    background: color-mix(in srgb, var(--cor-perigo) 10%, var(--cor-card));
 }
-.spoiler-mestre[hidden] { display: none; }
+
+.spoiler-mestre[hidden] {
+    display: none;
+}
+
+/* =========================
+   TABELAS / DIVISORES / FLUXO
+   ========================= */
+.divider-gradient {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cor-destaque), transparent);
+    opacity: .85;
+}
+
+.tabela th {
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    font-size: .78rem;
+}
+
+.tabela tbody tr:hover {
+    background: color-mix(in srgb, var(--cor-card) 88%, transparent);
+}
+
+.fluxo-capitulo,
+.fluxo-sidequest,
+.node-card {
+    background: color-mix(in srgb, var(--cor-card) 90%, transparent);
+    box-shadow: var(--sombra-suave);
+}
+
+.node-card {
+    border: 1px solid color-mix(in srgb, var(--cor-borda) 82%, transparent);
+    border-left-width: 5px;
+}
+
+/* =========================
+   RESPONSIVIDADE
+   ========================= */
+@media (max-width: 800px) {
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-content {
+        padding: 56px 0;
+    }
+
+    .hero-sigilo {
+        width: 72px;
+        height: 72px;
+    }
+
+    .mapas-par {
+        grid-template-columns: 1fr;
+    }
+}

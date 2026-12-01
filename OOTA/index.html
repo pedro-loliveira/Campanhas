@@ -15,20 +15,23 @@
 
         <main class="site-main">
 
-            <section class="hero">
-                <!-- Imagem opcional: <img src="assets/capa.jpg" class="hero-background" alt=""> -->
+            <section class="hero hero-oota">
                 <img src="assets/images/thedarklake.avif" class="hero-background" alt="" onerror="this.remove()">
                 <div class="container">
                     <div class="hero-content">
+                        <!-- OPCIONAL: adicione aqui um símbolo principal da campanha.
+                        <div class="hero-sigilo">
+                            <img src="assets/images/simbolos/lolth.svg" alt="Símbolo de Lolth">
+                        </div>
+                        -->
                         <span class="badge badge-destaque">Campanha</span>
                         <h1 class="hero-titulo" data-campanha="apelido"></h1>
                         <p class="hero-subtitulo">
-                            Página central da campanha. Aqui será apresentada a identidade,
-                            atmosfera e proposta geral da aventura.
+                            Um compêndio sombrio para acompanhar a queda no Underdark: facções hostis,
+                            sobrevivência brutal, horror, escassez e escolhas capazes de marcar toda a jornada.
                         </p>
                         <div class="flex gap">
-                            <a href="conhecimento/index.html" class="btn btn-destaque">Conhecer a
-                                campanha</a>
+                            <a href="conhecimento/index.html" class="btn btn-destaque">Conhecer a campanha</a>
                             <a href="sessoes/index.html" class="btn btn-outline">Ver sessões</a>
                             <a href="personagens/index.html" class="btn btn-outline">Personagens</a>
                         </div>
@@ -39,11 +42,15 @@
             <section class="secao">
                 <div class="container">
                     <div class="secao-titulo">
+                        <!-- OPCIONAL: símbolo/brasão pequeno da seção.
+                        <div class="simbolo-secao">
+                            <img src="assets/images/simbolos/aranha.svg" alt="Símbolo da seção">
+                        </div>
+                        -->
                         <h2>Explorar a campanha</h2>
-                        <p class="texto-secundario">Navegue pelas diferentes partes da campanha destinadas aos
-                            jogadores e mestres.</p>
+                        <p class="texto-secundario">Navegue pelos registros, conhecimento, personagens, locais,
+                            capítulos e regras desta releitura de Out of the Abyss.</p>
                     </div>
-                    <!-- os cards vêm do menu definido em js/main.js -->
                     <div class="grid" data-secoes></div>
                 </div>
             </section>
@@ -52,70 +59,53 @@
                 <div class="container content-layout">
                     <div>
                         <div class="page-header">
+                            <span class="badge">Visão geral</span>
                             <h2>Sobre Rage of Demons</h2>
-                            <p>Out of the Abyss: Rage of Demons é uma campanha de Dungeons & Dragons 5ª Edição,
-                                ambientada no cenário de
-                                Forgotten Realms. A aventura leva os jogadores a explorar o perigoso submundo do
-                                Underdark, enfrentando desafios,
-                                criaturas e intrigas enquanto tentam sobreviver e alcançar seus objetivos, sejam eles
-                                dentro ou fora do subterraneo.
-                            </p>
-
                             <p>
-                                A campanha é conhecida por sua atmosfera sombria, encontros desafiadores e a presença
-                                de demônios e outras forças malignas.
-                                Os jogadores devem navegar por esse ambiente hostil, interagir com facções e personagens
-                                complexos, e tomar decisões que podem ter consequências significativas para o mundo ao
-                                seu redor.
-                            </p>
-
-                            <p>
-                                A campanha oferece uma experiência rica em narrativa, exploração e combate, permitindo
-                                que os jogadores mergulhem em um mundo de fantasia cheio de perigos e oportunidades.
-                            </p>
-
-                            <p>
-
-                                A campanha é projetada para jogadores de nível 1 a 15, com uma variedade de desafios e
-                                encontros que testam suas habilidades, criatividade e trabalho em equipe.
-                            </p>
-
-
-                            <div class="bloco-texto">
-                                <p>O conteúdo definitivo da campanha será inserido posteriormente.</p>
-                                <p>A estrutura foi preparada para que informações, sessões, personagens, locais e demais
-                                    elementos possam ser adicionados sem alterar a base das paginas.</p>
-                            </div>
-                            <p>
-                            <h2>Tom da campanha</h2>
-                            </p>
-                            <p>O tom da campanha é de aventura sombria, com elementos de horror e tensão. Os jogadores
-                                devem estar preparados para enfrentar desafios difíceis, tomar decisões morais complexas
-                                e
-                                lidar com as consequências de suas ações.
-                            </p>
-
-                            <p>
-                                O estilo visual da campanha é inspirado em ambientes subterrâneos, com uma paleta de
-                                cores
-                                escuras
-                                e elementos visuais que evocam mistério, perigo e a presença de forças malignas. A
-                                atmosfera
-                                é
-                                projetada para criar uma sensação de imersão e suspense, incentivando os jogadores a
-                                explorar o
-                                mundo do Underdark e enfrentar os desafios que ele apresenta. Pensem em algo como o
-                                estilo
-                                Old Darkfantasy,
-                                como capa de albuns de Black Metal (principalmente Ozzy Osborn), com cores escuras,
-                                vermelhas e roxas, e elementos visuais que evocam
-                                mistério, perigo e a presença de forças malignas.
+                                Esta versão de <strong>Out of the Abyss</strong> foi organizada para servir como base de mesa,
+                                arquivo de preparação e referência contínua durante a campanha. O foco está menos em reproduzir
+                                a aventura original palavra por palavra e mais em construir uma leitura própria: mais suja,
+                                mais opressiva e mais voltada à sobrevivência.
                             </p>
                         </div>
 
+                        <!-- OPCIONAL: bloco para imagem horizontal, arte da campanha ou mapa geral.
+                        <figure class="media-destaque moldura-ornamental">
+                            <img src="assets/images/minha-arte.jpg" alt="Arte da campanha">
+                            <figcaption>Legenda opcional da arte, símbolo ou mapa.</figcaption>
+                        </figure>
+                        -->
+
+                        <p>
+                            O Underdark é tratado aqui como um lugar de medo, fome, desgaste e isolamento. A travessia,
+                            os encontros e os aliados importam tanto quanto o combate. NPCs não são apenas companhia:
+                            eles são recurso, risco e vínculo dramático.
+                        </p>
+
+                        <p>
+                            A identidade visual da campanha se apoia em <strong>old dark fantasy</strong>, pintura sombria,
+                            fantasia setentista/oitentista e ecos de capas de metal: preto, vinho, dourado antigo, roxo profundo,
+                            contraste duro e atmosfera decadente.
+                        </p>
+
+                        <div class="bloco-texto">
+                            <p><strong>Intenção do compêndio:</strong> manter tudo centralizado e fácil de expandir sem quebrar a base do projeto.</p>
+                            <p>Novas páginas, sessões, criaturas, facções e capítulos podem ser adicionados mantendo o mesmo padrão visual.</p>
+                        </div>
+
+                        <h2>Tom da campanha</h2>
+                        <p>
+                            A proposta narrativa combina aventura, horror e tensão psicológica. Os personagens são colocados em um ambiente hostil,
+                            cercados por hierarquias cruéis, escassez de recursos e escolhas moralmente desconfortáveis.
+                        </p>
+
+                        <p>
+                            O objetivo não é apenas “vencer encontros”, mas sobreviver tempo suficiente para entender o mundo ao redor,
+                            atravessar o Subterrâneo e decidir o que ainda pode ser salvo dele — e deles mesmos.
+                        </p>
                     </div>
 
-                    <aside class="painel">
+                    <aside class="painel sidebar">
                         <div class="painel-titulo">Informações</div>
                         <div class="info-item">
                             <span class="info-label">Campanha</span>
@@ -124,6 +114,14 @@
                         <div class="info-item">
                             <span class="info-label">Status</span>
                             <span class="badge badge-destaque" data-campanha="status"></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Tom</span>
+                            <span class="info-value">Old Dark Fantasy</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Paleta</span>
+                            <span class="info-value">Preto, vinho, dourado e roxo</span>
                         </div>
                     </aside>
                 </div>
