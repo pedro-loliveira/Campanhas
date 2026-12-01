@@ -1,71 +1,69 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asha Vandree</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Asha Vandree</title>
+<link href="../css/campanha.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="site-wrapper">
-    <header class="site-header" data-site-header></header>
-    <main class="site-main secao">
-        <div class="container content-layout-sembarra">
-            <article class="prosa">
-                <div class="page-header">
-                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+<header class="site-header" data-site-header=""></header>
+<main class="site-main secao">
+<div class="container content-layout-sembarra">
+<article class="prosa">
+<div class="page-header">
+<!-- OPCIONAL: símbolo da página, facção ou povo.
                     <div class="simbolo-secao">
                         <img src="../assets/images/simbolos/exemplo.svg" alt="">
                     </div>
                     -->
-                    <span class="badge">NPC · Drow de Velkynvelve</span>
-                    <h1>Asha Vandree</h1>
-                </div>
-                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+<span class="badge">NPC · Drow de Velkynvelve</span>
+<h1>Asha Vandree</h1>
+</div>
+<!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
                      a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
-                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
-                    <img src="../assets/npcs/Asha.png" alt="Asha Vandree" loading="lazy"
-                         onerror="this.closest('figure').hidden = true">
-                </figure>
-                <h2>Apresentação</h2>
-                <p>Sacerdotisa drow subordinada a Ilvara Mizzrym. Mantém postura respeitosa diante da comandante. Se os prisioneiros presenciarem seus encontros com Jorlan, poderão notar que ela se mostra atenciosa com o guerreiro ferido.</p>
-                
-                <!-- OPCIONAL: mapa ou símbolo adicional.
+<div class="npc-apresentacao"><figure class="media-destaque moldura-ornamental npc-retrato">
+<img alt="Asha Vandree" loading="lazy" onerror="this.closest('figure').hidden = true" src="../assets/npcs/Asha.png"/>
+</figure><div class="npc-publico">
+<h2>Apresentação</h2>
+<p>Sacerdotisa drow subordinada a Ilvara Mizzrym. Mantém postura respeitosa diante da comandante. Se os prisioneiros presenciarem seus encontros com Jorlan, poderão notar que ela se mostra atenciosa com o guerreiro ferido.</p>
+<!-- OPCIONAL: mapa ou símbolo adicional.
                 <figure class="media-destaque moldura-ornamental">
                     <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
                     <figcaption>Legenda opcional.</figcaption>
                 </figure>
                 -->
-                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
-                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
-                    <h2>Spoilers — Mestre</h2>
-                    <div class="info-grid">
-                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
-                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Sacerdotisa júnior</span></div>
-                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
-                    </div>
-                    <h3>História e motivações</h3>
-                    <p> Uma sacerdotisa drow júnior sob a tutela de <strong>Ilvara</strong>. Durante a recuperação de <strong>Jorlan Duskryn</strong>, Asha o visita, demonstra compaixão por seus ferimentos e o trata com uma consideração que Ilvara nunca mais demonstrou. </p>
-                    <p> Asha inicialmente via Ilvara como um exemplo a ser seguido. Isso mudou depois que ela viu como Ilvara tratou Jorlan Duskryn, um guerreiro drow veterano que fora amante da comandante até ser gravemente ferido. Ilvara descartou Jorlan sem hesitar, mostrando a Asha a tolice de esperar qualquer recompensa pela lealdade. </p>
-                    <p> Asha é ambiciosa o suficiente para saber que poderia assumir o comando do posto avançado caso algo acontecesse com Ilvara, mas não tem coragem suficiente para desafiar abertamente sua superiora. Ela também sabe que precisaria impressionar seus superiores na Cidade das Aranhas para que tal promoção em campo se tornasse permanente. </p>
-                    <p> Por isso, Asha age com cautela, alimentando o ódio de Jorlan enquanto mantém as próprias mãos limpas de qualquer conspiração. Ela visita Jorlan durante sua recuperação, demonstra uma <strong>falsa compaixão</strong> por seus ferimentos e o trata com uma consideração que Ilvara nunca mais demonstrou. </p>
-                    <p> Asha sabe exatamente quais palavras usar para manter o ressentimento de Jorlan vivo. Ela relembra, de maneira sutil, como Ilvara o substituiu por Shoor Vandree, questiona se sua antiga amante realmente se importou com ele e sugere que sua posição atual é uma injustiça que não precisa permanecer assim. </p>
-                    <p> Ela nunca ordena que Jorlan faça qualquer coisa contra Ilvara. Em vez disso, deixa que ele chegue às próprias conclusões. Quando percebe que sua raiva está esfriando, Asha oferece uma nova provocação; quando percebe que ele está perto de agir, recua e demonstra preocupação, garantindo que qualquer consequência possa ser atribuída ao próprio Jorlan. </p>
-                    <p> Para Asha, Jorlan é uma arma que ainda não precisa ser desembainhada. Quanto mais tempo ele permanecer ressentido com Ilvara e Shoor, mais útil poderá se tornar. Caso um confronto aconteça, Asha pretende estar longe o suficiente para não ser associada a ele e perto o bastante para aproveitar o resultado. </p>
-                    
-                    <h3>Condução e vínculos</h3>
-                    <p>Sua aparente compaixão não deve denunciar a manipulação. Revele apenas as conversas que os personagens puderem ouvir.</p>
-                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
-                    <div class="bloco-texto"><p>Sacerdotisa drow — referência de função; ajuste o perfil de sacerdotisa júnior conforme a cena. Não presumir uma ficha exclusiva de Asha nem igualar automaticamente seu poder ao de Ilvara.</p></div>
-                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
-                    <h3>Referência na aventura</h3>
-                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
-                </section>
-            </article>
-        </div>
-    </main>
-    <footer class="site-footer" data-site-footer></footer>
+</div></div><button aria-controls="spoiler-mestre" aria-expanded="false" class="btn-spoiler" type="button">SPOILER</button>
+<section class="spoiler-mestre" hidden="" id="spoiler-mestre">
+<h2>Spoilers — Mestre</h2>
+<div class="info-grid">
+<div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
+<div class="info-item"><span class="info-label">Função</span><span class="info-value">Sacerdotisa júnior</span></div>
+<div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+</div>
+<h3>História e motivações</h3>
+<p> Uma sacerdotisa drow júnior sob a tutela de <strong>Ilvara</strong>. Durante a recuperação de <strong>Jorlan Duskryn</strong>, Asha o visita, demonstra compaixão por seus ferimentos e o trata com uma consideração que Ilvara nunca mais demonstrou. </p>
+<p> Asha inicialmente via Ilvara como um exemplo a ser seguido. Isso mudou depois que ela viu como Ilvara tratou Jorlan Duskryn, um guerreiro drow veterano que fora amante da comandante até ser gravemente ferido. Ilvara descartou Jorlan sem hesitar, mostrando a Asha a tolice de esperar qualquer recompensa pela lealdade. </p>
+<p> Asha é ambiciosa o suficiente para saber que poderia assumir o comando do posto avançado caso algo acontecesse com Ilvara, mas não tem coragem suficiente para desafiar abertamente sua superiora. Ela também sabe que precisaria impressionar seus superiores na Cidade das Aranhas para que tal promoção em campo se tornasse permanente. </p>
+<p> Por isso, Asha age com cautela, alimentando o ódio de Jorlan enquanto mantém as próprias mãos limpas de qualquer conspiração. Ela visita Jorlan durante sua recuperação, demonstra uma <strong>falsa compaixão</strong> por seus ferimentos e o trata com uma consideração que Ilvara nunca mais demonstrou. </p>
+<p> Asha sabe exatamente quais palavras usar para manter o ressentimento de Jorlan vivo. Ela relembra, de maneira sutil, como Ilvara o substituiu por Shoor Vandree, questiona se sua antiga amante realmente se importou com ele e sugere que sua posição atual é uma injustiça que não precisa permanecer assim. </p>
+<p> Ela nunca ordena que Jorlan faça qualquer coisa contra Ilvara. Em vez disso, deixa que ele chegue às próprias conclusões. Quando percebe que sua raiva está esfriando, Asha oferece uma nova provocação; quando percebe que ele está perto de agir, recua e demonstra preocupação, garantindo que qualquer consequência possa ser atribuída ao próprio Jorlan. </p>
+<p> Para Asha, Jorlan é uma arma que ainda não precisa ser desembainhada. Quanto mais tempo ele permanecer ressentido com Ilvara e Shoor, mais útil poderá se tornar. Caso um confronto aconteça, Asha pretende estar longe o suficiente para não ser associada a ele e perto o bastante para aproveitar o resultado. </p>
+<h3>Condução e vínculos</h3>
+<p>Sua aparente compaixão não deve denunciar a manipulação. Revele apenas as conversas que os personagens puderem ouvir.</p>
+<h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+<div class="bloco-texto"><p>Sacerdotisa drow — referência de função; ajuste o perfil de sacerdotisa júnior conforme a cena. Não presumir uma ficha exclusiva de Asha nem igualar automaticamente seu poder ao de Ilvara.</p></div>
+<p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+<h3>Referência na aventura</h3>
+<p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""></footer>
 </div>
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>

@@ -3,82 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resumo da Campanha</title>
+    <title>Resumo da campanha</title>
     <link rel="stylesheet" href="css/campanha.css">
 </head>
 <body>
 <div class="site-wrapper">
-
     <header class="site-header" data-site-header></header>
-
     <main class="site-main secao">
         <div class="container content-layout-sembarra">
-
             <article class="prosa">
                 <div class="page-header">
-                    <span class="badge">Campanha</span>
-                    <h1>[Nome da Campanha]</h1>
-                    <p>Se for um jogador meu, não continue lendo abaixo. Informações gerais, contexto e estrutura da campanha <span data-campanha="nome"></span>. </p>
+                    <!-- OPCIONAL: <div class="simbolo-secao"><img src="assets/images/simbolos/exemplo.svg" alt=""></div> -->
+                    <span class="badge">Conhecimento</span>
+                    <h1>Resumo da campanha</h1>
+                    <p>Resumo em uma frase.</p>
                 </div>
-
-                <h2>Sobre a campanha</h2>
-                <p>Esta página reúne as informações fundamentais da campanha assim como alterações e releituras.</p>
-                <p>
-                    ...
-                </p>
-
-                <h2>Premissa</h2>
-                <p>
-                    Descreva aqui a situação inicial da campanha e o acontecimento
-                    que colocou os personagens dentro da história.
-                </p>
-                <div class="bloco-texto">
-                    <p><strong>Ponto de partida</strong></p>
-                    <p>Insira aqui o principal acontecimento ou conflito que inicia a campanha.</p>
-                </div>
-
-                <h2>Cenário</h2>
-                <p>
-                    Apresente aqui o mundo, região, cidade, plano ou ambiente
-                    onde a campanha acontece.
-                </p>
-                <p>
-                    Informações sobre política, geografia, religião, organizações,
-                    conflitos e acontecimentos históricos podem ser adicionadas nesta seção.
-                </p>
-
-
-
-                <h2>Objetivos</h2>
-                <p>Registre aqui os principais objetivos conhecidos da campanha.</p>
-                <ul>
-                    <li>Objetivo principal.</li>
-                    <li>Objetivo secundário.</li>
-                    <li>Objetivo futuro.</li>
-                </ul>
-
-                <h2>Situação atual</h2>
-                <p>Utilize este espaço para registrar o estado atual da campanha.</p>
-                <div class="bloco-texto">
-                    <p><strong>Onde a história está</strong></p>
-                    <p>Resumo do momento atual da campanha e dos acontecimentos mais recentes.</p>
-                </div>
+                <!-- OPCIONAL: arte, mapa ou retrato.
+                <figure class="media-destaque moldura-ornamental"><img src="assets/images/exemplo.jpg" alt="Descrição da imagem"><figcaption>Legenda opcional.</figcaption></figure>
+                -->
+                <h2>Apresentação</h2>
+                <p>Descrição pública, aparência, comportamento perceptível e informações que os jogadores já conhecem.</p>
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Origem / contexto</span><span class="info-value">A definir</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">A definir</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Segredos, antecedentes e informações ainda não reveladas.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Orientações para o Mestre, consequências e relações relevantes.</p>
+                    <h3>Referência mecânica</h3>
+                    <p>Testes, estatísticas, regras e referências quando aplicáveis.</p>
+                </section>
             </article>
-
-            <!-- <aside class="painel sidebar">
-                <div class="painel-titulo">Informações</div>
-                <div class="info-item"><span class="info-label">Campanha</span><span class="info-value" data-campanha="nome"></span></div>
-                <div class="info-item"><span class="info-label">Status</span><span class="badge badge-destaque" data-campanha="status"></span></div>
-                <div class="info-item"><span class="info-label">Sessão atual</span><span class="info-value">A definir</span></div>
-            </aside> -->
-
         </div>
     </main>
-
     <footer class="site-footer" data-site-footer></footer>
-
 </div>
-
 <script src="campanha.js"></script>
 <script src="../js/main.js"></script>
 </body>

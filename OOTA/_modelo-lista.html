@@ -3,68 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personagens</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+    <title>Modelo de lista</title>
+    <link rel="stylesheet" href="css/campanha.css">
 </head>
 <body>
-<!-- MODELO DE LISTA (personagens, locais, facções, criaturas, regras, sessões).
-     Copie para <seção>/index.html. Os caminhos já estão para UMA pasta de profundidade.
-
-     GANCHOS VISUAIS OPCIONAIS:
-     - .simbolo-secao para um pequeno ícone acima do título da seção.
-     - .ornamento-slot para um espaço reservado onde depois pode entrar um símbolo, arte ou divisor.
-     - .card pode receber imagem com .card-imagem e .card-imagem-quadrada. -->
+<!-- MODELO: ao copiar para uma subpasta, acrescente ../ aos caminhos de CSS, scripts e assets; troque data-grid por itens.json. -->
 <div class="site-wrapper">
-
     <header class="site-header" data-site-header></header>
-
     <main class="site-main secao">
-        <div class="container">
-
-            <div class="page-header">
-                <!-- OPCIONAL: símbolo/selo da seção.
-                <div class="simbolo-secao">
-                    <img src="../assets/images/simbolos/exemplo.svg" alt="Símbolo da seção">
-                </div>
-                -->
-                <h1>Personagens</h1>
-                <p>Descrição curta da seção.</p>
-            </div>
-
-            <!-- OPCIONAL: espaço reservado para ornamento futuro.
-            <div class="ornamento-slot">Adicionar aqui um símbolo, selo, divisor ilustrado ou arte horizontal da seção.</div>
-            -->
-
-            <div class="grid">
-
-                <a href="fulano.html" class="card">
-                    <!-- Imagem opcional:
-                    <img class="card-imagem card-imagem-quadrada" src="../assets/fulano.jpg" alt="Fulano">
+        <div class="container content-layout-sembarra">
+            <div>
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da seção.
+                    <div class="simbolo-secao"><img src="assets/images/simbolos/exemplo.svg" alt=""></div>
                     -->
-                    <div class="card-corpo">
-                        <span class="card-meta">NPC</span>
-                        <h3 class="card-titulo">Fulano</h3>
-                        <p class="card-texto">Uma linha sobre o personagem.</p>
-                    </div>
-                </a>
-
-                <a href="ciclana.html" class="card">
-                    <div class="card-corpo">
-                        <span class="card-meta">Jogador</span>
-                        <h3 class="card-titulo">Ciclana</h3>
-                        <p class="card-texto">Uma linha sobre a personagem.</p>
-                    </div>
-                </a>
-
+                    <span class="badge" data-campanha="nome"></span>
+                    <h1>Nome da seção</h1>
+                    <p>Descrição curta da seção.</p>
+                </div>
+                <!-- Os cards são montados pelo JS compartilhado a partir de itens.json. -->
+                <div class="grid" data-grid="npcs/itens.json"></div>
             </div>
         </div>
     </main>
-
     <footer class="site-footer" data-site-footer></footer>
-
 </div>
-
-<script src="../campanha.js"></script>
-<script src="../../js/main.js"></script>
+<script src="campanha.js"></script>
+<script src="../js/main.js"></script>
 </body>
 </html>

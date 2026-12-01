@@ -8,53 +8,25 @@
 </head>
 <body>
 <div class="site-wrapper">
-
     <header class="site-header" data-site-header></header>
-
     <main class="site-main secao">
-        <div class="container content-layout">
-
+        <div class="container content-layout-sembarra">
             <div>
                 <div class="page-header">
+                    <!-- OPCIONAL: símbolo da seção.
+                    <div class="simbolo-secao"><img src="../assets/images/simbolos/exemplo.svg" alt=""></div>
+                    -->
                     <span class="badge" data-campanha="nome"></span>
                     <h1>Facções</h1>
-                    <p>Organizações, grupos, sociedades e outras forças relevantes para a campanha.</p>
+                    <p>Organizações, alianças e grupos relevantes.</p>
                 </div>
-
-                <div class="grid">
-                    <a href="faccao.html" class="card">
-                        <img class="card-imagem card-imagem-contida" src="../assets/images/faccoes/faccao-placeholder.jpg" alt="" loading="lazy" onerror="this.remove()">
-                        <div class="card-corpo">
-                            <span class="card-meta">Organização</span>
-                            <h3 class="card-titulo">Nome da Facção</h3>
-                            <p class="card-texto">Breve descrição da facção, seus objetivos e sua importância na campanha.</p>
-                        </div>
-                    </a>
-
-                    <div class="card card-em-breve">
-                        <div class="card-corpo">
-                            <span class="card-meta">Em breve</span>
-                            <h3 class="card-titulo">Nova Facção</h3>
-                            <p class="card-texto">Esta facção ainda não foi registrada.</p>
-                        </div>
-                    </div>
-                </div>
+                <!-- Os cards são montados pelo JS compartilhado a partir de itens.json. -->
+                <div class="grid" data-grid="itens.json"></div>
             </div>
-
-            <aside class="painel sidebar">
-                <div class="painel-titulo">Informações</div>
-                <div class="info-item"><span class="info-label">Campanha</span><span class="info-value" data-campanha="nome"></span></div>
-                <div class="info-item"><span class="info-label">Facções</span><span class="info-value">1 registrada</span></div>
-                <div class="info-item"><span class="info-label">Status</span><span class="badge badge-destaque" data-campanha="status"></span></div>
-            </aside>
-
         </div>
     </main>
-
     <footer class="site-footer" data-site-footer></footer>
-
 </div>
-
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>
 </body>

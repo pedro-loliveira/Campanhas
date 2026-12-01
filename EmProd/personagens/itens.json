@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Personagem",
+    "titulo": "Nome do personagem",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "Personagem01.html",
+    "oculto": false
+  }
+]

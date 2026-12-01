@@ -1,22 +1,23 @@
-/* EMPROD — tema da campanha.
-   Os CSS compartilhados são carregados aqui, então cada página só precisa de UM <link> para este arquivo.
-   Para uma campanha nova: copie a pasta, troque só os valores abaixo. */
+/* EMPROD — tema-base reutilizável.
+   Copie a pasta inteira; altere apenas os tokens abaixo para personalizar a campanha. */
 @import url("../../css/style.css");
 @import url("../../css/layout.css");
 @import url("../../css/componentes.css");
+@import url("../../css/editorial.css");
 
-/* Fonte própria (opcional): coloque o @import do Google Fonts logo acima e use o nome em --fonte-titulo. */
-
-/* tema escuro */
+/* Tema escuro — herda cinzas e brancos do portal. */
 :root {
-    --cor-destaque: #d4a853;
-    --cor-destaque-texto: #111111;
-    --fonte-titulo: Georgia, "Times New Roman", serif;
-    /* opcionais: --cor-fundo, --cor-fundo-secundario, --cor-card, --cor-borda ... */
+    --cor-destaque: #e4e5e7;
+    --cor-destaque-texto: #151618;
+    --cor-acento-secundario: #92969b;
+    /* Personalize também --cor-fundo, --cor-card, --cor-texto, --fonte-titulo, etc. */
 }
-
-/* tema claro */
+/* Tema claro — azul, dourado e branco. */
 body.light-theme {
-    --cor-destaque: #9a7227;
+    --cor-destaque: #23578c;
     --cor-destaque-texto: #ffffff;
+    --cor-acento-secundario: #a47a2a;
 }
+/* OPCIONAL: adicione aqui os estilos exclusivos da sua campanha. */
+.hero { min-height: 440px; }
+@media(max-width:800px) { .hero { min-height: 340px; } }

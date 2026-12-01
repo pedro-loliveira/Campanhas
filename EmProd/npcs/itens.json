@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "NPC",
+    "titulo": "Nome do NPC",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "npc01.html",
+    "oculto": false
+  }
+]

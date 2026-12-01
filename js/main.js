@@ -9,7 +9,7 @@
 
     /* tema */
     const aplicarTema = (claro) => document.body.classList.toggle("light-theme", claro);
-    aplicarTema(localStorage.getItem("tema") === "claro");
+    try { aplicarTema(localStorage.getItem("tema") === "claro"); } catch { aplicarTema(false); }
 
     /* campanha */
     const C = window.CAMPANHA;
@@ -20,7 +20,8 @@
             ["Início", "index.html"],
             ["Conhecimento", "conhecimento/", "Informações gerais da campanha, como resumo, status e personagens."],
             ["Sessões", "sessoes/", "Registro cronológico das sessões e acontecimentos da campanha."],
-            ["Npcs", "npcs/", "Npcs e figuras importantes."],
+            ["NPCs", "npcs/", "NPCs e figuras importantes."],
+            ["Personagens", "personagens/", "Personagens dos jogadores e suas histórias."],
             ["Locais", "locais/", "Regiões, cidades, masmorras e outros locais."],
             ["Facções", "faccoes/", "Organizações, grupos, alianças e inimigos."],
             ["Criaturas", "criaturas/", "Criaturas encontradas, catalogadas ou relevantes para a campanha."],
@@ -47,7 +48,7 @@
 
         montar("[data-site-header]", `
             <div class="container header-content">
-                <a href="${C.raiz}index.html" class="site-logo">${C.abreviacao}</a>
+                <a href="${C.raiz}index.html" class="site-logo">${C.abreviacao || C.nome}</a>
                 <nav class="main-nav" data-menu aria-label="Navegação da campanha">${links}</nav>
                 <div class="header-acoes">
                     <a href="${todas}" class="btn btn-pequeno">Campanhas</a>
@@ -92,10 +93,12 @@
     }
 
     /* alternar tema */
+    document.querySelectorAll("[data-tema-toggle]").forEach(el => el.setAttribute("aria-pressed", String(document.body.classList.contains("light-theme"))));
     document.querySelectorAll("[data-tema-toggle]").forEach((b) => b.addEventListener("click", () => {
         const claro = !document.body.classList.contains("light-theme");
         aplicarTema(claro);
-        localStorage.setItem("tema", claro ? "claro" : "escuro");
+        try { localStorage.setItem("tema", claro ? "claro" : "escuro"); } catch {}
+        document.querySelectorAll("[data-tema-toggle]").forEach(el => el.setAttribute("aria-pressed", String(claro)));
     }));
 
     /* spoiler do mestre: <button class="btn-spoiler" aria-controls="id"> mostra/oculta o elemento com esse id */
@@ -106,7 +109,7 @@
             const abrir = alvo.hidden;
             alvo.hidden = !abrir;
             b.setAttribute("aria-expanded", String(abrir));
-            b.textContent = abrir ? "Ocultar spoiler" : "Spoiler";
+            b.textContent = abrir ? "Ocultar spoiler" : "SPOILER";
         });
     });
 
@@ -133,7 +136,11 @@
             if (!resp.ok) throw new Error(`${resp.status} ao ler ${grid.dataset.grid}`);
             const todos = await resp.json();
             const itens = selecionar(todos, grid.dataset);
-            if (!itens.length) console.warn("Grid sem itens para os filtros:", grid.dataset.grid, grid.dataset);
+            if (!itens.length) {
+                grid.innerHTML = '<p class="estado-vazio">Nenhum registro disponível nesta seção.</p>';
+                if (!grid.dataset.ids && !grid.dataset.grupo) document.querySelectorAll("[data-total]").forEach(el => el.textContent = "0");
+                return;
+            }
 
             const rel = (caminho) => (caminho ? new URL(caminho, base).href : "");
             const padrao = grid.dataset.imagemPadrao ? new URL(grid.dataset.imagemPadrao, location.href).href : "";
@@ -166,7 +173,7 @@
 
             // contador "N registrados": só em grids sem filtro
             if (!grid.dataset.ids && !grid.dataset.grupo) {
-                const registrados = itens.filter((i) => !i.embreve).length;
+                const registrados = itens.filter((i) => !i.embreve && i.href).length;
                 document.querySelectorAll("[data-total]").forEach((el) => { el.textContent = registrados; });
             }
         } catch (erro) {

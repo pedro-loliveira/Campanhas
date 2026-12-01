@@ -1,70 +1,68 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ilvara Mizzrym</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ilvara Mizzrym</title>
+<link href="../css/campanha.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="site-wrapper">
-    <header class="site-header" data-site-header></header>
-    <main class="site-main secao">
-        <div class="container content-layout-sembarra">
-            <article class="prosa">
-                <div class="page-header">
-                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+<header class="site-header" data-site-header=""></header>
+<main class="site-main secao">
+<div class="container content-layout-sembarra">
+<article class="prosa">
+<div class="page-header">
+<!-- OPCIONAL: símbolo da página, facção ou povo.
                     <div class="simbolo-secao">
                         <img src="../assets/images/simbolos/exemplo.svg" alt="">
                     </div>
                     -->
-                    <span class="badge">NPC · Drow de Velkynvelve</span>
-                    <h1>Ilvara Mizzrym</h1>
-                </div>
-                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+<span class="badge">NPC · Drow de Velkynvelve</span>
+<h1>Ilvara Mizzrym</h1>
+</div>
+<!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
                      a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
-                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
-                    <img src="../assets/npcs/Ilvara.png" alt="Ilvara Mizzrym" loading="lazy"
-                         onerror="this.closest('figure').hidden = true">
-                </figure>
-                <h2>Apresentação</h2>
-                <p>Sacerdotisa de Lolth e comandante do posto avançado. Exige obediência absoluta de soldados e prisioneiros, tratando-os com desprezo. Porta um chicote de várias pontas e um bastão de tentáculos.</p>
-                
-                <!-- OPCIONAL: mapa ou símbolo adicional.
+<div class="npc-apresentacao"><figure class="media-destaque moldura-ornamental npc-retrato">
+<img alt="Ilvara Mizzrym" loading="lazy" onerror="this.closest('figure').hidden = true" src="../assets/npcs/Ilvara.png"/>
+</figure><div class="npc-publico">
+<h2>Apresentação</h2>
+<p>Sacerdotisa de Lolth e comandante do posto avançado. Exige obediência absoluta de soldados e prisioneiros, tratando-os com desprezo. Porta um chicote de várias pontas e um bastão de tentáculos.</p>
+<!-- OPCIONAL: mapa ou símbolo adicional.
                 <figure class="media-destaque moldura-ornamental">
                     <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
                     <figcaption>Legenda opcional.</figcaption>
                 </figure>
                 -->
-                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
-                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
-                    <h2>Spoilers — Mestre</h2>
-                    <div class="info-grid">
-                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
-                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Comandante de Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
-                    </div>
-                    <h3>História e motivações</h3>
-                    <p> A comandante de Velkynvelve é uma ambiciosa sacerdotisa drow que busca elevar seu prestígio aos olhos de Lolth e de sua Casa. Ela considera o comando de um mero posto avançado apenas um degrau em sua ascensão. O posto está abaixo de sua dignidade, e ela trata tanto o local quanto seus prisioneiros com desprezo. No entanto, sabe que a designação é temporária e pretende extrair todas as vantagens possíveis dela enquanto isso durar. </p>
-                    <p> Membro de uma Casa drow com um longo histórico no tráfico de escravos, Ilvara é uma mestra cruel que sente prazer em provocar e atormentar tanto inimigos quanto subordinados. Para ela, dor é uma ferramenta de disciplina e humilhação, e não existe necessidade de motivo quando uma punição pode servir para lembrar aos outros quem está no controle. </p>
-                    <p> Ilvara não demonstra qualquer consideração especial pelos drow machos sob seu comando. Ela os considera inferiores por natureza e espera obediência absoluta. Um soldado que falha pode ser humilhado diante de seus companheiros, espancado ou enviado para tarefas perigosas apenas para servir de exemplo. Mesmo aqueles que conquistam sua confiança sabem que ela pode descartá-los no instante em que deixarem de ser úteis. </p>
-                    <p> Sua crueldade se estende inclusive aos seus amantes. Ilvara não estabelece laços de lealdade ou afeto com eles; enquanto um homem for útil, habilidoso ou divertido, pode desfrutar de sua atenção. Quando deixa de cumprir esse papel, torna-se apenas mais uma peça substituível. Foi assim com <strong>Jorlan Duskryn</strong> e é assim que ela enxerga <strong>Shoor Vandree</strong>. </p>
-                    <p> Além de um chicote de pontas múltiplas (<em>scourge</em>), ela empunha um bastão de tentáculos (<em>tentacle rod</em>). Ilvara utiliza ambas as armas não apenas para matar, mas para subjugar e humilhar aqueles que desafiam sua autoridade. </p>
-                    <p> <strong>Interpretação:</strong> Ilvara acredita que a crueldade é uma demonstração de força e que a piedade é um sinal de fraqueza. Um subordinado que demonstra medo pode ser útil; um que demonstra coragem diante dela precisa ser quebrado. Para Ilvara, não basta vencer alguém — é necessário garantir que todos ao redor tenham visto a derrota. </p>
-                    
-                    <h3>Condução e vínculos</h3>
-                    <p>Apresente suas ordens e punições; deixe suas ambições e relações íntimas fora da percepção inicial.</p>
-                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
-                    <div class="bloco-texto"><p>Drow priestess of Lolth (sacerdotisa drow de Lolth) — ficha-base do Manual dos Monstros (2014), com bastão de tentáculos conforme o capítulo 1. A comandante é uma ameaça muito superior ao grupo inicial; a fuga não exige derrotá-la.</p></div>
-                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
-                    <h3>Referência na aventura</h3>
-                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
-                </section>
-            </article>
-        </div>
-    </main>
-    <footer class="site-footer" data-site-footer></footer>
+</div></div><button aria-controls="spoiler-mestre" aria-expanded="false" class="btn-spoiler" type="button">SPOILER</button>
+<section class="spoiler-mestre" hidden="" id="spoiler-mestre">
+<h2>Spoilers — Mestre</h2>
+<div class="info-grid">
+<div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
+<div class="info-item"><span class="info-label">Função</span><span class="info-value">Comandante de Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+</div>
+<h3>História e motivações</h3>
+<p> A comandante de Velkynvelve é uma ambiciosa sacerdotisa drow que busca elevar seu prestígio aos olhos de Lolth e de sua Casa. Ela considera o comando de um mero posto avançado apenas um degrau em sua ascensão. O posto está abaixo de sua dignidade, e ela trata tanto o local quanto seus prisioneiros com desprezo. No entanto, sabe que a designação é temporária e pretende extrair todas as vantagens possíveis dela enquanto isso durar. </p>
+<p> Membro de uma Casa drow com um longo histórico no tráfico de escravos, Ilvara é uma mestra cruel que sente prazer em provocar e atormentar tanto inimigos quanto subordinados. Para ela, dor é uma ferramenta de disciplina e humilhação, e não existe necessidade de motivo quando uma punição pode servir para lembrar aos outros quem está no controle. </p>
+<p> Ilvara não demonstra qualquer consideração especial pelos drow machos sob seu comando. Ela os considera inferiores por natureza e espera obediência absoluta. Um soldado que falha pode ser humilhado diante de seus companheiros, espancado ou enviado para tarefas perigosas apenas para servir de exemplo. Mesmo aqueles que conquistam sua confiança sabem que ela pode descartá-los no instante em que deixarem de ser úteis. </p>
+<p> Sua crueldade se estende inclusive aos seus amantes. Ilvara não estabelece laços de lealdade ou afeto com eles; enquanto um homem for útil, habilidoso ou divertido, pode desfrutar de sua atenção. Quando deixa de cumprir esse papel, torna-se apenas mais uma peça substituível. Foi assim com <strong>Jorlan Duskryn</strong> e é assim que ela enxerga <strong>Shoor Vandree</strong>. </p>
+<p> Além de um chicote de pontas múltiplas (<em>scourge</em>), ela empunha um bastão de tentáculos (<em>tentacle rod</em>). Ilvara utiliza ambas as armas não apenas para matar, mas para subjugar e humilhar aqueles que desafiam sua autoridade. </p>
+<p> <strong>Interpretação:</strong> Ilvara acredita que a crueldade é uma demonstração de força e que a piedade é um sinal de fraqueza. Um subordinado que demonstra medo pode ser útil; um que demonstra coragem diante dela precisa ser quebrado. Para Ilvara, não basta vencer alguém — é necessário garantir que todos ao redor tenham visto a derrota. </p>
+<h3>Condução e vínculos</h3>
+<p>Apresente suas ordens e punições; deixe suas ambições e relações íntimas fora da percepção inicial.</p>
+<h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+<div class="bloco-texto"><p>Drow priestess of Lolth (sacerdotisa drow de Lolth) — ficha-base do Manual dos Monstros (2014), com bastão de tentáculos conforme o capítulo 1. A comandante é uma ameaça muito superior ao grupo inicial; a fuga não exige derrotá-la.</p></div>
+<p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+<h3>Referência na aventura</h3>
+<p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""></footer>
 </div>
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Conhecimento",
+    "titulo": "Resumo do cenário",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "resumo.html",
+    "oculto": false
+  }
+]

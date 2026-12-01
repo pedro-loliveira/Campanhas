@@ -1,72 +1,71 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ront</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ront</title>
+<link href="../css/campanha.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="site-wrapper">
-    <header class="site-header" data-site-header></header>
-    <main class="site-main secao">
-        <div class="container content-layout-sembarra">
-            <article class="prosa">
-                <div class="page-header">
-                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+<header class="site-header" data-site-header=""></header>
+<main class="site-main secao">
+<div class="container content-layout-sembarra">
+<article class="prosa">
+<div class="page-header">
+<!-- OPCIONAL: símbolo da página, facção ou povo.
                     <div class="simbolo-secao">
                         <img src="../assets/images/simbolos/exemplo.svg" alt="">
                     </div>
                     -->
-                    <span class="badge">NPC · Prisioneiro</span>
-                    <h1>Ront</h1>
-                </div>
-                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+<span class="badge">NPC · Prisioneiro</span>
+<h1>Ront</h1>
+</div>
+<!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
                      a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
-                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
-                    <img src="../assets/npcs/Ront.png" alt="Ront" loading="lazy"
-                         onerror="this.closest('figure').hidden = true">
-                </figure>
-                <h2>Apresentação</h2>
-                <p>Orc da tribo Escudo de Gelo (Iceshield), de temperamento hostil. Trata os companheiros com ameaças e demonstra antipatia por Eldeth.</p>
-                <p> <strong>Ront</strong> adota um comportamento ameaçador e intimidador com os outros prisioneiros, a menos que alguém o enfrente. </p>
-                <h2>Bônus de companheiro — regra OOTA</h2>
-                <div class="bloco-texto">
-                    <p>Ront: +1 em Força/Constituição(Atributo) &amp; combate.</p>
-                    <p><small>Benefícios válidos enquanto o NPC estiver presente e cooperando. Consulte <a href="../regras/bonus_npcs.html">Bônus de NPCs</a>.</small></p>
-                </div>
-                <!-- OPCIONAL: mapa ou símbolo adicional.
+<div class="npc-apresentacao"><figure class="media-destaque moldura-ornamental npc-retrato">
+<img alt="Ront" loading="lazy" onerror="this.closest('figure').hidden = true" src="../assets/npcs/Ront.png"/>
+</figure><div class="npc-publico">
+<h2>Apresentação</h2>
+<p>Orc da tribo Escudo de Gelo (Iceshield), de temperamento hostil. Trata os companheiros com ameaças e demonstra antipatia por Eldeth.</p>
+<p> <strong>Ront</strong> adota um comportamento ameaçador e intimidador com os outros prisioneiros, a menos que alguém o enfrente. </p>
+<h2>Bônus de companheiro — regra OOTA</h2>
+<div class="bloco-texto">
+<p>Ront: +1 em Força/Constituição(Atributo) &amp; combate.</p>
+<p><small>Benefícios válidos enquanto o NPC estiver presente e cooperando. Consulte <a href="../regras/bonus_npcs.html">Bônus de NPCs</a>.</small></p>
+</div>
+<!-- OPCIONAL: mapa ou símbolo adicional.
                 <figure class="media-destaque moldura-ornamental">
                     <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
                     <figcaption>Legenda opcional.</figcaption>
                 </figure>
                 -->
-                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
-                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
-                    <h2>Spoilers — Mestre</h2>
-                    <div class="info-grid">
-                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Orc</span></div>
-                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Companheiro de prisão</span></div>
-                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
-                    </div>
-                    <h3>História e motivações</h3>
-                    <p> Um <strong>orc</strong> macho da tribo Escudo de Gelo (<em>Iceshield</em>), <strong>Ront</strong> fugiu do massacre de seu bando pelas mãos dos anões; ele caiu em um poço e vagou pelo Subterrâneo (<em>Underdark</em>) antes de ser capturado pelos drow. </p>
-                    <p> Ele se envergonha de sua covardia e acredita que Gruumsh, o deus dos orcs, está punindo-o. Ainda assim, não quer morrer — ou, pelo menos, não em cativeiro drow. </p>
-                    <p> <strong>Ront</strong> é cruel, estúpido e cheio de ódio, mas também se submete à autoridade e a ameaças. Ele odeia especialmente <strong>Eldeth</strong>, já que sua tribo está em guerra com o povo dela. </p>
-                    
-                    <h3>Condução e vínculos</h3>
-                    <p>Sua vergonha, fé em Gruumsh e medo de morrer são motivações privadas. O histórico da fuga pode ser revelado se ele próprio contar.</p>
-                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
-                    <div class="bloco-texto"><p>Orc — ficha-base do Manual dos Monstros (2014).</p></div>
-                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
-                    <h3>Referência na aventura</h3>
-                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
-                </section>
-            </article>
-        </div>
-    </main>
-    <footer class="site-footer" data-site-footer></footer>
+</div></div><button aria-controls="spoiler-mestre" aria-expanded="false" class="btn-spoiler" type="button">SPOILER</button>
+<section class="spoiler-mestre" hidden="" id="spoiler-mestre">
+<h2>Spoilers — Mestre</h2>
+<div class="info-grid">
+<div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Orc</span></div>
+<div class="info-item"><span class="info-label">Função</span><span class="info-value">Companheiro de prisão</span></div>
+<div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+</div>
+<h3>História e motivações</h3>
+<p> Um <strong>orc</strong> macho da tribo Escudo de Gelo (<em>Iceshield</em>), <strong>Ront</strong> fugiu do massacre de seu bando pelas mãos dos anões; ele caiu em um poço e vagou pelo Subterrâneo (<em>Underdark</em>) antes de ser capturado pelos drow. </p>
+<p> Ele se envergonha de sua covardia e acredita que Gruumsh, o deus dos orcs, está punindo-o. Ainda assim, não quer morrer — ou, pelo menos, não em cativeiro drow. </p>
+<p> <strong>Ront</strong> é cruel, estúpido e cheio de ódio, mas também se submete à autoridade e a ameaças. Ele odeia especialmente <strong>Eldeth</strong>, já que sua tribo está em guerra com o povo dela. </p>
+<h3>Condução e vínculos</h3>
+<p>Sua vergonha, fé em Gruumsh e medo de morrer são motivações privadas. O histórico da fuga pode ser revelado se ele próprio contar.</p>
+<h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+<div class="bloco-texto"><p>Orc — ficha-base do Manual dos Monstros (2014).</p></div>
+<p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+<h3>Referência na aventura</h3>
+<p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""></footer>
 </div>
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>

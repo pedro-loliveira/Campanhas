@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Local",
+    "titulo": "Nome do local",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "local01.html",
+    "oculto": false
+  }
+]

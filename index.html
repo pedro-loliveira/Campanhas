@@ -3,89 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Compendium de Campanhas</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/layout.css">
-    <link rel="stylesheet" href="css/componentes.css">
+    <meta name="description" content="Arquivo de campanhas, aventuras e releituras de RPG de mesa.">
+    <title>Campanhas do Pero — Compendium de Aventuras</title>
+    <link rel="stylesheet" href="css/portal.css">
 </head>
-<body>
+<body class="portal">
 <div class="site-wrapper">
-
     <header class="site-header">
         <div class="container header-content">
-            <a href="index.html" class="site-logo">[inserir logo maneira]</a>
-            <!-- <label class="header-search">
-                <span aria-hidden="true">⌕</span>
-                <input type="search" data-busca placeholder="Pesquisar campanhas..." autocomplete="off" aria-label="Pesquisar">
-                <kbd>Ctrl K</kbd>
-            </label> -->
-            <button type="button" class="btn btn-pequeno" data-tema-toggle aria-label="Alternar tema">◐</button>
+            <a href="index.html" class="site-logo portal-logo">
+                <!-- OPCIONAL: substituir a marca tipográfica por uma imagem de logo. -->
+                <span class="portal-marca" aria-hidden="true">P</span> Campanhas do Pero
+            </a>
+            <nav class="portal-nav" aria-label="Navegação principal">
+                <a href="#campanhas">Campanhas</a>
+                <button type="button" class="btn btn-pequeno" data-tema-toggle aria-label="Alternar tema">◐</button>
+            </nav>
         </div>
     </header>
-
     <main class="site-main">
-
-        <section class="hero">
-            <img  src="assets\images\banner-principal.png" class="hero-background" alt="" onerror="this.remove()">
+        <section class="hero portal-hero">
+            <img src="assets/images/banner-principal.png" class="hero-background" alt="" onerror="this.remove()">
             <div class="container">
                 <div class="hero-content">
-                    
-                    <!-- <span class="badge badge-destaque">Compêndio de Campanhas</span> -->
+                    <p class="portal-kicker">RPG de mesa · Arquivo de aventuras</p>
                     <h1 class="hero-titulo">Compendium de Aventuras</h1>
-                    <p class="hero-subtitulo">
-                        Um espaço para reunir, organizar, consultar, e compartilhar informações sobre minhas campanhas de RPG e releituras.
-                    </p>
+                    <p class="hero-subtitulo">Um espaço para reunir, organizar, consultar e compartilhar campanhas de RPG e releituras.</p>
+                    <a href="#campanhas" class="btn btn-destaque">Explorar campanhas ↓</a>
                 </div>
             </div>
         </section>
-
-        <section class="secao">
+        <section class="secao portal-acervo" id="campanhas">
             <div class="container">
-                <div class="secao-titulo">
-                    <h2>Campanhas</h2>
-                </div>
-
-                <div class="grid">
-
-                    <a href="OOTA/index.html" class="card" data-item> <!-- Tem que mudar o link do index -->
-                        <img class="card-imagem" src="OOTA\assets\images\thedarklake.avif" alt="" onerror="this.remove()"> <!-- Tem que mudar o link asset -->
-                        <div class="card-corpo">
-                            <span class="card-meta">Campanha</span>
-                            <h3 class="card-titulo">Rage of Demons</h3>
-                            <p class="card-texto">Atualmente em construção.</p>
-                            <span class="card-link">Abrir campanha → </span> 
-                        </div>
+                <div class="secao-titulo"><p class="portal-kicker">O acervo</p><h2>Campanhas</h2><p class="texto-secundario">Cada aventura possui seu próprio compêndio e identidade visual.</p></div>
+                <div class="portal-grade">
+                    <a href="OOTA/index.html" class="card portal-card">
+                        <img class="card-imagem" src="OOTA/assets/images/thedarklake.avif" alt="" loading="lazy" onerror="this.remove()">
+                        <div class="card-corpo"><span class="card-meta">Dungeons &amp; Dragons 5e · Em criação</span><h3 class="card-titulo">Rage of Demons</h3><p class="card-texto">Out of the Abyss — uma releitura sombria de exploração, horror e sobrevivência no Subterrâneo.</p><span class="card-link">Abrir campanha →</span></div>
                     </a>
-
-                    <!-- MODELO PARA CAMPANHA NOVA: copie o bloco ABAIXO e troque o nome da pasta, o título e o texto. -->
-                    <a href="EmProd/index.html" class="card" data-item>
-                        <img class="card-imagem" src="" alt="" onerror="this.remove()">
-                        <div class="card-corpo">
-                            <span class="card-meta">Campanha</span>
-                            <h3 class="card-titulo">EmProd</h3>
-                            <p class="card-texto">Modelo de campanha.</p>
-                            <span class="card-link">Abrir campanha → </span>
-                        </div>
+                    <!-- MODELO PARA NOVA CAMPANHA: duplique este card; ajuste o href, imagem, título, descrição e status. -->
+                    <a href="EmProd/index.html" class="card portal-card">
+                        <!-- OPCIONAL: substituir o bloco abaixo por <img class="card-imagem" src="NOVA/assets/images/capa.jpg" alt=""> -->
+                        <div class="portal-capa-modelo" aria-hidden="true"><span>✦</span></div>
+                        <div class="card-corpo"><span class="card-meta">Modelo reutilizável</span><h3 class="card-titulo">EmProd</h3><p class="card-texto">Estrutura pronta para futuras campanhas, com páginas, registros e regras personalizáveis.</p><span class="card-link">Abrir modelo →</span></div>
                     </a>
-                    <!-- MODELO PARA CAMPANHA NOVA: copie o bloco ACIMA e troque o nome da pasta, o título e o texto. -->
-
-
-
-                    
                 </div>
             </div>
         </section>
-
     </main>
-
-    <footer class="site-footer">
-        <div class="footer-bottom container">
-            <p>Campanhas do Pero • <span data-ano-atual></span></p>
-        </div>
-    </footer>
-
+    <footer class="site-footer"><div class="footer-bottom container"><p>Campanhas do Pero · <span data-ano-atual></span></p></div></footer>
 </div>
-
 <script src="js/main.js"></script>
 </body>
 </html>

@@ -8,51 +8,25 @@
 </head>
 <body>
 <div class="site-wrapper">
-
     <header class="site-header" data-site-header></header>
-
     <main class="site-main secao">
-        <div class="container content-layout">
-
+        <div class="container content-layout-sembarra">
             <div>
                 <div class="page-header">
+                    <!-- OPCIONAL: símbolo da seção.
+                    <div class="simbolo-secao"><img src="../assets/images/simbolos/exemplo.svg" alt=""></div>
+                    -->
                     <span class="badge" data-campanha="nome"></span>
                     <h1>Personagens</h1>
-                    <p>Personagens e figuras importantes da campanha.</p>
+                    <p>Personagens dos jogadores e suas histórias.</p>
                 </div>
-
-                <div class="grid">
-                    <a href="personagem01.html" class="card">
-                        <img class="card-imagem card-imagem-quadrada" src="../assets/images/Personagens/Npc-placeholder.jpg" alt="" loading="lazy" onerror="this.remove()">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">Nome do Personagem</h3>
-                            <p class="card-texto">Breve descrição do Personagem.</p>
-                        </div>
-                    </a>
-
-                    <div class="card card-em-breve">
-                        <div class="card-corpo">
-                            <h3 class="card-titulo">Personagem 02</h3>
-                            <p class="card-texto">Ainda não registrado.</p>
-                        </div>
-                    </div>
-                </div>
+                <!-- Os cards são montados pelo JS compartilhado a partir de itens.json. -->
+                <div class="grid" data-grid="itens.json"></div>
             </div>
-
-            <aside class="painel sidebar">
-                <div class="painel-titulo">Informações</div>
-                <div class="info-item"><span class="info-label">Campanha</span><span class="info-value" data-campanha="nome"></span></div>
-                <div class="info-item"><span class="info-label">Personagens</span><span class="info-value">1 registrado</span></div>
-                <div class="info-item"><span class="info-label">Status</span><span class="badge badge-destaque" data-campanha="status"></span></div>
-            </aside>
-
         </div>
     </main>
-
     <footer class="site-footer" data-site-footer></footer>
-
 </div>
-
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>
 </body>

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Regra",
+    "titulo": "Nome da regra",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "regra01.html",
+    "oculto": false
+  }
+]

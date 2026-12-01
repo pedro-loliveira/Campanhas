@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Facção",
+    "titulo": "Nome da facção",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "fac01.html",
+    "oculto": false
+  }
+]

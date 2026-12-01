@@ -3,42 +3,45 @@
    Cada campanha só sobrescreve estas variáveis em EmProd/css/campanha.css. */
 
 :root {
-    --cor-fundo: #0d0f12;
-    --cor-fundo-secundario: #12151a;
-    --cor-card: #181c22;
-    --cor-card-hover: #1e232b;
-    --cor-borda: #2d333d;
-    --cor-texto: #e5e7eb;
-    --cor-texto-secundario: #a7adb7;
-    --cor-titulo: #f3f4f6;
-    --cor-destaque: #d4a853;
-    --cor-destaque-texto: #111111;   /* texto sobre fundo de destaque */
-    --cor-perigo: #8f3232;
-
+    color-scheme: dark;
+    --cor-fundo: #101112;
+    --cor-fundo-secundario: #18191b;
+    --cor-card: #202123;
+    --cor-card-hover: #292b2e;
+    --cor-borda: #414347;
+    --cor-texto: #e8e8e8;
+    --cor-texto-secundario: #b8babe;
+    --cor-titulo: #fafafa;
+    --cor-destaque: #e4e5e7;
+    --cor-destaque-texto: #151618;
+    --cor-acento-secundario: #92969b;
+    --cor-perigo: #a44c50;
+    --cor-overlay: 12 13 15;
     --fonte-titulo: Georgia, "Times New Roman", serif;
-    --fonte-corpo: Inter, Arial, Helvetica, sans-serif;
-
+    --fonte-corpo: system-ui, Arial, Helvetica, sans-serif;
     --raio: 8px;
     --transicao: 200ms ease;
     --largura: 1200px;
-
-    --cor-overlay: 0 0 0;       /* preto, em "R G B" sem vírgulas */
-
+    --sombra-suave: 0 8px 24px rgba(0,0,0,.13);
+    --sombra-profunda: 0 14px 36px rgba(0,0,0,.27);
 }
-
 body.light-theme {
-    --cor-fundo: #f3f4f6;
-    --cor-fundo-secundario: #e5e7eb;
+    color-scheme: light;
+    --cor-fundo: #f5f7fb;
+    --cor-fundo-secundario: #e8eef7;
     --cor-card: #ffffff;
-    --cor-card-hover: #f9fafb;
-    --cor-borda: #d8dce2;
-    --cor-texto: #272b31;
-    --cor-texto-secundario: #5f6670;
-    --cor-titulo: #17191d;
-    --cor-destaque: #9a7227;
+    --cor-card-hover: #f2f5fa;
+    --cor-borda: #c8d4e5;
+    --cor-texto: #23364d;
+    --cor-texto-secundario: #4f6076;
+    --cor-titulo: #163454;
+    --cor-destaque: #23578c;
     --cor-destaque-texto: #ffffff;
-    --cor-overlay: 255 255 255; /* branco */
-
+    --cor-acento-secundario: #a47a2a;
+    --cor-perigo: #a13a40;
+    --cor-overlay: 248 250 253;
+    --sombra-suave: 0 8px 24px rgba(21,45,75,.08);
+    --sombra-profunda: 0 14px 36px rgba(21,45,75,.14);
 }
 
 /* reset */

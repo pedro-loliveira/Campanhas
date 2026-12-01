@@ -1,74 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Munição (Dado de Munição)</title>
-<link rel="stylesheet" href="../css/campanha.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nome da regra</title>
+    <link rel="stylesheet" href="../css/campanha.css">
 </head>
 <body>
-
 <div class="site-wrapper">
-<header class="site-header" data-site-header></header>
-
-<main class="site-main secao">
-<div class="container content-layout">
-
-<article class="prosa">
-  <div class="page-header">
-    <span class="badge">Regra · Giffyglyph</span>
-    <h1>Munição (Dado de Munição)</h1>
-    <p>Substitui contar flecha por flecha por um único dado que representa a pilha inteira.</p>
-  </div>
-
-  <h2>Conceito</h2>
-  <p>
-    Cada tipo de munição usa um dado de munição, começando em
-    <strong>d12</strong> (pilha cheia). Toda vez que a munição é
-    usada, role o dado. Se sair <strong>1 ou 2</strong>, o dado desce
-    um degrau.
-  </p>
-
-  <h2>Progressão do dado</h2>
-  <table class="tabela">
-    <thead><tr><th>Situação</th><th>Dado</th></tr></thead>
-    <tbody>
-      <tr><td>Pilha cheia</td><td>d12</td></tr>
-      <tr><td>1º degrau abaixo</td><td>d10</td></tr>
-      <tr><td>2º degrau</td><td>d8</td></tr>
-      <tr><td>3º degrau</td><td>d6</td></tr>
-      <tr><td>4º degrau</td><td>d4</td></tr>
-      <tr><td>Último degrau</td><td>1 (item único)</td></tr>
-    </tbody>
-  </table>
-
-  <h2>Múltiplas pilhas</h2>
-  <p>
-    Se o personagem carrega mais de uma pilha do mesmo tipo, role
-    sempre a <strong>menor pilha primeiro</strong>.
-  </p>
-
-  <h2>Reabastecimento</h2>
-  <p>
-    Recuperando munição do ambiente ou pagando uma % do valor total,
-    o dado pode subir um degrau. Custo por degrau varia pelo tamanho
-    máximo do dado daquele tipo de munição.
-  </p>
-</article>
-
-<aside class="painel sidebar">
-  <div class="painel-titulo">Referência Rápida</div>
-  <div class="info-item"><span class="info-label">Fonte</span><span class="info-value">Giffyglyph — Darker Dungeons</span></div>
-  <div class="info-item"><span class="info-label">Gatilho de queda</span><span class="info-value">Rolar 1 ou 2</span></div>
-  <div class="info-item"><span class="info-label">Status</span><span class="badge badge-destaque">Ativo nesta campanha</span></div>
-</aside>
-
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: <div class="simbolo-secao"><img src="../assets/images/simbolos/exemplo.svg" alt=""></div> -->
+                    <span class="badge">Regra</span>
+                    <h1>Nome da regra</h1>
+                    <p>Resumo em uma frase.</p>
+                </div>
+                <!-- OPCIONAL: arte, mapa ou retrato.
+                <figure class="media-destaque moldura-ornamental"><img src="../assets/images/exemplo.jpg" alt="Descrição da imagem"><figcaption>Legenda opcional.</figcaption></figure>
+                -->
+                <h2>Apresentação</h2>
+                <p>Descrição pública, aparência, comportamento perceptível e informações que os jogadores já conhecem.</p>
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Origem / contexto</span><span class="info-value">A definir</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">A definir</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Segredos, antecedentes e informações ainda não reveladas.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Orientações para o Mestre, consequências e relações relevantes.</p>
+                    <h3>Referência mecânica</h3>
+                    <p>Testes, estatísticas, regras e referências quando aplicáveis.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
 </div>
-</main>
-
-<footer class="site-footer" data-site-footer></footer>
-</div>
-
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>
 </body>

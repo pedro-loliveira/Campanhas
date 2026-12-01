@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecimento</title>
+    <link rel="stylesheet" href="../css/campanha.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <div>
+                <div class="page-header">
+                    <!-- OPCIONAL: símbolo da seção.
+                    <div class="simbolo-secao"><img src="../assets/images/simbolos/exemplo.svg" alt=""></div>
+                    -->
+                    <span class="badge" data-campanha="nome"></span>
+                    <h1>Conhecimento</h1>
+                    <p>Informações sobre o cenário, povos e acontecimentos conhecidos pelos jogadores.</p>
+                </div>
+                <!-- Os cards são montados pelo JS compartilhado a partir de itens.json. -->
+                <div class="grid" data-grid="itens.json"></div>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="../campanha.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

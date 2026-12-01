@@ -1,78 +1,77 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Topsy e Turvy</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Topsy e Turvy</title>
+<link href="../css/campanha.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="site-wrapper">
-    <header class="site-header" data-site-header></header>
-    <main class="site-main secao">
-        <div class="container content-layout-sembarra">
-            <article class="prosa">
-                <div class="page-header">
-                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+<header class="site-header" data-site-header=""></header>
+<main class="site-main secao">
+<div class="container content-layout-sembarra">
+<article class="prosa">
+<div class="page-header">
+<!-- OPCIONAL: símbolo da página, facção ou povo.
                     <div class="simbolo-secao">
                         <img src="../assets/images/simbolos/exemplo.svg" alt="">
                     </div>
                     -->
-                    <span class="badge">NPC · Prisioneiro</span>
-                    <h1>Topsy e Turvy</h1>
-                </div>
-                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+<span class="badge">NPC · Prisioneiro</span>
+<h1>Topsy e Turvy</h1>
+</div>
+<!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
                      a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
-                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
-                    <img src="../assets/npcs/Topsy-Turvy.png" alt="Topsy e Turvy" loading="lazy"
-                         onerror="this.closest('figure').hidden = true">
-                </figure>
-                <h2>Apresentação</h2>
-                <p> Gnomos das profundezas gêmeos, <strong>Topsy</strong> e seu irmão <strong>Turvy</strong> são originários de Blingdenstone, no Subterrâneo. </p>
-                <p> Eles foram capturados por drow enquanto coletavam cogumelos nos túneis próximos ao seu lar. </p>
-                <p> Como a maioria dos svirfneblin, <strong>Topsy</strong> possui uma cabeleira desgrenhada e rala, enquanto <strong>Turvy</strong> tem apenas algumas mechas no topo da cabeça, que é, no restante, careca. </p>
-                <p> <strong>Topsy</strong> é, de longe, a mais sociável dos dois. <strong>Turvy</strong> costuma resmungar e murmurar coisas sombrias, enquanto Topsy frequentemente repete ou traduz o que o irmão diz. </p>
-                <p> Os dois são cautelosos e demonstram grande preocupação com a própria segurança. Apesar de serem reservados, seus conhecimentos sobre o Subterrâneo podem ser úteis para outros prisioneiros. </p>
-                <h2>Bônus de companheiro — regra OOTA</h2>
-                <div class="bloco-texto">
-                    <p>Topsy: +1 em Furtividade(Perícia) &amp; conhecimento de túneis.</p>
-                    <p>Turvy: +1 em Furtividade(Perícia) &amp; reconhecimento/exploração.</p>
-                    <p><small>Benefícios válidos enquanto o NPC estiver presente e cooperando. Consulte <a href="../regras/bonus_npcs.html">Bônus de NPCs</a>.</small></p>
-                </div>
-                <!-- OPCIONAL: mapa ou símbolo adicional.
+<div class="npc-apresentacao"><figure class="media-destaque moldura-ornamental npc-retrato">
+<img alt="Topsy e Turvy" loading="lazy" onerror="this.closest('figure').hidden = true" src="../assets/npcs/Topsy-Turvy.png"/>
+</figure><div class="npc-publico">
+<h2>Apresentação</h2>
+<p> Gnomos das profundezas gêmeos, <strong>Topsy</strong> e seu irmão <strong>Turvy</strong> são originários de Blingdenstone, no Subterrâneo. </p>
+<p> Eles foram capturados por drow enquanto coletavam cogumelos nos túneis próximos ao seu lar. </p>
+<p> Como a maioria dos svirfneblin, <strong>Topsy</strong> possui uma cabeleira desgrenhada e rala, enquanto <strong>Turvy</strong> tem apenas algumas mechas no topo da cabeça, que é, no restante, careca. </p>
+<p> <strong>Topsy</strong> é, de longe, a mais sociável dos dois. <strong>Turvy</strong> costuma resmungar e murmurar coisas sombrias, enquanto Topsy frequentemente repete ou traduz o que o irmão diz. </p>
+<p> Os dois são cautelosos e demonstram grande preocupação com a própria segurança. Apesar de serem reservados, seus conhecimentos sobre o Subterrâneo podem ser úteis para outros prisioneiros. </p>
+<h2>Bônus de companheiro — regra OOTA</h2>
+<div class="bloco-texto">
+<p>Topsy: +1 em Furtividade(Perícia) &amp; conhecimento de túneis.</p>
+<p>Turvy: +1 em Furtividade(Perícia) &amp; reconhecimento/exploração.</p>
+<p><small>Benefícios válidos enquanto o NPC estiver presente e cooperando. Consulte <a href="../regras/bonus_npcs.html">Bônus de NPCs</a>.</small></p>
+</div>
+<!-- OPCIONAL: mapa ou símbolo adicional.
                 <figure class="media-destaque moldura-ornamental">
                     <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
                     <figcaption>Legenda opcional.</figcaption>
                 </figure>
                 -->
-                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
-                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
-                    <h2>Spoilers — Mestre</h2>
-                    <div class="info-grid">
-                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Gnomos das profundezas (aparência)</span></div>
-                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Irmãos gêmeos</span></div>
-                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
-                    </div>
-                    <h3>História e motivações</h3>
-                    <p> Topsy e Turvy escondem o fato de serem homens-rato. </p>
-                    <p> Os dois foram infectados pela maldição da licantropia. Nenhum deles a aceitou completamente ainda, e ambos lutam para controlar seus instintos e impulsos de homem-rato. </p>
-                    <p> Eles temem a reação de possíveis aliados caso a verdade seja revelada, preocupando-se principalmente um com o outro e com a própria sobrevivência. </p>
-                    <p> Suas transformações são regidas pelo ciclo invisível da lua. Eles estão presos há menos de um mês, o que significa que a lua cheia está se aproximando. A transformação pode ser utilizada como um elemento surpresa durante a aventura. </p>
-                    <p> É possível que os dois se separem do grupo por conta própria e reapareçam em Blingdenstone posteriormente. Alternativamente, podem se tornar uma ameaça para o grupo caso a lua cheia chegue antes que consigam escapar. </p>
-                    
-                    <h3>Condução e vínculos</h3>
-                    <p>Aproxime a lua cheia por sinais discretos; as transformações em acampamentos ou durante a viagem são possibilidades, não acontecimentos fixos.</p>
-                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
-                    <div class="bloco-texto"><p>Wererat (homem-rato) — ficha-base do Manual dos Monstros (2014), apenas para o Mestre. As formas e resistências não devem aparecer na página pública. São dois NPCs, não uma criatura única.</p></div>
-                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
-                    <h3>Referência na aventura</h3>
-                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
-                </section>
-            </article>
-        </div>
-    </main>
-    <footer class="site-footer" data-site-footer></footer>
+</div></div><button aria-controls="spoiler-mestre" aria-expanded="false" class="btn-spoiler" type="button">SPOILER</button>
+<section class="spoiler-mestre" hidden="" id="spoiler-mestre">
+<h2>Spoilers — Mestre</h2>
+<div class="info-grid">
+<div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Gnomos das profundezas (aparência)</span></div>
+<div class="info-item"><span class="info-label">Função</span><span class="info-value">Irmãos gêmeos</span></div>
+<div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+</div>
+<h3>História e motivações</h3>
+<p> Topsy e Turvy escondem o fato de serem homens-rato. </p>
+<p> Os dois foram infectados pela maldição da licantropia. Nenhum deles a aceitou completamente ainda, e ambos lutam para controlar seus instintos e impulsos de homem-rato. </p>
+<p> Eles temem a reação de possíveis aliados caso a verdade seja revelada, preocupando-se principalmente um com o outro e com a própria sobrevivência. </p>
+<p> Suas transformações são regidas pelo ciclo invisível da lua. Eles estão presos há menos de um mês, o que significa que a lua cheia está se aproximando. A transformação pode ser utilizada como um elemento surpresa durante a aventura. </p>
+<p> É possível que os dois se separem do grupo por conta própria e reapareçam em Blingdenstone posteriormente. Alternativamente, podem se tornar uma ameaça para o grupo caso a lua cheia chegue antes que consigam escapar. </p>
+<h3>Condução e vínculos</h3>
+<p>Aproxime a lua cheia por sinais discretos; as transformações em acampamentos ou durante a viagem são possibilidades, não acontecimentos fixos.</p>
+<h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+<div class="bloco-texto"><p>Wererat (homem-rato) — ficha-base do Manual dos Monstros (2014), apenas para o Mestre. As formas e resistências não devem aparecer na página pública. São dois NPCs, não uma criatura única.</p></div>
+<p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+<h3>Referência na aventura</h3>
+<p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""></footer>
 </div>
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>

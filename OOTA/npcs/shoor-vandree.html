@@ -1,72 +1,70 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shoor Vandree</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shoor Vandree</title>
+<link href="../css/campanha.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="site-wrapper">
-    <header class="site-header" data-site-header></header>
-    <main class="site-main secao">
-        <div class="container content-layout-sembarra">
-            <article class="prosa">
-                <div class="page-header">
-                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+<header class="site-header" data-site-header=""></header>
+<main class="site-main secao">
+<div class="container content-layout-sembarra">
+<article class="prosa">
+<div class="page-header">
+<!-- OPCIONAL: símbolo da página, facção ou povo.
                     <div class="simbolo-secao">
                         <img src="../assets/images/simbolos/exemplo.svg" alt="">
                     </div>
                     -->
-                    <span class="badge">NPC · Drow de Velkynvelve</span>
-                    <h1>Shoor Vandree</h1>
-                </div>
-                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+<span class="badge">NPC · Drow de Velkynvelve</span>
+<h1>Shoor Vandree</h1>
+</div>
+<!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
                      a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
-                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
-                    <img src="../assets/npcs/Shoor.png" alt="Shoor Vandree" loading="lazy"
-                         onerror="this.closest('figure').hidden = true">
-                </figure>
-                <h2>Apresentação</h2>
-                <p>Guerreiro de elite e atual tenente de Ilvara. Jovem, arrogante e ostensivamente confiante, exibe sua autoridade diante dos outros soldados e dos prisioneiros. Carrega uma varinha que usa para imobilizar cativos.</p>
-                
-                <!-- OPCIONAL: mapa ou símbolo adicional.
+<div class="npc-apresentacao"><figure class="media-destaque moldura-ornamental npc-retrato">
+<img alt="Shoor Vandree" loading="lazy" onerror="this.closest('figure').hidden = true" src="../assets/npcs/Shoor.png"/>
+</figure><div class="npc-publico">
+<h2>Apresentação</h2>
+<p>Guerreiro de elite e atual tenente de Ilvara. Jovem, arrogante e ostensivamente confiante, exibe sua autoridade diante dos outros soldados e dos prisioneiros. Carrega uma varinha que usa para imobilizar cativos.</p>
+<!-- OPCIONAL: mapa ou símbolo adicional.
                 <figure class="media-destaque moldura-ornamental">
                     <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
                     <figcaption>Legenda opcional.</figcaption>
                 </figure>
                 -->
-                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
-                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
-                    <h2>Spoilers — Mestre</h2>
-                    <div class="info-grid">
-                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
-                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Tenente de Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
-                    </div>
-                    <h3>História e motivações</h3>
-                    <p> Este guerreiro de elite drow assumiu o papel de tenente e amante de Ilvara após os ferimentos sofridos por seu predecessor, <strong>Jorlan Duskryn</strong>. Shoor é relativamente jovem e extremamente arrogante para um drow do sexo masculino. Ele acredita que sua habilidade com as armas, sua aparência e seus feitos deveriam lhe garantir um nível de respeito muito maior do que aquele que normalmente é concedido aos homens. </p>
-                    <p> Shoor ainda está eufórico com o sucesso em conquistar o favor de Ilvara e em ascender na hierarquia do posto avançado. Ele interpreta sua posição como uma prova de que é excepcional e passou a tratar os outros homens de Velkynvelve como inferiores, especialmente aqueles que considera menos habilidosos ou menos favorecidos pelas sacerdotisas. </p>
-                    <p> Apesar de viver em uma sociedade rigidamente matriarcal, Shoor demonstra uma atitude quase contraditória em relação a isso. Ele acredita que homens como ele deveriam ocupar posições de maior autoridade e frequentemente age como se sua competência lhe desse o direito de comandar os demais. Ao mesmo tempo, sabe muito bem que não pode desafiar abertamente uma sacerdotisa sem colocar sua própria posição em risco. </p>
-                    <p> Essa contradição torna Shoor ainda mais irritante para aqueles ao seu redor. Ele pode passar longos períodos reclamando que os outros homens são fracos, incompetentes ou submissos demais, enquanto se esforça desesperadamente para provar seu próprio valor diante de Ilvara. Quando uma sacerdotisa o elogia, Shoor se torna ainda mais convencido; quando é ignorado ou repreendido, sua arrogância rapidamente dá lugar à necessidade de se justificar. </p>
-                    <p> Jorlan é seu alvo favorito. Shoor não apenas tomou seu posto e sua amante, como faz questão de lembrá-lo disso sempre que pode. Ele trata os ferimentos de Jorlan como uma prova de fraqueza e não perde oportunidades de exibir sua própria força diante dele. </p>
-                    <p> Como tenente de Ilvara, Shoor porta uma <strong>varinha de glóbulos viscosos</strong>, item que pertencia anteriormente a Jorlan. Ele a utiliza para capturar e imobilizar prisioneiros, algo que considera uma demonstração adicional de que agora ocupa o lugar que antes pertencia ao seu rival. </p>
-                    <p> Parte da hostilidade de Shoor contra Jorlan nasce do medo de que Jorlan ainda seja mais respeitado pelos soldados do que ele próprio. </p>
-                    <p> Ainda inseguro em sua posição, Shoor sente uma necessidade constante de demonstrar sua habilidade e eficiência à sua senhora. Ele procura maneiras de agradá-la, exagera seus feitos e assume riscos desnecessários sempre que acredita que Ilvara está observando. Para Shoor, ser reconhecido por uma sacerdotisa poderosa é uma das poucas formas de provar aos outros que ele é mais do que apenas mais um homem sob comando feminino. </p>
-                    
-                    <h3>Condução e vínculos</h3>
-                    <p>Use a arrogância observável como pista; a insegurança, a disputa pela posição e a relação com Ilvara ficam em segredo até serem descobertas.</p>
-                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
-                    <div class="bloco-texto"><p>Drow elite warrior (guerreiro drow de elite) — ficha-base do Manual dos Monstros (2014), com varinha de glóbulos viscosos (apêndice B).</p></div>
-                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
-                    <h3>Referência na aventura</h3>
-                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
-                </section>
-            </article>
-        </div>
-    </main>
-    <footer class="site-footer" data-site-footer></footer>
+</div></div><button aria-controls="spoiler-mestre" aria-expanded="false" class="btn-spoiler" type="button">SPOILER</button>
+<section class="spoiler-mestre" hidden="" id="spoiler-mestre">
+<h2>Spoilers — Mestre</h2>
+<div class="info-grid">
+<div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
+<div class="info-item"><span class="info-label">Função</span><span class="info-value">Tenente de Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+</div>
+<h3>História e motivações</h3>
+<p> Este guerreiro de elite drow assumiu o papel de tenente e amante de Ilvara após os ferimentos sofridos por seu predecessor, <strong>Jorlan Duskryn</strong>. Shoor é relativamente jovem e extremamente arrogante para um drow do sexo masculino. Ele acredita que sua habilidade com as armas, sua aparência e seus feitos deveriam lhe garantir um nível de respeito muito maior do que aquele que normalmente é concedido aos homens. </p>
+<p> Shoor ainda está eufórico com o sucesso em conquistar o favor de Ilvara e em ascender na hierarquia do posto avançado. Ele interpreta sua posição como uma prova de que é excepcional e passou a tratar os outros homens de Velkynvelve como inferiores, especialmente aqueles que considera menos habilidosos ou menos favorecidos pelas sacerdotisas. </p>
+<p> Apesar de viver em uma sociedade rigidamente matriarcal, Shoor demonstra uma atitude quase contraditória em relação a isso. Ele acredita que homens como ele deveriam ocupar posições de maior autoridade e frequentemente age como se sua competência lhe desse o direito de comandar os demais. Ao mesmo tempo, sabe muito bem que não pode desafiar abertamente uma sacerdotisa sem colocar sua própria posição em risco. </p>
+<p> Essa contradição torna Shoor ainda mais irritante para aqueles ao seu redor. Ele pode passar longos períodos reclamando que os outros homens são fracos, incompetentes ou submissos demais, enquanto se esforça desesperadamente para provar seu próprio valor diante de Ilvara. Quando uma sacerdotisa o elogia, Shoor se torna ainda mais convencido; quando é ignorado ou repreendido, sua arrogância rapidamente dá lugar à necessidade de se justificar. </p>
+<p> Jorlan é seu alvo favorito. Shoor não apenas tomou seu posto e sua amante, como faz questão de lembrá-lo disso sempre que pode. Ele trata os ferimentos de Jorlan como uma prova de fraqueza e não perde oportunidades de exibir sua própria força diante dele. </p>
+<p> Como tenente de Ilvara, Shoor porta uma <strong>varinha de glóbulos viscosos</strong>, item que pertencia anteriormente a Jorlan. Ele a utiliza para capturar e imobilizar prisioneiros, algo que considera uma demonstração adicional de que agora ocupa o lugar que antes pertencia ao seu rival. </p>
+<p> Parte da hostilidade de Shoor contra Jorlan nasce do medo de que Jorlan ainda seja mais respeitado pelos soldados do que ele próprio. </p>
+<p> Ainda inseguro em sua posição, Shoor sente uma necessidade constante de demonstrar sua habilidade e eficiência à sua senhora. Ele procura maneiras de agradá-la, exagera seus feitos e assume riscos desnecessários sempre que acredita que Ilvara está observando. Para Shoor, ser reconhecido por uma sacerdotisa poderosa é uma das poucas formas de provar aos outros que ele é mais do que apenas mais um homem sob comando feminino. </p>
+<h3>Condução e vínculos</h3>
+<p>Use a arrogância observável como pista; a insegurança, a disputa pela posição e a relação com Ilvara ficam em segredo até serem descobertas.</p>
+<h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+<div class="bloco-texto"><p>Drow elite warrior (guerreiro drow de elite) — ficha-base do Manual dos Monstros (2014), com varinha de glóbulos viscosos (apêndice B).</p></div>
+<p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+<h3>Referência na aventura</h3>
+<p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""></footer>
 </div>
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>

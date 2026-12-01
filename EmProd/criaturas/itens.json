@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Criatura",
+    "titulo": "Nome da criatura",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "criatua01.html",
+    "oculto": false
+  }
+]

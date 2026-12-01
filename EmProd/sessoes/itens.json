@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Sessão 001",
+    "titulo": "Exemplo de sessão",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "sessao-001.html",
+    "oculto": false
+  }
+]

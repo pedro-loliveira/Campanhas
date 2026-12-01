@@ -1,72 +1,71 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jorlan Duskryn</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jorlan Duskryn</title>
+<link href="../css/campanha.css" rel="stylesheet"/>
 </head>
 <body>
 <div class="site-wrapper">
-    <header class="site-header" data-site-header></header>
-    <main class="site-main secao">
-        <div class="container content-layout-sembarra">
-            <article class="prosa">
-                <div class="page-header">
-                    <!-- OPCIONAL: símbolo da página, facção ou povo.
+<header class="site-header" data-site-header=""></header>
+<main class="site-main secao">
+<div class="container content-layout-sembarra">
+<article class="prosa">
+<div class="page-header">
+<!-- OPCIONAL: símbolo da página, facção ou povo.
                     <div class="simbolo-secao">
                         <img src="../assets/images/simbolos/exemplo.svg" alt="">
                     </div>
                     -->
-                    <span class="badge">NPC · Drow de Velkynvelve</span>
-                    <h1>Jorlan Duskryn</h1>
-                </div>
-                <!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
+<span class="badge">NPC · Drow de Velkynvelve</span>
+<h1>Jorlan Duskryn</h1>
+</div>
+<!-- Retrato: caminho conforme itens.json. Se a arte ainda não existir,
                      a moldura é ocultada automaticamente. Não usar arte que revele spoilers. -->
-                <figure class="media-destaque moldura-ornamental" style="max-width: 320px;">
-                    <img src="../assets/npcs/Jorlan.png" alt="Jorlan Duskryn" loading="lazy"
-                         onerror="this.closest('figure').hidden = true">
-                </figure>
-                <h2>Apresentação</h2>
-                <p>Guerreiro drow veterano, antigo tenente do posto. Tem cicatrizes visíveis e uma prótese dourada que se estende do cotovelo à mão. Cumpre suas funções com uma atitude reservada, enquanto Shoor ocupa o comando que antes era seu.</p>
-                
-                <!-- OPCIONAL: mapa ou símbolo adicional.
+<div class="npc-apresentacao"><figure class="media-destaque moldura-ornamental npc-retrato">
+<img alt="Jorlan Duskryn" loading="lazy" onerror="this.closest('figure').hidden = true" src="../assets/npcs/Jorlan.png"/>
+</figure><div class="npc-publico">
+<h2>Apresentação</h2>
+<p>Guerreiro drow veterano, antigo tenente do posto. Tem cicatrizes visíveis e uma prótese dourada que se estende do cotovelo à mão. Cumpre suas funções com uma atitude reservada, enquanto Shoor ocupa o comando que antes era seu.</p>
+<!-- OPCIONAL: mapa ou símbolo adicional.
                 <figure class="media-destaque moldura-ornamental">
                     <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
                     <figcaption>Legenda opcional.</figcaption>
                 </figure>
                 -->
-                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
-                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
-                    <h2>Spoilers — Mestre</h2>
-                    <div class="info-grid">
-                        <div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
-                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">Antigo tenente</span></div>
-                        <div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
-                        <div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
-                    </div>
-                    <h3>História e motivações</h3>
-                    <p> Jorlan transformou seu talento para infligir dor, sua habilidade como guerreiro e um certo charme malandro em ferramentas para conquistar o favor de suas superiores. Ele rapidamente tornou-se útil para <strong>Ilvara Mizzrym</strong>, atuando tanto como comandante de campo da guarnição de Velkynvelve quanto como seu amante, desfrutando de todas as vantagens que ambos os papéis proporcionavam. </p>
-                    <p> Jorlan acreditava que Lolth o favorecia — ou, pelo menos, que seu charme havia desviado a malícia da deusa — até ter o azar de cruzar o caminho de uma <em>black pudding</em> durante uma incursão que, de outra forma, teria sido rotineira. </p>
-                    <p> A criatura o atingiu com seu ácido, causando uma ferida devastadora. Apesar dos esforços de Ilvara para salvá-lo, os danos foram graves demais para serem revertidos. Jorlan perdeu o braço, do cotovelo para baixo, e as cicatrizes deixadas pelo ácido permanecem como uma lembrança permanente do ataque. </p>
-                    <p> Durante sua recuperação, Jorlan recebeu uma <strong>prótese dourada</strong> que substitui o membro perdido, estendendo-se do cotovelo até a mão. A prótese não é apenas funcional, mas também se tornou uma marca visível de sua condição. Embora permita que Jorlan continue utilizando seu braço em combate, ele nunca recuperou completamente a precisão e a naturalidade que possuía antes do ferimento. </p>
-                    <p> O destino de Jorlan ilustra uma realidade conhecida entre aqueles que enfrentam criaturas do Subterrâneo: ferimentos causados por monstros podem deixar consequências permanentes. Uma batalha não termina necessariamente quando a criatura morre. Um golpe particularmente brutal pode resultar em perda de membros, cicatrizes, deformações ou outras sequelas que nem mesmo a magia é capaz de reparar completamente. </p>
-                    <p> Para Jorlan, a perda do braço significou também a perda de sua posição. Ilvara o dispensou do serviço durante sua recuperação, substituindo-o pelo jovem e audaz <strong>Shoor Vandree</strong>. Quando ela levou Shoor para sua cama, Jorlan percebeu que sua recuperação jamais seria suficiente para reconquistar o que havia perdido. </p>
-                    <p> Sua mágoa e seu sentimento de perda transformaram-se em um ódio virulento por Ilvara e Shoor, um sentimento que o corrói lentamente. No entanto, Jorlan considera o suicídio ou a autodestruição imprudente algo indigno de si — a menos que encontre uma maneira de levar Ilvara e seu novo amante consigo. </p>
-                    <p> Jorlan sabe muito bem que a simpatia demonstrada pela sacerdotisa Asha não passa de uma tentativa de manipulá-lo. Ainda assim, ele aceita o jogo por enquanto, na esperança de aproximar Asha e, potencialmente, usá-la contra Ilvara quando chegar o momento certo. </p>
-                    <p>No capítulo 1 oficial, Jorlan pode oferecer uma distração e deixar a cela destrancada para comprometer Shoor e Ilvara. Não precisa garantir a sobrevivência dos fugitivos. Use somente se compatível com sua versão da fuga.</p>
-                    <h3>Condução e vínculos</h3>
-                    <p>A prótese é visível; o ressentimento, a história íntima e a eventual proposta de fuga devem ser revelados em cena.</p>
-                    <h3>Ficha de referência — D&amp;D 5e (2014)</h3>
-                    <div class="bloco-texto"><p>Drow elite warrior — ficha-base do Manual dos Monstros (2014). No livro, Jorlan tem desvantagem em ataques, testes de Destreza e salvaguardas de Destreza. A prótese dourada é a alteração do OOTA; cabe ao Mestre decidir se ela modifica essas penalidades.</p></div>
-                    <p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
-                    <h3>Referência na aventura</h3>
-                    <p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
-                </section>
-            </article>
-        </div>
-    </main>
-    <footer class="site-footer" data-site-footer></footer>
+</div></div><button aria-controls="spoiler-mestre" aria-expanded="false" class="btn-spoiler" type="button">SPOILER</button>
+<section class="spoiler-mestre" hidden="" id="spoiler-mestre">
+<h2>Spoilers — Mestre</h2>
+<div class="info-grid">
+<div class="info-item"><span class="info-label">Povo / natureza aparente</span><span class="info-value">Drow</span></div>
+<div class="info-item"><span class="info-label">Função</span><span class="info-value">Antigo tenente</span></div>
+<div class="info-item"><span class="info-label">Origem / situação inicial</span><span class="info-value">Velkynvelve</span></div>
+<div class="info-item"><span class="info-label">Progressão OOTA</span><span class="info-value">Capítulo 1 — grupo inicial; nível 2 na travessia</span></div>
+</div>
+<h3>História e motivações</h3>
+<p> Jorlan transformou seu talento para infligir dor, sua habilidade como guerreiro e um certo charme malandro em ferramentas para conquistar o favor de suas superiores. Ele rapidamente tornou-se útil para <strong>Ilvara Mizzrym</strong>, atuando tanto como comandante de campo da guarnição de Velkynvelve quanto como seu amante, desfrutando de todas as vantagens que ambos os papéis proporcionavam. </p>
+<p> Jorlan acreditava que Lolth o favorecia — ou, pelo menos, que seu charme havia desviado a malícia da deusa — até ter o azar de cruzar o caminho de uma <em>black pudding</em> durante uma incursão que, de outra forma, teria sido rotineira. </p>
+<p> A criatura o atingiu com seu ácido, causando uma ferida devastadora. Apesar dos esforços de Ilvara para salvá-lo, os danos foram graves demais para serem revertidos. Jorlan perdeu o braço, do cotovelo para baixo, e as cicatrizes deixadas pelo ácido permanecem como uma lembrança permanente do ataque. </p>
+<p> Durante sua recuperação, Jorlan recebeu uma <strong>prótese dourada</strong> que substitui o membro perdido, estendendo-se do cotovelo até a mão. A prótese não é apenas funcional, mas também se tornou uma marca visível de sua condição. Embora permita que Jorlan continue utilizando seu braço em combate, ele nunca recuperou completamente a precisão e a naturalidade que possuía antes do ferimento. </p>
+<p> O destino de Jorlan ilustra uma realidade conhecida entre aqueles que enfrentam criaturas do Subterrâneo: ferimentos causados por monstros podem deixar consequências permanentes. Uma batalha não termina necessariamente quando a criatura morre. Um golpe particularmente brutal pode resultar em perda de membros, cicatrizes, deformações ou outras sequelas que nem mesmo a magia é capaz de reparar completamente. </p>
+<p> Para Jorlan, a perda do braço significou também a perda de sua posição. Ilvara o dispensou do serviço durante sua recuperação, substituindo-o pelo jovem e audaz <strong>Shoor Vandree</strong>. Quando ela levou Shoor para sua cama, Jorlan percebeu que sua recuperação jamais seria suficiente para reconquistar o que havia perdido. </p>
+<p> Sua mágoa e seu sentimento de perda transformaram-se em um ódio virulento por Ilvara e Shoor, um sentimento que o corrói lentamente. No entanto, Jorlan considera o suicídio ou a autodestruição imprudente algo indigno de si — a menos que encontre uma maneira de levar Ilvara e seu novo amante consigo. </p>
+<p> Jorlan sabe muito bem que a simpatia demonstrada pela sacerdotisa Asha não passa de uma tentativa de manipulá-lo. Ainda assim, ele aceita o jogo por enquanto, na esperança de aproximar Asha e, potencialmente, usá-la contra Ilvara quando chegar o momento certo. </p>
+<p>No capítulo 1 oficial, Jorlan pode oferecer uma distração e deixar a cela destrancada para comprometer Shoor e Ilvara. Não precisa garantir a sobrevivência dos fugitivos. Use somente se compatível com sua versão da fuga.</p>
+<h3>Condução e vínculos</h3>
+<p>A prótese é visível; o ressentimento, a história íntima e a eventual proposta de fuga devem ser revelados em cena.</p>
+<h3>Ficha de referência — D&amp;D 5e (2014)</h3>
+<div class="bloco-texto"><p>Drow elite warrior — ficha-base do Manual dos Monstros (2014). No livro, Jorlan tem desvantagem em ataques, testes de Destreza e salvaguardas de Destreza. A prótese dourada é a alteração do OOTA; cabe ao Mestre decidir se ela modifica essas penalidades.</p></div>
+<p><small>Referência de mestragem, não ficha completa. Preserve as alterações do OOTA e consulte a ficha-base antes de usar o NPC em combate.</small></p>
+<h3>Referência na aventura</h3>
+<p><a href="https://pedro-loliveira.github.io/Campanhas/isnotadventure">Out of the Abyss</a> — capítulo 1, prisioneiros e guarnição de Velkynvelve. Adaptações e bônus preservados dos arquivos originais do OOTA.</p>
+</section>
+</article>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""></footer>
 </div>
 <script src="../campanha.js"></script>
 <script src="../../js/main.js"></script>

@@ -1,0 +1,28 @@
+/* PORTAL — independente das paletas das campanhas. */
+@import url("style.css");
+@import url("layout.css");
+@import url("componentes.css");
+@import url("editorial.css");
+.portal-logo { display:flex; align-items:center; gap:.65rem; font-size:1.2rem; }
+.portal-marca { display:grid; place-items:center; width:36px; height:36px; border:1px solid var(--cor-acento-secundario); color:var(--cor-destaque); font-size:1.35rem; }
+.portal-nav { display:flex; gap:1rem; align-items:center; color:var(--cor-texto-secundario); font-size:.9rem; }
+.portal-hero { min-height:460px; }
+.portal-hero .hero-background { filter:grayscale(1) brightness(.65); object-position:center 55%; }
+.portal-hero:has(.hero-background)::after { background:linear-gradient(90deg,rgb(var(--cor-overlay)/.97) 0%,rgb(var(--cor-overlay)/.87) 40%,rgb(var(--cor-overlay)/.28) 100%); }
+body.light-theme .portal-hero .hero-background { filter:saturate(.65) brightness(1.1); }
+body.light-theme .portal-hero:has(.hero-background)::after { background:linear-gradient(90deg,#f5f7fb 0%,#f5f7fbec 38%,#e8eef770 100%); }
+.portal-hero .hero-titulo { font-size:clamp(2.6rem,6vw,4.8rem); max-width:13ch; line-height:1.05; }
+.portal-kicker { text-transform:uppercase; letter-spacing:.16em; font-size:.73rem; font-weight:700; color:var(--cor-acento-secundario); }
+.portal-acervo { padding: 3.2rem 0 4rem; }
+.portal-grade { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
+.portal-card { border-radius:var(--raio); min-width:0; }
+.portal-card .card-imagem { aspect-ratio: 2.15 / 1; filter:grayscale(1); }
+body.light-theme .portal-card .card-imagem { filter:saturate(.85); }
+.portal-card .card-corpo { padding:1.55rem; gap:.6rem; }
+.portal-card .card-titulo { font-size:1.75rem; }
+.portal-card .card-meta { color:var(--cor-texto-secundario); }
+.portal-card .card-link { border-top:1px solid var(--cor-borda); margin-top:1rem; padding-top:.85rem; }
+.portal-capa-modelo { aspect-ratio:2.15 / 1; display:grid; place-items:center; background:linear-gradient(135deg,var(--cor-fundo-secundario),var(--cor-card)); border-bottom:1px solid var(--cor-borda); }
+.portal-capa-modelo span { width:76px; height:76px; display:grid; place-items:center; border:1px solid var(--cor-acento-secundario); font-family:var(--fonte-titulo); color:var(--cor-destaque); font-size:2.1rem; transform:rotate(-3deg); }
+body.light-theme .portal-card::before { background:linear-gradient(90deg,transparent,var(--cor-acento-secundario),transparent); }
+@media(max-width:700px){.portal-grade{grid-template-columns:1fr}.portal-hero{min-height:380px}.portal-nav a{display:none}.portal-logo{font-size:1rem}.portal-hero .hero-content{padding:50px 0}.portal-card .card-corpo{padding:1.1rem}}

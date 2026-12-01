@@ -1,0 +1,11 @@
+[
+  {
+    "id": "exemplo",
+    "grupo": "",
+    "meta": "Capítulo 1",
+    "titulo": "Exemplo de capítulo",
+    "texto": "Registro de exemplo — substitua pelo conteúdo da sua campanha.",
+    "href": "ch1.html",
+    "oculto": false
+  }
+]

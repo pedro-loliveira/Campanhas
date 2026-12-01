@@ -1,67 +1,58 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fulano</title>
-    <link rel="stylesheet" href="../css/campanha.css">
+    <title>Modelo de página</title>
+    <link rel="stylesheet" href="css/campanha.css">
 </head>
-
 <body>
-    <!-- MODELO DE PÁGINA DE ITEM (personagem, local, facção, criatura, regra, sessão).
-     Copie para <seção>/nome.html. Os caminhos já estão para UMA pasta de profundidade.
-
-     GANCHOS VISUAIS OPCIONAIS:
-     - .simbolo-secao: para um pequeno símbolo/brasão/selo acima do título.
-     - .media-destaque.moldura-ornamental: para imagem, mapa, retrato ou arte da página.
-     - .ornamento-slot: espaço temporário para lembrar onde uma arte futura pode entrar. -->
-    <div class="site-wrapper">
-
-        <header class="site-header" data-site-header></header>
-
-        <main class="site-main secao">
-            <div class="container content-layout-sembarra">
-
-                <article class="prosa">
-                    <div class="page-header">
-                        <!-- OPCIONAL: símbolo/selo da página.
-                    <div class="simbolo-secao">
-                        <img src="../assets/images/simbolos/exemplo.svg" alt="Símbolo da página">
-                    </div>
-                    -->
-                        <span class="badge">NPC</span>
-                        <h1>Fulano</h1>
-                        <p>Resumo em uma frase.</p>
-                    </div>
-
-                    <!-- OPCIONAL: arte, retrato, mapa ou símbolo com moldura decorativa.
-                <figure class="media-destaque moldura-ornamental">
-                    <img src="../assets/images/exemplo.jpg" alt="Descrição da imagem">
-                    <figcaption>Legenda opcional.</figcaption>
-                </figure>
+<!-- MODELO: para copiar a uma subpasta, acrescente ../ aos caminhos de CSS, campanha.js, js/main.js e assets. Veja os exemplos em npcs/. -->
+<div class="site-wrapper">
+    <header class="site-header" data-site-header></header>
+    <main class="site-main secao">
+        <div class="container content-layout-sembarra">
+            <article class="prosa">
+                <div class="page-header">
+                    <!-- OPCIONAL: <div class="simbolo-secao"><img src="assets/images/simbolos/exemplo.svg" alt=""></div> -->
+                    <span class="badge">NPC</span>
+                    <h1>Nome do registro</h1>
+                    <p>Resumo em uma frase.</p>
+                </div>
+                <!-- OPCIONAL: arte, mapa ou retrato.
+                <figure class="media-destaque moldura-ornamental"><img src="assets/images/exemplo.jpg" alt="Descrição da imagem"><figcaption>Legenda opcional.</figcaption></figure>
                 -->
-
-                    <!-- OPCIONAL: use este bloco como lembrete visual até adicionar uma arte real.
-                <div class="ornamento-slot">Adicionar aqui retrato, brasão, símbolo ou detalhe visual da página.</div>
-                -->
-
-                    <h2>Aparência</h2>
-                    <p>Texto.</p>
-
-                    <h2>História</h2>
-                    <p>Texto.</p>
-                </article>
-
-            </div>
-        </main>
-
-        <footer class="site-footer" data-site-footer></footer>
-
-    </div>
-
-    <script src="../campanha.js"></script>
-    <script src="../../js/main.js"></script>
+                <div class="npc-apresentacao">
+                    <!-- Substitua pelo retrato real e remova hidden quando a imagem estiver pronta. -->
+                    <figure class="media-destaque moldura-ornamental npc-retrato" hidden>
+                        <!-- <img src="assets/npcs/exemplo.png" alt="Retrato do NPC" loading="lazy" onerror="this.closest(\'figure\').hidden = true"> -->
+                    </figure>
+                    <div class="npc-publico">
+                        <h2>Apresentação</h2>
+                        <p>Descrição pública, aparência, comportamento perceptível e informações que os jogadores já conhecem.</p>
+                        <!-- OPCIONAL: bônus de companheiro conhecido pelos jogadores. -->
+                    </div>
+                </div>
+                <button type="button" class="btn-spoiler" aria-expanded="false" aria-controls="spoiler-mestre">SPOILER</button>
+                <section id="spoiler-mestre" class="spoiler-mestre" hidden>
+                    <h2>Spoilers — Mestre</h2>
+                    <div class="info-grid">
+                        <div class="info-item"><span class="info-label">Origem / contexto</span><span class="info-value">A definir</span></div>
+                        <div class="info-item"><span class="info-label">Função</span><span class="info-value">A definir</span></div>
+                    </div>
+                    <h3>História e motivações</h3>
+                    <p>Segredos, antecedentes e informações ainda não reveladas.</p>
+                    <h3>Condução e vínculos</h3>
+                    <p>Orientações para o Mestre, consequências e relações relevantes.</p>
+                    <h3>Referência mecânica</h3>
+                    <p>Testes, estatísticas, regras e referências quando aplicáveis.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer" data-site-footer></footer>
+</div>
+<script src="campanha.js"></script>
+<script src="../js/main.js"></script>
 </body>
-
 </html>
