@@ -184,7 +184,7 @@
     "grupo": "drow-velkynvelve",
     "meta": "Drow de Velkynvelve",
     "titulo": "Asha Vandree",
-    "texto": "A mentirosa branca.",
+    "texto": "A aprendiz de sacerdotisa.",
     "href": "asha-vandree.html",
     "imagem": "../assets/npcs/Asha.png",
     "oculto": false
@@ -214,7 +214,7 @@
     "grupo": "drow-velkynvelve",
     "meta": "Drow de Velkynvelve",
     "titulo": "Jorlan Duskryn",
-    "texto": "O antigo tenente.",
+    "texto": "O ex e antigo tenente.",
     "href": "jorlan-duskryn.html",
     "imagem": "../assets/npcs/Jorlan.png",
     "oculto": false
