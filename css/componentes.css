@@ -9,8 +9,8 @@
     transition: background var(--transicao), border-color var(--transicao), color var(--transicao);
 }
 .btn:hover { background: var(--cor-card-hover); border-color: var(--cor-destaque); }
-.btn-destaque { background: var(--cor-destaque); border-color: var(--cor-destaque); color: var(--cor-destaque-texto); }
-.btn-destaque:hover { background: var(--cor-destaque); filter: brightness(1.1); }
+.btn-destaque { background: transparent; border-color: var(--cor-destaque); color: var(--cor-destaque); }
+.btn-destaque:hover { background: var(--cor-destaque); color: var(--cor-destaque-texto); }
 .btn-outline { background: transparent; border-color: var(--cor-destaque); color: var(--cor-destaque); }
 .btn-outline:hover { background: var(--cor-destaque); color: var(--cor-destaque-texto); }
 .btn-perigo { background: var(--cor-perigo); border-color: var(--cor-perigo); color: #fff; }

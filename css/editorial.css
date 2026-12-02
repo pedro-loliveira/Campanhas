@@ -281,8 +281,7 @@ blockquote.conversation {
 }
 
 .btn-destaque {
-    background:
-        linear-gradient(180deg, color-mix(in srgb, var(--cor-destaque) 92%, white 8%), var(--cor-destaque));
+    background: rgba(255,255,255,.02);
 }
 
 .btn-outline {
